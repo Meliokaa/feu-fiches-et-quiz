@@ -4,4 +4,6 @@
 - [ ] Étape 3 : socle mini-jeux + Vrai/Faux 60 s, Bilan SUAP XABCDE, Plaques danger
 - [ ] Étape 4 : Établissement express, Raccord mystère, Triage UA/UR
 - [ ] Étape 5 : jeu de progression (5A, 5B, 5C)
-- [ ] Remplacer les documents d'exemple par les vrais (attend les fichiers de l'utilisateur)
+- [x] Bibliothèque remplie avec les 35 PDF Cloudflare (bucket pdf-firefight)
+- [ ] Activer l accès public r2.dev du bucket (attend l utilisateur : la clé API est en lecture seule)
+- [ ] Rédiger les fiches texte des documents (attend le contenu de l utilisateur)

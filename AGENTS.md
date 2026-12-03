@@ -37,3 +37,4 @@ use the editor.
 - Content files are validated with zod schemas in src/lib (library: content.ts, quiz: quiz-schema.ts) and errors name the file and field.
 - localStorage goes only through src/lib/storage.ts (versioned prefix, try/catch, in-memory fallback).
 - Never invent operational values; placeholder content is flagged `exemple: true` and shows « EXEMPLE – À REMPLACER ».
+- PDFs are hosted in the Cloudflare R2 bucket `pdf-firefight` (too large for GitHub's 100 MB limit); library.json `pdfBaseUrl` points at its public r2.dev URL and each document's `pdf` is the object key.
