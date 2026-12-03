@@ -1,0 +1,36 @@
+{
+  "exemple": true,
+  "manches": 3,
+  "etapes": [
+    {
+      "id": "x",
+      "lettre": "X",
+      "label": "Hémorragie massive"
+    },
+    {
+      "id": "a",
+      "lettre": "A",
+      "label": "Voies aériennes"
+    },
+    {
+      "id": "b",
+      "lettre": "B",
+      "label": "Respiration"
+    },
+    {
+      "id": "c",
+      "lettre": "C",
+      "label": "Circulation"
+    },
+    {
+      "id": "d",
+      "lettre": "D",
+      "label": "Neurologique"
+    },
+    {
+      "id": "e",
+      "lettre": "E",
+      "label": "Exposition / environnement"
+    }
+  ]
+}

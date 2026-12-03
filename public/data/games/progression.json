@@ -2,13 +2,38 @@
   "exemple": true,
   "consigneChef": "Binôme, reconnaissance et sauvetage dans le volume. Une victime serait encore à l'intérieur. Vous progressez en suivant la paroi, ligne guide fixée à l'entrée. Au signal de repli, vous ressortez immédiatement.",
   "checklist": [
-    { "id": "equipement", "label": "Équipement complet et appareil respiratoire capelé" },
-    { "id": "controle-croise", "label": "Contrôle croisé avec le coéquipier" },
-    { "id": "signal-repli", "label": "Définir le signal de repli" },
-    { "id": "lampe", "label": "Prise de la lampe" },
-    { "id": "camera", "label": "Prise de la caméra thermique" },
-    { "id": "ligne-guide", "label": "Fixer la ligne guide à l'entrée" },
-    { "id": "annonce", "label": "Annoncer l'engagement au chef" }
+    {
+      "id": "equipement",
+      "label": "Équipement complet et appareil respiratoire capelé"
+    },
+    {
+      "id": "controle-croise",
+      "label": "Contrôle croisé avec le coéquipier"
+    },
+    {
+      "id": "signal-repli",
+      "label": "Définir le signal de repli"
+    },
+    {
+      "id": "lampe",
+      "label": "Prise de la lampe"
+    },
+    {
+      "id": "camera",
+      "label": "Prise de la caméra thermique"
+    },
+    {
+      "id": "ligne-guide",
+      "label": "Fixer la ligne guide à l'entrée"
+    },
+    {
+      "id": "annonce",
+      "label": "Annoncer l'engagement au chef"
+    }
   ],
-  "signauxRepli": ["Message radio « Repli »", "Coup de sifflet long", "Trois tractions sur la ligne guide"]
+  "signauxRepli": [
+    "Message radio « Repli »",
+    "Coup de sifflet long",
+    "Trois tractions sur la ligne guide"
+  ]
 }

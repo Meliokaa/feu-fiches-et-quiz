@@ -1,0 +1,46 @@
+{
+  "exemple": true,
+  "duree": 60,
+  "affirmations": [
+    {
+      "texte": "Affirmation exemple n°1 : à remplacer par une phrase tirée des consignes.",
+      "reponse": true,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°2 : à remplacer par une phrase tirée des consignes.",
+      "reponse": false,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°3 : à remplacer par une phrase tirée des consignes.",
+      "reponse": true,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°4 : à remplacer par une phrase tirée des consignes.",
+      "reponse": false,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°5 : à remplacer par une phrase tirée des consignes.",
+      "reponse": true,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°6 : à remplacer par une phrase tirée des consignes.",
+      "reponse": false,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°7 : à remplacer par une phrase tirée des consignes.",
+      "reponse": true,
+      "explication": "Explication à remplacer."
+    },
+    {
+      "texte": "Affirmation exemple n°8 : à remplacer par une phrase tirée des consignes.",
+      "reponse": false,
+      "explication": "Explication à remplacer."
+    }
+  ]
+}

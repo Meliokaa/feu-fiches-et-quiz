@@ -1,0 +1,38 @@
+{
+  "exemple": true,
+  "duree": 60,
+  "victimes": [
+    {
+      "description": "Victime exemple n°1 : description clinique à remplacer.",
+      "categorie": "UA"
+    },
+    {
+      "description": "Victime exemple n°2 : description clinique à remplacer.",
+      "categorie": "UR"
+    },
+    {
+      "description": "Victime exemple n°3 : description clinique à remplacer.",
+      "categorie": "UA"
+    },
+    {
+      "description": "Victime exemple n°4 : description clinique à remplacer.",
+      "categorie": "UR"
+    },
+    {
+      "description": "Victime exemple n°5 : description clinique à remplacer.",
+      "categorie": "UA"
+    },
+    {
+      "description": "Victime exemple n°6 : description clinique à remplacer.",
+      "categorie": "UR"
+    },
+    {
+      "description": "Victime exemple n°7 : description clinique à remplacer.",
+      "categorie": "UA"
+    },
+    {
+      "description": "Victime exemple n°8 : description clinique à remplacer.",
+      "categorie": "UR"
+    }
+  ]
+}

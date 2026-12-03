@@ -13,18 +13,17 @@ export function Progression({ content }: { content: ProgressionContent }) {
   const map = useMemo(() => generateMap(seed), [seed]);
   const [phase, setPhase] = useState<Phase>("brief");
   const [hand, setHand] = useState<Hand>("gauche");
-  const [errors, setErrors] = useState(0);
   const [signal, setSignal] = useState("");
   const [result, setResult] = useState<{ score: number; sim: Sim } | null>(null);
 
-  const restart = () => { setSeed(Math.floor(Math.random() * 1e9)); setPhase("brief"); setErrors(0); setSignal(""); setResult(null); };
+  const restart = () => { setSeed(Math.floor(Math.random() * 1e9)); setPhase("brief"); setSignal(""); setResult(null); };
 
   return (
     <div className="space-y-4">
       {content.exemple && <ExempleBanner />}
       {phase === "brief" && <Brief content={content} map={map} hand={hand} setHand={setHand} onNext={() => setPhase("checklist")} />}
       {phase === "checklist" && (
-        <Checklist content={content} signal={signal} setSignal={setSignal} onError={() => setErrors((e) => e + 1)} onDone={() => setPhase("croise")} />
+        <Checklist content={content} signal={signal} setSignal={setSignal} onDone={() => setPhase("croise")} />
       )}
       {phase === "croise" && <CrossCheck content={content} signal={signal} onDone={() => setPhase("play")} />}
       {phase === "play" && (
@@ -33,7 +32,7 @@ export function Progression({ content }: { content: ProgressionContent }) {
           hand={hand}
           signal={signal}
           onEnd={(sim) => {
-            setResult({ sim, score: computeScore({ rescued: sim.status === "won", air: sim.air, time: sim.time, checklistErrors: errors, contactLost: sim.contactLost, bumps: sim.bumps }) });
+            setResult({ sim, score: computeScore({ rescued: sim.status === "won", air: sim.air, time: sim.time, contactLost: sim.contactLost, bumps: sim.bumps }) });
             setPhase("end");
           }}
         />
@@ -48,7 +47,6 @@ export function Progression({ content }: { content: ProgressionContent }) {
             <dl className="mt-4 grid grid-cols-2 gap-2 text-left text-sm">
               <dt>Temps</dt><dd className="text-right tabular-nums">{Math.round(result.sim.time)} s</dd>
               <dt>Air restant</dt><dd className="text-right tabular-nums">{Math.round(result.sim.air)} %</dd>
-              <dt>Erreurs de préparation</dt><dd className="text-right tabular-nums">{errors}</dd>
               <dt>Perte de contact paroi</dt><dd className="text-right tabular-nums">{Math.round(result.sim.contactLost)} s</dd>
               <dt>Chocs</dt><dd className="text-right tabular-nums">{result.sim.bumps}</dd>
             </dl>
@@ -101,29 +99,13 @@ function Brief({ content, map, hand, setHand, onNext }: { content: ProgressionCo
   );
 }
 
-function Checklist({ content, signal, setSignal, onError, onDone }: { content: ProgressionContent; signal: string; setSignal: (s: string) => void; onError: () => void; onDone: () => void }) {
-  const shuffled = useMemo(() => [...content.checklist].sort(() => Math.random() - 0.5), [content]);
-  const [done, setDone] = useState<string[]>([]);
-  const [msg, setMsg] = useState("Remettez les étapes dans l'ordre : touchez la prochaine étape.");
-  const pick = (id: string) => {
-    const expected = content.checklist[done.length];
-    if (!expected) return;
-    if (expected.id === "signal-repli" && id === expected.id && !signal) { setMsg("Choisissez d'abord le signal de repli ci-dessous."); return; }
-    if (id === expected.id) { const n = [...done, id]; setDone(n); setMsg(n.length === content.checklist.length ? "Préparation complète." : "Correct. Étape suivante ?"); }
-    else { onError(); setMsg("Pas encore : une autre étape vient avant."); }
-  };
-  const complete = done.length === content.checklist.length;
+function Checklist({ content, signal, setSignal, onDone }: { content: ProgressionContent; signal: string; setSignal: (s: string) => void; onDone: () => void }) {
   return (
     <div className="space-y-4">
-      <ChefBubble><p>{msg}</p></ChefBubble>
-      <ol className="space-y-2">
-        {done.map((id, i) => <li key={id} className="flex items-center gap-2 rounded-lg bg-accent px-3 py-2 text-sm font-medium text-accent-foreground"><CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden />{i + 1}. {content.checklist.find((c) => c.id === id)?.label}</li>)}
-      </ol>
-      <div className="grid gap-2">
-        {shuffled.filter((c) => !done.includes(c.id)).map((c) => (
-          <button key={c.id} onClick={() => pick(c.id)} className="rounded-lg border bg-card px-3 py-3 text-left text-sm font-medium active:bg-muted">{c.label}</button>
-        ))}
-      </div>
+      <ChefBubble><p>Préparez-vous avant l'engagement et choisissez le signal de repli.</p></ChefBubble>
+      <ul className="space-y-2">
+        {content.checklist.map((c) => <li key={c.id} className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm font-medium"><CheckCircle2 className="h-4 w-4 shrink-0 text-primary" aria-hidden />{c.label}</li>)}
+      </ul>
       <label className="block rounded-xl border bg-card p-4 text-sm font-semibold">
         Signal de repli
         <select value={signal} onChange={(e) => setSignal(e.target.value)} className="mt-2 w-full rounded-md border bg-background px-3 py-2 font-normal">
@@ -131,7 +113,7 @@ function Checklist({ content, signal, setSignal, onError, onDone }: { content: P
           {content.signauxRepli.map((s) => <option key={s}>{s}</option>)}
         </select>
       </label>
-      {complete && <button onClick={onDone} className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground">Contrôle croisé</button>}
+      <button disabled={!signal} onClick={onDone} className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50">Contrôle croisé</button>
     </div>
   );
 }
@@ -160,10 +142,9 @@ const KEYS: Record<string, number> = { ArrowUp: 0, KeyW: 0, KeyZ: 0, ArrowRight:
 function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap>; hand: Hand; signal: string; onEnd: (s: Sim) => void }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const sim = useRef<Sim>(createSim(map, hand));
-  const input = useRef<{ dir: number | null; sprint: boolean }>({ dir: null, sprint: false });
+  const input = useRef<{ dir: number | null }>({ dir: null });
   const held = useRef<number[]>([]);
-  const [hud, setHud] = useState({ air: 100, stress: 10, fatigue: 0, contact: true, carrying: false, retreat: false, recon: false, talkCd: 0 });
-  const [sprint, setSprint] = useState(false);
+  const [hud, setHud] = useState({ air: 100, stress: 10, contact: true, carrying: false, retreat: false, recon: false, talkCd: 0 });
   const endRef = useRef(onEnd); endRef.current = onEnd;
 
   useEffect(() => {
@@ -179,7 +160,7 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
       drawScene(ctx, s, W, H, now / 1000);
       if (now - lastHud > 100) {
         lastHud = now;
-        setHud({ air: s.air, stress: s.stress, fatigue: s.fatigue, contact: s.contact, carrying: s.carrying, retreat: s.retreat, recon: !!s.recon, talkCd: s.talkCd });
+        setHud({ air: s.air, stress: s.stress, contact: s.contact, carrying: s.carrying, retreat: s.retreat, recon: !!s.recon, talkCd: s.talkCd });
         c.parentElement?.setAttribute("data-scene-ready", "1");
       }
       if (s.status !== "playing") { endRef.current(s); return; }
@@ -187,16 +168,13 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
     };
     raf = requestAnimationFrame(loop);
     const down = (e: KeyboardEvent) => {
-      if (e.code === "ShiftLeft" || e.code === "ShiftRight") { input.current.sprint = true; setSprint(true); return; }
       if (e.code === "KeyT") { talk(sim.current); return; }
-      if (e.code === "KeyL") { startRecon(sim.current, "ligne"); return; }
-      if (e.code === "KeyC") { startRecon(sim.current, "cercle"); return; }
+      if (e.code === "KeyC") { startRecon(sim.current); return; }
       const d = KEYS[e.code]; if (d === undefined) return;
       e.preventDefault();
       held.current = [d, ...held.current.filter((x) => x !== d)]; input.current.dir = d;
     };
     const up = (e: KeyboardEvent) => {
-      if (e.code === "ShiftLeft" || e.code === "ShiftRight") { input.current.sprint = false; setSprint(false); return; }
       const d = KEYS[e.code]; if (d === undefined) return;
       held.current = held.current.filter((x) => x !== d); input.current.dir = held.current[0] ?? null;
     };
@@ -216,10 +194,9 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
 
   return (
     <div className="space-y-3">
-      <div className="grid grid-cols-3 gap-2">
+      <div className="grid grid-cols-2 gap-2">
         <Gauge label="Air" value={hud.air} danger={hud.air < 35} invert />
         <Gauge label="Stress" value={hud.stress} danger={hud.stress > 70} />
-        <Gauge label="Fatigue" value={hud.fatigue} danger={hud.fatigue > 80} />
       </div>
       <div className="relative overflow-hidden rounded-xl border bg-black">
         <canvas ref={canvas} className="block h-[min(60vh,520px)] w-full" aria-label="Vue de la progression" />
@@ -236,15 +213,11 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
           {pad(3, ArrowLeft, "Gauche")}{pad(2, ArrowDown, "Bas")}{pad(1, ArrowRight, "Droite")}
         </div>
         <div className="grid gap-2 text-sm font-semibold">
-          <button aria-pressed={sprint} onClick={() => { input.current.sprint = !input.current.sprint; setSprint(input.current.sprint); }} className="rounded-lg border py-2.5 aria-pressed:bg-primary aria-pressed:text-primary-foreground">Sprint</button>
           <button disabled={hud.talkCd > 0} onClick={() => talk(sim.current)} className="rounded-lg border py-2.5 disabled:opacity-50">Parler au coéquipier</button>
-          <div className="grid grid-cols-2 gap-2">
-            <button disabled={hud.recon} onClick={() => startRecon(sim.current, "ligne")} className="rounded-lg border py-2.5 disabled:opacity-50">Reco ligne</button>
-            <button disabled={hud.recon} onClick={() => startRecon(sim.current, "cercle")} className="rounded-lg border py-2.5 disabled:opacity-50">Reco cercle</button>
-          </div>
+          <button disabled={hud.recon} onClick={() => startRecon(sim.current)} className="rounded-lg border py-2.5 disabled:opacity-50">Reco en cercle</button>
         </div>
       </div>
-      <p className="text-xs text-muted-foreground">Clavier : flèches ou ZQSD, Maj = sprint, T = parler, L = reco ligne, C = reco cercle. S'arrêter fait baisser le stress et la fatigue.</p>
+      <p className="text-xs text-muted-foreground">Clavier : flèches ou ZQSD, T = parler, C = reco en cercle. Parler et la reco consomment de l'air ; la reco ajoute du stress. S'arrêter fait baisser le stress.</p>
     </div>
   );
 }

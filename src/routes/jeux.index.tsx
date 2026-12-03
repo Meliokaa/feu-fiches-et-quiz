@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Construction, Flame } from "lucide-react";
+import { Flame, Gamepad2 } from "lucide-react";
+import { QUICK_GAMES } from "@/lib/games/registry";
 
 export const Route = createFileRoute("/jeux/")({
   head: () => ({
@@ -26,9 +27,15 @@ function Page() {
           <span className="block text-sm text-muted-foreground">Briefing, préparation, recherche et sauvetage d'une victime.</span>
         </span>
       </Link>
-      <div className="flex items-center gap-2 rounded-2xl border border-dashed p-4 text-sm text-muted-foreground">
-        <Construction className="h-4 w-4" aria-hidden /> Les autres jeux arrivent bientôt.
-      </div>
+      {QUICK_GAMES.map((g) => (
+        <Link key={g.id} to="/jeux/$jeu" params={{ jeu: g.id }} className="flex gap-3 rounded-2xl border bg-card p-4 active:bg-muted">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-secondary-foreground"><Gamepad2 className="h-5 w-5" aria-hidden /></span>
+          <span className="min-w-0">
+            <span className="block font-bold">{g.titre}</span>
+            <span className="block text-sm text-muted-foreground">{g.description}</span>
+          </span>
+        </Link>
+      ))}
     </div>
   );
 }

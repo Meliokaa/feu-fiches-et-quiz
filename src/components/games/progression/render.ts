@@ -79,11 +79,7 @@ export function drawScene(ctx: CanvasRenderingContext2D, s: Sim, W: number, H: n
   hole(cx, cy, T * (2.6 - s.stress * 0.008) * flick, 1);
   if (s.recon) {
     const prog = 1 - s.recon.t / 4;
-    if (s.recon.kind === "ligne") {
-      const dd = DIRS[s.recon.dir]!;
-      let px = s.recon.x, py = s.recon.y, n = 0;
-      while (cellAt(m, px + dd.x, py + dd.y) !== WALL && n < 14 * prog + 1) { px += dd.x; py += dd.y; n++; hole(ox + (px + 0.5) * T, oy + (py + 0.5) * T, T * 1.4, 0.85); }
-    } else {
+    {
       const id = m.room[s.recon.y * m.w + s.recon.x] ?? -1;
       if (id >= 0) for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++)
         if (m.room[y * m.w + x] === id && Math.random() < 0.9) hole(ox + (x + 0.5) * T, oy + (y + 0.5) * T, T * 1.1 * Math.min(1, prog * 2), 0.6);

@@ -23,25 +23,21 @@ export const DIRS: readonly Pt[] = [
 // Feel constants (per second unless noted).
 export const TUNING = {
   WALK_STEP: 0.24, // s per tile
-  SPRINT_STEP: 0.13,
   CARRY_STEP_MULT: 1.6,
   AIR_BASE: 0.35,
-  AIR_SPRINT: 0.9,
-  AIR_CARRY: 0.45,
+  AIR_CARRY: 0.6,
   AIR_STRESS: 0.3,
-  FATIGUE_SPRINT: 14,
-  FATIGUE_WALK: 0.6,
-  FATIGUE_CARRY: 3.5,
-  FATIGUE_REST: 7,
-  STRESS_BASE: 0.6,
+  STRESS_BASE: 1.6,
   STRESS_NO_CONTACT: 2.2,
   STRESS_CARRY: 0.8,
   STRESS_REST: 3,
   STRESS_BUMP: 3, // per bump
   TALK_RELIEF: 18,
   TALK_COOLDOWN: 6,
+  TALK_AIR: 2,
   RECON_TIME: 4,
-  RECON_AIR: 1.5,
+  RECON_AIR: 4,
+  RECON_STRESS: 8,
   RETREAT_AIR: 35,
 };
 
@@ -167,22 +163,22 @@ export function victimHint(m: GameMap): string {
 }
 
 export type Hand = "gauche" | "droite";
-export interface Recon { kind: "ligne" | "cercle"; t: number; x: number; y: number; dir: number }
+export interface Recon { kind: "cercle"; t: number; x: number; y: number; dir: number }
 export interface Sim {
   map: GameMap;
   x: number; y: number; dir: number; hand: Hand;
-  stress: number; fatigue: number; air: number;
+  stress: number; air: number;
   carrying: boolean; moveCd: number; time: number; talkCd: number;
   contact: boolean; contactLost: number; bumps: number;
   trail: Pt[]; recon: Recon | null;
   status: "playing" | "won" | "lost"; reason: string; retreat: boolean;
 }
-export interface Input { dir: number | null; sprint: boolean }
+export interface Input { dir: number | null }
 
 export function createSim(map: GameMap, hand: Hand): Sim {
   return {
     map, x: map.exit.x, y: map.exit.y, dir: 0, hand,
-    stress: 10, fatigue: 0, air: 100, carrying: false, moveCd: 0, time: 0, talkCd: 0,
+    stress: 10, air: 100, carrying: false, moveCd: 0, time: 0, talkCd: 0,
     contact: true, contactLost: 0, bumps: 0,
     trail: [{ ...map.exit }], recon: null, status: "playing", reason: "", retreat: false,
   };
@@ -201,13 +197,15 @@ export function talk(s: Sim): boolean {
   if (s.status !== "playing" || s.talkCd > 0) return false;
   s.stress = clamp(s.stress - TUNING.TALK_RELIEF);
   s.talkCd = TUNING.TALK_COOLDOWN;
+  s.air = clamp(s.air - TUNING.TALK_AIR);
   return true;
 }
 
-export function startRecon(s: Sim, kind: Recon["kind"]): boolean {
+export function startRecon(s: Sim): boolean {
   if (s.status !== "playing" || s.recon) return false;
-  s.recon = { kind, t: TUNING.RECON_TIME, x: s.x, y: s.y, dir: s.dir };
+  s.recon = { kind: "cercle", t: TUNING.RECON_TIME, x: s.x, y: s.y, dir: s.dir };
   s.air = clamp(s.air - TUNING.RECON_AIR);
+  s.stress = clamp(s.stress + TUNING.RECON_STRESS);
   return true;
 }
 
@@ -220,14 +218,12 @@ export function step(s: Sim, input: Input, rawDt: number) {
   if (s.recon) { s.recon.t -= dt; if (s.recon.t <= 0) s.recon = null; }
 
   const moving = input.dir !== null && !s.recon;
-  const sprinting = moving && input.sprint && s.fatigue < 95;
   if (moving && s.moveCd <= 0 && input.dir !== null) {
     s.dir = input.dir;
     const d = DIRS[input.dir]!;
     const nx = s.x + d.x, ny = s.y + d.y;
-    let cd = sprinting ? TUNING.SPRINT_STEP : TUNING.WALK_STEP;
+    let cd = TUNING.WALK_STEP;
     if (s.carrying) cd *= TUNING.CARRY_STEP_MULT;
-    if (s.fatigue > 80) cd *= 1.3;
     if (!isSolid(s.map, nx, ny)) {
       s.x = nx; s.y = ny;
       const last = s.trail[s.trail.length - 1];
@@ -242,8 +238,7 @@ export function step(s: Sim, input: Input, rawDt: number) {
   s.contact = hasContact(s);
   if (moving && !s.contact) s.contactLost += dt;
 
-  s.air = clamp(s.air - (TUNING.AIR_BASE + (sprinting ? TUNING.AIR_SPRINT : 0) + (s.carrying ? TUNING.AIR_CARRY : 0) + (s.stress > 70 ? TUNING.AIR_STRESS : 0)) * dt);
-  s.fatigue = clamp(s.fatigue + (sprinting ? TUNING.FATIGUE_SPRINT : moving ? TUNING.FATIGUE_WALK + (s.carrying ? TUNING.FATIGUE_CARRY : 0) : -TUNING.FATIGUE_REST) * dt);
+  s.air = clamp(s.air - (TUNING.AIR_BASE + (s.carrying ? TUNING.AIR_CARRY : 0) + (s.stress > 70 ? TUNING.AIR_STRESS : 0)) * dt);
   s.stress = clamp(s.stress + (moving ? TUNING.STRESS_BASE + (s.contact ? 0 : TUNING.STRESS_NO_CONTACT) + (s.carrying ? TUNING.STRESS_CARRY : 0) : -TUNING.STRESS_REST) * dt);
   if (s.air <= TUNING.RETREAT_AIR) s.retreat = true;
 
@@ -252,9 +247,8 @@ export function step(s: Sim, input: Input, rawDt: number) {
   else if (s.stress >= 100) { s.status = "lost"; s.reason = "Panique : le binôme a dû être extrait."; }
 }
 
-export interface ScoreInput { rescued: boolean; air: number; time: number; checklistErrors: number; contactLost: number; bumps: number }
+export interface ScoreInput { rescued: boolean; air: number; time: number; contactLost: number; bumps: number }
 export function computeScore(i: ScoreInput): number {
-  const prep = Math.max(0, 300 - i.checklistErrors * 50);
-  if (!i.rescued) return Math.round(prep / 3);
-  return Math.max(0, Math.round(1000 + prep + i.air * 8 - i.time * 2 - i.contactLost * 5 - i.bumps * 5));
+  if (!i.rescued) return 100;
+  return Math.max(0, Math.round(1300 + i.air * 8 - i.time * 2 - i.contactLost * 5 - i.bumps * 5));
 }

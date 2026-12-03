@@ -1,0 +1,30 @@
+{
+  "exemple": true,
+  "duree": 60,
+  "materiels": [
+    {
+      "id": "materiel-1",
+      "nom": "Matériel exemple 1"
+    },
+    {
+      "id": "materiel-2",
+      "nom": "Matériel exemple 2"
+    },
+    {
+      "id": "materiel-3",
+      "nom": "Matériel exemple 3"
+    },
+    {
+      "id": "materiel-4",
+      "nom": "Matériel exemple 4"
+    },
+    {
+      "id": "materiel-5",
+      "nom": "Matériel exemple 5"
+    },
+    {
+      "id": "materiel-6",
+      "nom": "Matériel exemple 6"
+    }
+  ]
+}

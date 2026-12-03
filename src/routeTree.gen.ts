@@ -16,6 +16,7 @@ import { Route as QuizRouteImport } from './routes/quiz'
 import { Route as BibliothequeIndexRouteImport } from './routes/bibliotheque.index'
 import { Route as BibliothequeDocIdRouteImport } from './routes/bibliotheque.$docId'
 import { Route as JeuxIndexRouteImport } from './routes/jeux.index'
+import { Route as JeuxJeuRouteImport } from './routes/jeux.$jeu'
 import { Route as JeuxProgressionRouteImport } from './routes/jeux.progression'
 
 const IndexRoute = IndexRouteImport.update({
@@ -53,6 +54,11 @@ const JeuxIndexRoute = JeuxIndexRouteImport.update({
   path: '/',
   getParentRoute: () => JeuxRoute,
 } as any)
+const JeuxJeuRoute = JeuxJeuRouteImport.update({
+  id: '/$jeu',
+  path: '/$jeu',
+  getParentRoute: () => JeuxRoute,
+} as any)
 const JeuxProgressionRoute = JeuxProgressionRouteImport.update({
   id: '/progression',
   path: '/progression',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/jeux': typeof JeuxRouteWithChildren
   '/quiz': typeof QuizRoute
   '/bibliotheque/$docId': typeof BibliothequeDocIdRoute
+  '/jeux/$jeu': typeof JeuxJeuRoute
   '/jeux/progression': typeof JeuxProgressionRoute
   '/bibliotheque/': typeof BibliothequeIndexRoute
   '/jeux/': typeof JeuxIndexRoute
@@ -73,6 +80,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/quiz': typeof QuizRoute
   '/bibliotheque/$docId': typeof BibliothequeDocIdRoute
+  '/jeux/$jeu': typeof JeuxJeuRoute
   '/jeux/progression': typeof JeuxProgressionRoute
   '/bibliotheque': typeof BibliothequeIndexRoute
   '/jeux': typeof JeuxIndexRoute
@@ -84,6 +92,7 @@ export interface FileRoutesById {
   '/jeux': typeof JeuxRouteWithChildren
   '/quiz': typeof QuizRoute
   '/bibliotheque/$docId': typeof BibliothequeDocIdRoute
+  '/jeux/$jeu': typeof JeuxJeuRoute
   '/jeux/progression': typeof JeuxProgressionRoute
   '/bibliotheque/': typeof BibliothequeIndexRoute
   '/jeux/': typeof JeuxIndexRoute
@@ -96,6 +105,7 @@ export interface FileRouteTypes {
     | '/jeux'
     | '/quiz'
     | '/bibliotheque/$docId'
+    | '/jeux/$jeu'
     | '/jeux/progression'
     | '/bibliotheque/'
     | '/jeux/'
@@ -104,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/quiz'
     | '/bibliotheque/$docId'
+    | '/jeux/$jeu'
     | '/jeux/progression'
     | '/bibliotheque'
     | '/jeux'
@@ -114,6 +125,7 @@ export interface FileRouteTypes {
     | '/jeux'
     | '/quiz'
     | '/bibliotheque/$docId'
+    | '/jeux/$jeu'
     | '/jeux/progression'
     | '/bibliotheque/'
     | '/jeux/'
@@ -177,6 +189,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JeuxIndexRouteImport
       parentRoute: typeof JeuxRoute
     }
+    '/jeux/$jeu': {
+      id: '/jeux/$jeu'
+      path: '/$jeu'
+      fullPath: '/jeux/$jeu'
+      preLoaderRoute: typeof JeuxJeuRouteImport
+      parentRoute: typeof JeuxRoute
+    }
     '/jeux/progression': {
       id: '/jeux/progression'
       path: '/progression'
@@ -202,11 +221,13 @@ const BibliothequeRouteWithChildren = BibliothequeRoute._addFileChildren(
 )
 
 interface JeuxRouteChildren {
+  JeuxJeuRoute: typeof JeuxJeuRoute
   JeuxProgressionRoute: typeof JeuxProgressionRoute
   JeuxIndexRoute: typeof JeuxIndexRoute
 }
 
 const JeuxRouteChildren: JeuxRouteChildren = {
+  JeuxJeuRoute: JeuxJeuRoute,
   JeuxProgressionRoute: JeuxProgressionRoute,
   JeuxIndexRoute: JeuxIndexRoute,
 }

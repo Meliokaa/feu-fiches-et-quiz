@@ -1,0 +1,46 @@
+{
+  "exemple": true,
+  "duree": 60,
+  "elements": [
+    {
+      "type": "onu",
+      "libelle": "ONU-EX1",
+      "risque": "Risque exemple A"
+    },
+    {
+      "type": "onu",
+      "libelle": "ONU-EX2",
+      "risque": "Risque exemple B"
+    },
+    {
+      "type": "onu",
+      "libelle": "ONU-EX3",
+      "risque": "Risque exemple C"
+    },
+    {
+      "type": "onu",
+      "libelle": "ONU-EX4",
+      "risque": "Risque exemple D"
+    },
+    {
+      "type": "pictogramme",
+      "libelle": "Pictogramme exemple 1",
+      "risque": "Risque exemple A"
+    },
+    {
+      "type": "pictogramme",
+      "libelle": "Pictogramme exemple 2",
+      "risque": "Risque exemple B"
+    },
+    {
+      "type": "pictogramme",
+      "libelle": "Pictogramme exemple 3",
+      "risque": "Risque exemple C"
+    },
+    {
+      "type": "pictogramme",
+      "libelle": "Pictogramme exemple 4",
+      "risque": "Risque exemple D"
+    }
+  ]
+}

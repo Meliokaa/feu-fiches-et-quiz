@@ -12,7 +12,7 @@ describe("progression map", () => {
     }
   });
   it("rescue scores more than a failure", () => {
-    const base = { air: 20, time: 120, checklistErrors: 0, contactLost: 0, bumps: 0 };
+    const base = { air: 20, time: 120, contactLost: 0, bumps: 0 };
     expect(computeScore({ ...base, rescued: true })).toBeGreaterThan(computeScore({ ...base, rescued: false }));
   });
 });

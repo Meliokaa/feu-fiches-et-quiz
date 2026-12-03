@@ -1,0 +1,43 @@
+{
+  "exemple": true,
+  "pieces": [
+    {
+      "id": "piece-a",
+      "label": "Pièce exemple A"
+    },
+    {
+      "id": "piece-b",
+      "label": "Pièce exemple B"
+    },
+    {
+      "id": "piece-c",
+      "label": "Pièce exemple C"
+    },
+    {
+      "id": "piece-d",
+      "label": "Pièce exemple D"
+    }
+  ],
+  "etablissements": [
+    {
+      "nom": "Établissement exemple 1 (à remplacer)",
+      "type": "LDV",
+      "sequence": [
+        "piece-a",
+        "piece-b",
+        "piece-d"
+      ]
+    },
+    {
+      "nom": "Établissement exemple 2 (à remplacer)",
+      "type": "LDT",
+      "sequence": [
+        "piece-a",
+        "piece-b",
+        "piece-c",
+        "piece-b",
+        "piece-d"
+      ]
+    }
+  ]
+}
