@@ -7,9 +7,8 @@
 - Une Bibliothèque avec les 4 catégories : Doctrines nationales (GTO, GDO…), Doctrines départementales, Consignes opérationnelles départementales, Secourisme (GOSSUAP et GNR SUAP en deux fiches séparées).
 - Une recherche par titre et par mot-clé, et un filtre par catégorie.
 - Une page par document : la fiche texte lisible sur téléphone (titres, listes, images), plus un bouton « Ouvrir le PDF » ou « Télécharger le PDF ».
-- 2 ou 3 documents d'exemple par catégorie, avec le bandeau « EXEMPLE – À REMPLACER » bien visible, et aucune valeur technique.
+- Tous les documents de chaque catégorie présents dans la Bibliothèque, chacun lisible (fiche) et téléchargeable (PDF). Tant que vos vrais fichiers ne sont pas déposés, les fiches affichent le bandeau « EXEMPLE – À REMPLACER », sans aucune valeur technique.
 - Les derniers documents consultés et vos favoris, gardés sur votre téléphone.
-- Une page « Comment ajouter du contenu » qui explique comment modifier les fichiers sur GitHub.
 
 ## Ce que vous pourrez modifier sans toucher au code
 ```text
@@ -42,4 +41,4 @@ public/
 - Noter dans AGENTS.md les règles suivantes : site statique, historique en hash, chemins relatifs, contenu dans `/public`.
 
 ## Hors de cette étape
-- Les quiz, l'export PDF et les mini-jeux.
+- Les quiz, l'export PDF et les mini-jeux. À l'étape 2, vous fournirez vos fichiers de questions déjà préparés : le site les chargera et les gérera, sans rien générer.
