@@ -6,7 +6,7 @@ import Markdown from "react-markdown";
 
 import { ContentError } from "@/components/app/ContentError";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
-import { assetUrl, ficheQuery, libraryQuery } from "@/lib/content";
+import { assetUrl, ficheQuery, libraryQuery, pdfUrl as buildPdfUrl } from "@/lib/content";
 import { pushRecent, useStoredList } from "@/lib/history";
 
 export const Route = createFileRoute("/bibliotheque/$docId")({
@@ -48,11 +48,11 @@ function DocPage() {
   const { data: lib } = useSuspenseQuery(libraryQuery);
   const doc = lib.documents.find((d) => d.id === docId)!;
   const cat = lib.categories.find((c) => c.id === doc.categorie);
-  const fiche = useQuery(ficheQuery(doc.fiche));
+  const fiche = useQuery({ ...ficheQuery(doc.fiche ?? ""), enabled: !!doc.fiche });
   const { list: favs, toggle } = useStoredList("favorites");
   const isFav = favs.includes(doc.id);
   useEffect(() => pushRecent(doc.id), [doc.id]);
-  const pdfUrl = doc.pdf ? assetUrl(`documents/${doc.pdf}`) : null;
+  const pdfUrl = doc.pdf ? buildPdfUrl(doc.pdf, lib.pdfBaseUrl) : null;
 
   return (
     <article className="space-y-4">
@@ -90,7 +90,8 @@ function DocPage() {
       </header>
       {doc.exemple && <ExempleBanner />}
       <div className="fiche rounded-2xl border bg-card p-5">
-        {fiche.isPending && <p className="text-muted-foreground">Chargement de la fiche…</p>}
+        {!doc.fiche && <p className="text-muted-foreground">La fiche de lecture de ce document n'est pas encore rédigée. Ouvrez le PDF ci-dessus.</p>}
+        {doc.fiche && fiche.isPending && <p className="text-muted-foreground">Chargement de la fiche…</p>}
         {fiche.isError && <p className="text-destructive">Fiche introuvable : documents/{doc.fiche}</p>}
         {fiche.data && <Markdown urlTransform={(u) => resolveImages(u) ?? ""}>{fiche.data}</Markdown>}
       </div>

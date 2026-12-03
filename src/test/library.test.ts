@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import { parseLibrary } from "@/lib/content";
+import { parseLibrary, pdfUrl } from "@/lib/content";
 import { filterDocuments } from "@/lib/library-filter";
 
 const valid = {
@@ -31,5 +31,9 @@ describe("library.json", () => {
   it("search ignores accents and case", () => {
     const lib = parseLibrary(valid);
     expect(filterDocuments(lib.documents, "suap").map((d) => d.id)).toEqual(["gossuap", "gnr"]);
+  });
+  it("builds Cloudflare PDF links with encoded names", () => {
+    expect(pdfUrl("GTO/A b.pdf", "https://x.r2.dev")).toBe("https://x.r2.dev/GTO/A%20b.pdf");
+    expect(pdfUrl("https://y.fr/a.pdf", "https://x.r2.dev")).toBe("https://y.fr/a.pdf");
   });
 });

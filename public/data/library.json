@@ -1,16 +1,453 @@
 {
   "categories": [
-    { "id": "doctrines-nationales", "titre": "Doctrines nationales", "description": "GTO, GDO et autres doctrines nationales.", "icone": "landmark" },
-    { "id": "doctrines-departementales", "titre": "Doctrines départementales", "description": "Doctrines propres au département.", "icone": "map" },
-    { "id": "consignes-operationnelles", "titre": "Consignes opérationnelles départementales", "description": "Consignes opérationnelles du département.", "icone": "clipboard" },
-    { "id": "secourisme", "titre": "Secourisme", "description": "GOSSUAP, GNR SUAP et autres référentiels de secourisme.", "icone": "heart" }
+    {
+      "id": "doctrines-nationales",
+      "titre": "Doctrines nationales",
+      "description": "GDO, GTO, RDP et autres doctrines nationales.",
+      "icone": "landmark"
+    },
+    {
+      "id": "doctrines-departementales",
+      "titre": "Doctrines départementales",
+      "description": "Doctrines propres au département.",
+      "icone": "map"
+    },
+    {
+      "id": "consignes-operationnelles",
+      "titre": "Consignes opérationnelles départementales",
+      "description": "Consignes opérationnelles du département.",
+      "icone": "clipboard"
+    },
+    {
+      "id": "secourisme",
+      "titre": "Secourisme",
+      "description": "GOSSUAP et autres référentiels de secourisme.",
+      "icone": "heart"
+    }
   ],
   "documents": [
-    { "id": "gto-exemple", "categorie": "doctrines-nationales", "titre": "GTO – EXEMPLE", "sousTitre": "Guide de techniques opérationnelles (exemple)", "motsCles": ["GTO", "exemple"], "fiche": "gto-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
-    { "id": "gdo-exemple", "categorie": "doctrines-nationales", "titre": "GDO – EXEMPLE", "sousTitre": "Guide de doctrine opérationnelle (exemple)", "motsCles": ["GDO", "exemple"], "fiche": "gdo-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
-    { "id": "doctrine-dept-exemple", "categorie": "doctrines-departementales", "titre": "Doctrine départementale – EXEMPLE", "sousTitre": "À remplacer par une doctrine du département", "motsCles": ["exemple"], "fiche": "doctrine-dept-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
-    { "id": "consigne-op-exemple", "categorie": "consignes-operationnelles", "titre": "Consigne opérationnelle – EXEMPLE", "sousTitre": "À remplacer par une consigne du département", "motsCles": ["exemple"], "fiche": "consigne-op-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
-    { "id": "gossuap-exemple", "categorie": "secourisme", "titre": "GOSSUAP – EXEMPLE", "sousTitre": "Document distinct du GNR SUAP (exemple)", "motsCles": ["GOSSUAP", "SUAP", "exemple"], "fiche": "gossuap-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
-    { "id": "gnr-suap-exemple", "categorie": "secourisme", "titre": "GNR SUAP – EXEMPLE", "sousTitre": "Document distinct du GOSSUAP (exemple)", "motsCles": ["GNR", "SUAP", "exemple"], "fiche": "gnr-suap-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true }
-  ]
+    {
+      "id": "gdo-operations-milieu-routier-2025",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO OPERATIONS MILIEU ROUTIER 2025",
+      "sousTitre": "PDF · 51.8 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO OPERATIONS MILIEU ROUTIER 2025.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-drones-aeriens-vr29",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO DRONES AERIENS VR29",
+      "sousTitre": "PDF · 21.5 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-DRONES-AERIENS-VR29.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-gaz-vd",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO GAZ VD",
+      "sousTitre": "PDF · 41.9 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-GAZ-VD.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-impm-v2",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO IMPM V2",
+      "sousTitre": "PDF · 14.0 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-IMPM-V2.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-interventions-bouteilles-de-gaz-soumises-incendie-choc-2017",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO Interventions bouteilles de gaz soumises incendie choc 2017",
+      "sousTitre": "PDF · 21.7 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-Interventions_bouteilles_de_gaz_soumises_incendie_choc_2017.pdf.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-interventions-sur-des-aeronefs-type-ulm-2017",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO Interventions sur des aeronefs type ULM 2017",
+      "sousTitre": "PDF · 2.1 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-Interventions_sur_des_aeronefs_type_ULM_2017 (1).pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-operations-presence-electricite",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO Operations Presence Electricite",
+      "sousTitre": "PDF · 11.5 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-Operations-Presence-Electricite.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO incendies de structures 2018 V2",
+      "sousTitre": "PDF · 3.5 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO-incendies-de-structures-2018-V2.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC",
+      "sousTitre": "PDF · 7.3 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO_2eme-edition-Prevention-risque-toxicite-fumees_BDFE_DGSCGC.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO FDF 1e edition 2021 BDFE DGSCGC",
+      "sousTitre": "PDF · 21.3 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO_FDF_1e-edition_2021_BDFE_DGSCGC.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gdo-ssuap-v1-1",
+      "categorie": "doctrines-nationales",
+      "titre": "GDO SSUAP V1.1",
+      "sousTitre": "PDF · 19.2 Mo",
+      "motsCles": [
+        "GDO"
+      ],
+      "pdf": "GDO/GDO_SSUAP_V1.1.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "go-ssuap",
+      "categorie": "secourisme",
+      "titre": "GO SSUAP",
+      "sousTitre": "PDF · 247.5 Mo",
+      "motsCles": [
+        "GOSSUAP",
+        "SUAP",
+        "secourisme"
+      ],
+      "pdf": "GO SSUAP.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies",
+      "categorie": "doctrines-nationales",
+      "titre": "GTO Engagement Milieux Vicies",
+      "sousTitre": "PDF · 12.2 Mo",
+      "motsCles": [
+        "GTO"
+      ],
+      "pdf": "GTO/GTO-Engagement-Milieux-Vicies.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction",
+      "categorie": "doctrines-nationales",
+      "titre": "GTO Etablissement Techniques Extinction",
+      "sousTitre": "PDF · 7.9 Mo",
+      "motsCles": [
+        "GTO"
+      ],
+      "pdf": "GTO/GTO-Etablissement-Techniques-Extinction 2025-03-02 19_58_52.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gto-sauvegarde-operationnelle",
+      "categorie": "doctrines-nationales",
+      "titre": "GTO Sauvegarde Operationnelle",
+      "sousTitre": "PDF · 11.4 Mo",
+      "motsCles": [
+        "GTO"
+      ],
+      "pdf": "GTO/GTO-Sauvegarde-Operationnelle.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gto-usarvf1",
+      "categorie": "doctrines-nationales",
+      "titre": "GTO USARVF1",
+      "sousTitre": "PDF · 29.0 Mo",
+      "motsCles": [
+        "GTO"
+      ],
+      "pdf": "GTO/GTO-USARVF1.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite",
+      "categorie": "doctrines-nationales",
+      "titre": "GTO Sauvetage Et Mise En Securite",
+      "sousTitre": "PDF · 19.8 Mo",
+      "motsCles": [
+        "GTO"
+      ],
+      "pdf": "GTO/GTO_Sauvetage-Et-Mise-En-Securite.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie",
+      "categorie": "doctrines-nationales",
+      "titre": "RDP Engagement en milieu vicié",
+      "sousTitre": "PDF · 6.7 Mo",
+      "motsCles": [
+        "RDP"
+      ],
+      "pdf": "RDP/RDP Engagement en milieu vicié.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle",
+      "categorie": "doctrines-nationales",
+      "titre": "RDP Sauvegarde opérationnelle",
+      "sousTitre": "PDF · 3.4 Mo",
+      "motsCles": [
+        "RDP"
+      ],
+      "pdf": "RDP/RDP Sauvegarde opérationnelle.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite",
+      "categorie": "doctrines-nationales",
+      "titre": "RDP Sauvetages et Mises en Sécurité",
+      "sousTitre": "PDF · 13.4 Mo",
+      "motsCles": [
+        "RDP"
+      ],
+      "pdf": "RDP/RDP Sauvetages et Mises en Sécurité.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2003-36 – Renfort sur intervention de secours en montagne",
+      "sousTitre": "PDF · 62 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2003-36 - renfort sur intervention de secours en montagne.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2004-06 – Intervention montagne",
+      "sousTitre": "PDF · 50 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2004-06 - intervention montagne.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2004-48 – Engagement des SP secteurs montagne",
+      "sousTitre": "PDF · 46 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2004-48 - engagement des SP secteurs montagne.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2005-07 – Engagement de moyens sur reseau autoroutier",
+      "sousTitre": "PDF · 103 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2005-07 - engagement de moyens sur reseau autoroutier.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2008-08 – Secours en montagne",
+      "sousTitre": "PDF · 112 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2008-08 - secours en montagne.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2011-07 – Accident ULM risque pyrotechnique",
+      "sousTitre": "PDF · 1.7 Mo",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2011-07 - accident ULM risque pyrotechnique.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2012-14 – Technique operationnelle pour intervenir sur les ascenseurs bloques",
+      "sousTitre": "PDF · 90 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2012-14 - technique operationnelle pour intervenir sur les ascenseurs bloques.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2013-04 – Regles sollicitation moyens aeriens CODIS 73 et 74 - ANNEXE - PDSM 2013",
+      "sousTitre": "PDF · 12.3 Mo",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2013-04 - regles sollicitation moyens aeriens CODIS 73 et 74 - ANNEXE - PDSM 2013.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2014-04 – Inter sur panneaux photovoltaiques",
+      "sousTitre": "PDF · 107 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2014-04 - inter sur panneaux photovoltaiques.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2014-06-pgr",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2014-06 – PGR",
+      "sousTitre": "PDF · 360 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2014-06 - PGR.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes",
+      "sousTitre": "PDF · 24.7 Mo",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2016-11 - prise en charge de victimes en situation multi victimes.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2019-003 – Intervention en milieu agricole",
+      "sousTitre": "PDF · 391 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS - 2019-003 - Intervention en milieu agricole.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines)",
+      "sousTitre": "PDF · 121 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS 2017-01 - interventions avec comportement agressif isole ou groupe (Violences Urbaines).pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2021-01 – RISQUE ELECTRIQUE",
+      "sousTitre": "PDF · 1.9 Mo",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/CONS 2021-01 RISQUE ELECTRIQUE.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "categorie": "consignes-operationnelles",
+      "titre": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles",
+      "sousTitre": "PDF · 307 Ko",
+      "motsCles": [
+        "consigne"
+      ],
+      "pdf": "consignes/cons - 2014-17 - tunnels routiers et ouvrages assimiles.pdf",
+      "dateMaj": "2026-12-03",
+      "exemple": false
+    }
+  ],
+  "pdfBaseUrl": "https://pub-6a705ede20b347f7aefe6ed8670fffac.r2.dev/"
 }

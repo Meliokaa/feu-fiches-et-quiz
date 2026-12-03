@@ -20,7 +20,7 @@ export const documentSchema = z.object({
   titre: z.string().min(1),
   sousTitre: z.string().default(""),
   motsCles: z.array(z.string()).default([]),
-  fiche: z.string().min(1),
+  fiche: z.string().min(1).optional(),
   pdf: z.string().optional(),
   version: z.string().default(""),
   dateMaj: z.string().default(""),
@@ -28,7 +28,7 @@ export const documentSchema = z.object({
 });
 
 export const librarySchema = z
-  .object({ categories: z.array(categorySchema), documents: z.array(documentSchema) })
+  .object({ pdfBaseUrl: z.string().url().optional(), categories: z.array(categorySchema), documents: z.array(documentSchema) })
   .superRefine((lib, ctx) => {
     const cats = new Set(lib.categories.map((c) => c.id));
     const ids = new Set<string>();
@@ -43,6 +43,14 @@ export const librarySchema = z
 
 export type Library = z.infer<typeof librarySchema>;
 export type LibraryDocument = z.infer<typeof documentSchema>;
+
+// PDFs may be absolute URLs, keys under the library's pdfBaseUrl (Cloudflare R2), or files in /public/documents.
+export function pdfUrl(pdf: string, pdfBaseUrl?: string): string {
+  if (/^https?:\/\//.test(pdf)) return pdf;
+  const encoded = pdf.split("/").map(encodeURIComponent).join("/");
+  if (pdfBaseUrl) return (pdfBaseUrl.endsWith("/") ? pdfBaseUrl : pdfBaseUrl + "/") + encoded;
+  return assetUrl(`documents/${encoded}`);
+}
 
 export function parseLibrary(data: unknown, file = "data/library.json"): Library {
   const r = librarySchema.safeParse(data);
