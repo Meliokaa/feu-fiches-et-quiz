@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- 100% static, browser-only: no backend, database, Lovable Cloud, AI or external API calls (user requirement; hosted on GitHub Pages).
+- Routing uses hash history (`#/…`) and the app renders client-only behind `<ClientOnly>` in __root, so the server never renders route HTML (the hash is invisible to the server, and SSR HTML would mismatch).
+- `bun run build:github` (GITHUB_PAGES=1) builds a SPA with `base: "./"` and post-processes `dist/client` via scripts/github-pages-postbuild.mjs; the workflow is .github/workflows/pages.yml. Keep the default build working for Lovable publishing too.
+- All content lives in /public/data (JSON) and /public/documents (Markdown fiches + PDFs), fetched at runtime with URLs built by `assetUrl()` from `import.meta.env.BASE_URL`: the user edits it on GitHub without touching code.
+- Content files are validated with zod schemas in src/lib (library: content.ts, quiz: quiz-schema.ts) and errors name the file and field.
+- localStorage goes only through src/lib/storage.ts (versioned prefix, try/catch, in-memory fallback).
+- Never invent operational values; placeholder content is flagged `exemple: true` and shows « EXEMPLE – À REMPLACER ».

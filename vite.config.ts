@@ -9,10 +9,15 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// GITHUB_PAGES=1 builds a fully static single-page app with relative paths (see .github/workflows).
+const githubPages = process.env["GITHUB_PAGES"] === "1";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    ...(githubPages ? { spa: { enabled: true } } : {}),
   },
+  ...(githubPages ? { vite: { base: "./" } } : {}),
 });

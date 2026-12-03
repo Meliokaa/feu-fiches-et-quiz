@@ -1,0 +1,16 @@
+{
+  "categories": [
+    { "id": "doctrines-nationales", "titre": "Doctrines nationales", "description": "GTO, GDO et autres doctrines nationales.", "icone": "landmark" },
+    { "id": "doctrines-departementales", "titre": "Doctrines départementales", "description": "Doctrines propres au département.", "icone": "map" },
+    { "id": "consignes-operationnelles", "titre": "Consignes opérationnelles départementales", "description": "Consignes opérationnelles du département.", "icone": "clipboard" },
+    { "id": "secourisme", "titre": "Secourisme", "description": "GOSSUAP, GNR SUAP et autres référentiels de secourisme.", "icone": "heart" }
+  ],
+  "documents": [
+    { "id": "gto-exemple", "categorie": "doctrines-nationales", "titre": "GTO – EXEMPLE", "sousTitre": "Guide de techniques opérationnelles (exemple)", "motsCles": ["GTO", "exemple"], "fiche": "gto-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
+    { "id": "gdo-exemple", "categorie": "doctrines-nationales", "titre": "GDO – EXEMPLE", "sousTitre": "Guide de doctrine opérationnelle (exemple)", "motsCles": ["GDO", "exemple"], "fiche": "gdo-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
+    { "id": "doctrine-dept-exemple", "categorie": "doctrines-departementales", "titre": "Doctrine départementale – EXEMPLE", "sousTitre": "À remplacer par une doctrine du département", "motsCles": ["exemple"], "fiche": "doctrine-dept-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
+    { "id": "consigne-op-exemple", "categorie": "consignes-operationnelles", "titre": "Consigne opérationnelle – EXEMPLE", "sousTitre": "À remplacer par une consigne du département", "motsCles": ["exemple"], "fiche": "consigne-op-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
+    { "id": "gossuap-exemple", "categorie": "secourisme", "titre": "GOSSUAP – EXEMPLE", "sousTitre": "Document distinct du GNR SUAP (exemple)", "motsCles": ["GOSSUAP", "SUAP", "exemple"], "fiche": "gossuap-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true },
+    { "id": "gnr-suap-exemple", "categorie": "secourisme", "titre": "GNR SUAP – EXEMPLE", "sousTitre": "Document distinct du GOSSUAP (exemple)", "motsCles": ["GNR", "SUAP", "exemple"], "fiche": "gnr-suap-exemple.md", "version": "EXEMPLE", "dateMaj": "2026-12-03", "exemple": true }
+  ]
+}
