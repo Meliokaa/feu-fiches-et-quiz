@@ -3,13 +3,13 @@
     {
       "id": "doctrines-nationales",
       "titre": "Doctrines nationales",
-      "description": "GDO, GTO, RDP et autres doctrines nationales.",
+      "description": "GDO, GTO et autres doctrines nationales.",
       "icone": "landmark"
     },
     {
       "id": "doctrines-departementales",
       "titre": "Doctrines départementales",
-      "description": "Doctrines propres au département.",
+      "description": "RDP, GDR et autres doctrines du département.",
       "icone": "map"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "id": "rdp-engagement-en-milieu-vicie",
-      "categorie": "doctrines-nationales",
+      "categorie": "doctrines-departementales",
       "titre": "RDP Engagement en milieu vicié",
       "sousTitre": "PDF · 6.7 Mo",
       "motsCles": [
@@ -246,7 +246,7 @@
     },
     {
       "id": "rdp-sauvegarde-operationnelle",
-      "categorie": "doctrines-nationales",
+      "categorie": "doctrines-departementales",
       "titre": "RDP Sauvegarde opérationnelle",
       "sousTitre": "PDF · 3.4 Mo",
       "motsCles": [
@@ -258,7 +258,7 @@
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite",
-      "categorie": "doctrines-nationales",
+      "categorie": "doctrines-departementales",
       "titre": "RDP Sauvetages et Mises en Sécurité",
       "sousTitre": "PDF · 13.4 Mo",
       "motsCles": [
