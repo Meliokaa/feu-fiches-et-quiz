@@ -38,3 +38,5 @@ use the editor.
 - localStorage goes only through src/lib/storage.ts (versioned prefix, try/catch, in-memory fallback).
 - Never invent operational values; placeholder content is flagged `exemple: true` and shows « EXEMPLE – À REMPLACER ».
 - PDFs are hosted in the Cloudflare R2 bucket `pdf-firefight` (too large for GitHub's 100 MB limit); library.json `pdfBaseUrl` points at its public r2.dev URL and each document's `pdf` is the object key.
+- Games: rules in plain TS under src/lib/<game>/ (no React/canvas), rendering and UI in src/components/games/; content in public/data/games/*.json validated by zod (testable, editable without code).
+- Leaderboards are local top-10 per game via src/lib/scores.ts (static site, no shared server).
