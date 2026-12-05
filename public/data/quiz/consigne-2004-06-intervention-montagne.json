@@ -1,0 +1,97 @@
+{
+  "document": "consigne-2004-06-intervention-montagne",
+  "questions": [
+    {
+      "id": "consigne-2004-06-intervention-montagne-q01",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "facile",
+      "enonce": "Qui assure le rôle de conseiller technique pour le CTA/CODIS et la chaîne de commandement ?",
+      "explication": "Le document attribue cette fonction au référent montagne, interface avec l’EDSM.",
+      "source": "Référent montagne",
+      "type": "qcm-unique",
+      "choix": [
+        "Le référent montagne",
+        "Le chef de groupe territorial",
+        "Le chef d’agrès",
+        "Le témoin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q02",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "modere",
+      "enonce": "Quel seuil indicatif de marche non technique permet de considérer une victime proche d’une voie carrossable ?",
+      "explication": "La consigne retient la notion de 10 à 15 minutes de déplacement à pied non technique.",
+      "source": "A. Maurienne et Tarentaise",
+      "type": "qcm-unique",
+      "choix": [
+        "5 à 10 minutes",
+        "10 à 15 minutes",
+        "20 à 30 minutes",
+        "Plus de 30 minutes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q03",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "facile",
+      "enonce": "Pour une victime isolée en Maurienne ou Tarentaise, l’appel est transféré par conférence aux secours en montagne de permanence.",
+      "explication": "La consigne décrit ce transfert et demande à l’opérateur de renseigner ARTEMIS.",
+      "source": "A. Maurienne et Tarentaise",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q04",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "modere",
+      "enonce": "Quelle base de données l’opérateur doit-il renseigner dans ce cas ?",
+      "explication": "Le texte nomme explicitement la base de données ARTEMIS.",
+      "source": "A. Victime isolée",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "ARTEMIS"
+      ]
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q05",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "modere",
+      "enonce": "À Chambéry, si une victime isolée nécessite un hélicoptère, avec qui le CTA établit-il si possible une conférence ?",
+      "explication": "La procédure prévoit une conférence avec le référent montagne et la base territorialement compétente.",
+      "source": "B. Victime isolée",
+      "type": "qcm-unique",
+      "choix": [
+        "Le référent montagne et la base d’hélicoptère compétente",
+        "Le seul CIS territorial",
+        "Le témoin et le service des pistes",
+        "Le chef de groupe et le SAMU"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q06",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "difficile",
+      "enonce": "En règle générale, les moyens terrestres sont engagés vers la victime isolée à Chambéry.",
+      "explication": "La consigne précise qu’en règle générale des moyens terrestres sont engagés et se dirigent vers la victime.",
+      "source": "B. Victime isolée",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-q07",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "facile",
+      "enonce": "Quel interlocuteur détermine les moyens et personnels lorsqu’un service demande un renfort de sapeurs-pompiers ?",
+      "explication": "Une conférence téléphonique avec le référent montagne détermine les moyens et personnels à engager.",
+      "source": "C. Renfort en personnel",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "référent montagne"
+      ]
+    }
+  ]
+}

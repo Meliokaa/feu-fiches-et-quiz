@@ -1,0 +1,111 @@
+{
+  "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+  "questions": [
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q01",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "facile",
+      "enonce": "Quel est l’objet principal de la consigne opérationnelle 2012-14 ?",
+      "explication": "La consigne décrit la technique opérationnelle pour intervenir sur un ascenseur bloqué avec des personnes à l’intérieur.",
+      "source": "Consigne opérationnelle 2012-14, Objet",
+      "type": "qcm-unique",
+      "choix": ["Intervenir sur un ascenseur bloqué avec des personnes à l’intérieur", "Contrôler périodiquement les ascenseurs", "Former les techniciens de maintenance", "Secourir les personnes bloquées dans un véhicule"],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q02",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "facile",
+      "enonce": "Quel effectif et quel véhicule la consigne prévoit-elle pour l’engagement ?",
+      "explication": "L’engagement indiqué est de trois sapeurs-pompiers au VTU, avec obligation d’engager un chef d’agrès.",
+      "source": "Consigne opérationnelle 2012-14, Engagement du personnel",
+      "type": "reponse-courte",
+      "reponsesAcceptees": ["3 sapeurs-pompiers au VTU", "trois sapeurs-pompiers au VTU", "3 au VTU"]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q03",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "modere",
+      "enonce": "Qui peut assurer la fonction de chef d’agrès selon la consigne ?",
+      "explication": "Le chef d’agrès doit être un sous-officier ou un caporal titulaire du DIV2.",
+      "source": "Consigne opérationnelle 2012-14, Engagement du personnel",
+      "type": "qcm-multiple",
+      "choix": ["Un sous-officier", "Un caporal titulaire du DIV2", "Tout caporal sans condition", "Un technicien de maintenance uniquement"],
+      "reponses": [0, 1]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q04",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "modere",
+      "enonce": "Quelle consigne de sécurité faut-il transmettre aux personnes bloquées ?",
+      "explication": "Il faut leur indiquer de rester au fond de la cabine et de ne sortir que sur ordre des sapeurs-pompiers.",
+      "source": "Consigne opérationnelle 2012-14, Procédure — reconnaissance",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q05",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "modere",
+      "enonce": "Quels moyens matériels sont prévus dans la rubrique « Moyens » ?",
+      "explication": "La rubrique cite les clefs ascenseur, deux portatifs au minimum et un lot de balisage.",
+      "source": "Consigne opérationnelle 2012-14, Moyens",
+      "type": "qcm-multiple",
+      "choix": ["Clefs ascenseur", "Au minimum deux portatifs", "Un lot de balisage", "Une caméra thermique obligatoire"],
+      "reponses": [0, 1, 2]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q06",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Quel code sinistre correspond à une société injoignable ?",
+      "explication": "Le code 6211 est attribué au cas « Société injoignable » et l’intervention est indiquée comme payante.",
+      "source": "Consigne opérationnelle 2012-14, Déclenchement — codes sinistres",
+      "type": "reponse-courte",
+      "reponsesAcceptees": ["6211"]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q07",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Pour une machinerie non accessible, que prévoit la consigne si l’armoire de commande ne contient pas d’instructions ?",
+      "explication": "Il faut contacter l’ascensoriste via le CTA/CODIS pour obtenir le déplacement d’un technicien dans des délais compatibles avec l’intervention, ou des instructions de commande par téléphone.",
+      "source": "Consigne opérationnelle 2012-14, Procédure — machinerie non accessible",
+      "type": "qcm-unique",
+      "choix": ["Contacter l’ascensoriste via le CTA/CODIS pour un technicien ou des instructions téléphoniques", "Forcer immédiatement les portes palières", "Attendre sans contacter personne", "Rétablir l’alimentation puis quitter les lieux"],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q08",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Quel code désigne un secours urgent en prompt secours non payant ?",
+      "explication": "La liste des codes sinistres associe le code 6210 à l’ascenseur secours urgent et précise que l’intervention n’est pas payante.",
+      "source": "Consigne opérationnelle 2012-14, Déclenchement — codes sinistres",
+      "type": "qcm-unique",
+      "choix": ["6212", "6210", "6213", "6211"],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q09",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "modere",
+      "enonce": "Après le dégagement, quelles vérifications ou mesures de sécurité la consigne demande-t-elle ?",
+      "explication": "Après le dégagement, il faut vérifier le verrouillage de toutes les portes palières et l’absence d’autres dangers, puis poser la signalétique « HORS SERVICE » sur les portes donnant accès aux cages d’ascenseurs.",
+      "source": "Consigne opérationnelle 2012-14, Procédure — après dégagement",
+      "type": "qcm-multiple",
+      "choix": ["Vérifier le verrouillage de toutes les portes palières", "Vérifier l’absence d’autres dangers", "Poser les autocollants « HORS SERVICE » sur les accès aux cages d’ascenseurs", "Remettre systématiquement l’ascenseur en service"],
+      "reponses": [0, 1, 2]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-q10",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Quel code sinistre s’applique si la société est inconnue en raison de l’absence de plaque d’identification de l’ascensoriste dans la cabine ?",
+      "explication": "La consigne attribue le code 6213 à cette situation et qualifie l’intervention de payante.",
+      "source": "Consigne opérationnelle 2012-14, Déclenchement — codes sinistres",
+      "type": "reponse-courte",
+      "reponsesAcceptees": ["6213"]
+    }
+  ]
+}

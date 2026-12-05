@@ -5,114 +5,100 @@
       "id": "gdo-operations-presence-electricite-q01",
       "document": "gdo-operations-presence-electricite",
       "niveau": "facile",
-      "enonce": "Quel est le rôle général du guide ?",
-      "explication": "Il constitue une référence adaptable pour sécuriser les actions des intervenants.",
-      "source": "Préface",
+      "enonce": "Quel est le sujet opérationnel central de ce guide ?",
+      "explication": "La préface identifie l’électricité comme le sujet du GDO et évoque les innovations énergétiques et les nouvelles solutions de service.",
+      "source": "GDO présence d’électricité",
       "type": "qcm-unique",
       "choix": [
-        "Imposer un cadre juridique unique",
-        "Guider les actions en sécurité selon les situations",
-        "Remplacer les exploitants",
-        "Définir seulement les installations"
+        "La prise en compte du risque électrique",
+        "La lutte contre les feux de forêt",
+        "La conduite des secours en montagne",
+        "La gestion des matières infectieuses"
       ],
-      "reponse": 1
+      "reponse": 0
     },
     {
       "id": "gdo-operations-presence-electricite-q02",
       "document": "gdo-operations-presence-electricite",
       "niveau": "facile",
-      "enonce": "Quelle séquence de principes opérationnels le chapitre 5 présente-t-il ?",
-      "explication": "Le chapitre présente analyser, stabiliser et maîtriser.",
-      "source": "Chapitre 5, principes opérationnels",
-      "type": "qcm-unique",
-      "choix": [
-        "Analyser, stabiliser, maîtriser",
-        "Alerter, isoler, évacuer",
-        "Couper, consigner, éteindre",
-        "Reconnaître, ventiler, déblayer"
-      ],
-      "reponse": 0
+      "enonce": "Pourquoi faut-il identifier la présence d’installations électriques avant d’agir ?",
+      "explication": "Le guide est consacré à la sécurité et aux conduites opérationnelles en présence d’électricité.",
+      "source": "GDO présence d’électricité",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q03",
       "document": "gdo-operations-presence-electricite",
       "niveau": "modere",
-      "enonce": "Le guide traite-t-il des installations photovoltaïques et du stockage par batteries ?",
-      "explication": "Ces sujets apparaissent dans le guide, notamment dans les chapitres sur connaissances générales et risques.",
-      "source": "Chapitres 1 et 2",
+      "enonce": "Le guide traite-t-il à la fois de l’électricité statique, de la foudre et de l’électricité dynamique ?",
+      "explication": "Le chapitre « L’électricité » comporte des sections consacrées à l’électricité statique, à la foudre et à l’électricité dynamique.",
+      "source": "GDO présence d’électricité",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": false
     },
     {
       "id": "gdo-operations-presence-electricite-q04",
       "document": "gdo-operations-presence-electricite",
       "niveau": "modere",
-      "enonce": "Quelles possibilités de mise en sécurité sont citées ?",
-      "explication": "Le chapitre 3 distingue mise hors tension, consignation et matériel spécifique de sécurité.",
-      "source": "Chapitre 3, sécurité des intervenants",
-      "type": "qcm-multiple",
-      "choix": [
-        "Mise hors tension",
-        "Consignation",
-        "Matériel spécifique de sécurité",
-        "Désactivation permanente sans vérification"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "enonce": "Quelle source de production électrique fait l’objet d’une section détaillée ?",
+      "explication": "La table des matières consacre une section aux installations photovoltaïques, à leur fonctionnement, leur signalisation et leurs types.",
+      "source": "GDO présence d’électricité",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "photovoltaïque",
+        "installations photovoltaïques",
+        "photovoltaisme"
       ]
     },
     {
       "id": "gdo-operations-presence-electricite-q05",
       "document": "gdo-operations-presence-electricite",
       "niveau": "difficile",
-      "enonce": "Que signifie BMS ?",
-      "explication": "Le texte développe BMS par Battery Management System.",
-      "source": "Chapitre 4, système de gestion de la batterie",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "Battery Management System",
-        "Battery management system"
-      ]
-    },
-    {
-      "id": "gdo-operations-presence-electricite-q06",
-      "document": "gdo-operations-presence-electricite",
-      "niveau": "modere",
-      "enonce": "La conduite des opérations comprend-elle un zonage opérationnel ?",
-      "explication": "Le chapitre 5 commence par le zonage opérationnel.",
-      "source": "Chapitre 5, conduite des opérations",
+      "enonce": "Le guide aborde-t-il les systèmes de stockage électrochimique ?",
+      "explication": "La table des matières comprend une partie consacrée aux systèmes de stockage de l’énergie et aux systèmes de stockage électrochimique.",
+      "source": "GDO présence d’électricité",
       "type": "vrai-faux",
       "reponse": true
     },
     {
-      "id": "gdo-operations-presence-electricite-q07",
+      "id": "gdo-operations-presence-electricite-q06",
       "document": "gdo-operations-presence-electricite",
-      "niveau": "difficile",
-      "enonce": "Quelle thématique aborde le chapitre 3 ?",
-      "explication": "Le chapitre 3 porte sur la sécurité des intervenants.",
-      "source": "Chapitre 3",
+      "niveau": "facile",
+      "enonce": "Quel type d’installation de production décentralisée est abordé dans le guide ?",
+      "explication": "La table des matières recense les installations photovoltaïques comme l’une des installations de production abordées.",
+      "source": "GDO présence d’électricité",
       "type": "qcm-unique",
       "choix": [
-        "Construction des installations",
-        "Sécurité des intervenants",
-        "Facturation",
-        "Maintenance des réseaux"
+        "Installations photovoltaïques",
+        "Éoliennes offshore uniquement",
+        "Centrales nucléaires uniquement",
+        "Réseaux ferroviaires uniquement"
       ],
-      "reponse": 1
+      "reponse": 0
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q07",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Le guide comprend-il une partie sur le réseau de transport de l’électricité ?",
+      "explication": "La table des matières comprend une section intitulée « Le réseau de transport de l’électricité ». ",
+      "source": "GDO présence d’électricité",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q08",
       "document": "gdo-operations-presence-electricite",
-      "niveau": "facile",
-      "enonce": "Quel type de guide est le document source ?",
-      "explication": "La couverture le désigne comme guide de doctrine opérationnelle.",
-      "source": "Couverture",
+      "niveau": "difficile",
+      "enonce": "Quel est l’objectif des mesures de sécurité face au risque électrique ?",
+      "explication": "La préface présente ce guide comme une référence adaptable aux situations rencontrées en opération afin de sécuriser les actions des intervenants.",
+      "source": "GDO présence d’électricité",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "Guide de doctrine opérationnelle",
-        "doctrine opérationnelle"
+        "protéger les intervenants",
+        "protection des intervenants",
+        "sécurité des intervenants"
       ]
     }
   ]

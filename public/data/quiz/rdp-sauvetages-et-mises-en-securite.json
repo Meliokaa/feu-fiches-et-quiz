@@ -1,0 +1,125 @@
+{
+  "document": "rdp-sauvetages-et-mises-en-securite",
+  "questions": [
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q01",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Qui donne priorité aux opérations de sauvetage et de mise en sécurité ?",
+      "explication": "Le commandant des opérations de secours en fait une priorité.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "commandant des opérations de secours",
+        "COS"
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q02",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quels moyens sont couverts par ce référentiel ?",
+      "explication": "Échelles à mains, moyens élévateurs aériens et LSPCC.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "qcm-multiple",
+      "choix": [
+        "Échelles à mains",
+        "Moyens élévateurs aériens",
+        "Lot de sauvetage et de protection contre les chutes",
+        "Engins agricoles"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q03",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "À quoi servent connaissance et entraînement selon le préambule ?",
+      "explication": "À maîtriser les techniques, garder la lucidité et mener les opérations en sécurité.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "qcm-unique",
+      "choix": [
+        "Maîtriser les techniques et agir en sécurité",
+        "Remplacer la formation",
+        "Éviter l’évaluation",
+        "Supprimer la préparation"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q04",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : le référentiel peut évoluer selon les retours d’expérience et la doctrine.",
+      "explication": "Le préambule prévoit des mises à jour selon retours d’expérience et évolutions.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q05",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "À qui le référentiel est-il destiné ?",
+      "explication": "Aux personnels impliqués dans les interventions et aux formateurs.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "qcm-multiple",
+      "choix": [
+        "Personnels impliqués dans les interventions",
+        "Formateurs",
+        "Uniquement aux exploitants",
+        "Uniquement au public"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q06",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle notion figure dans la partie accompagnement et dégagement ?",
+      "explication": "Les techniques de dégagement d’urgence.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "dégagement d’urgence",
+        "techniques de dégagement d’urgence"
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q07",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : le document affirme que toutes les situations opérationnelles sont identiques.",
+      "explication": "Il dit au contraire que chaque situation présente des particularités.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q08",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quels matériels spécifiques sont abordés au chapitre 1 ?",
+      "explication": "Le coussin de sauvetage et la civière bariatrique.",
+      "source": "rdp-sauvetages-et-mises-en-securite",
+      "type": "qcm-multiple",
+      "choix": [
+        "Coussin de sauvetage",
+        "Civière bariatrique",
+        "Lance canon",
+        "Détecteur de gaz"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    }
+  ]
+}

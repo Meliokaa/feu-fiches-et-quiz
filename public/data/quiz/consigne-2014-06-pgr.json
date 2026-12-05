@@ -1,0 +1,127 @@
+{
+  "document": "consigne-2014-06-pgr",
+  "questions": [
+    {
+      "id": "consigne-2014-06-pgr-q01",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Quel est l’objectif général de la PGR ?",
+      "explication": "La consigne vise notamment la maîtrise du risque, le maintien du dialogue et l’amélioration des procédures.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "Garantir la maîtrise des risques et coordonner les acteurs",
+        "Remplacer les opérateurs de réseau",
+        "Éviter tout retour d’expérience",
+        "Supprimer l’intervention des forces de l’ordre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-06-pgr-q02",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Le gaz naturel est-il plus léger ou plus lourd que l’air ?",
+      "explication": "Le texte indique une densité égale à 0,6 et précise que le gaz naturel est plus léger que l’air.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "plus léger",
+        "plus leger",
+        "léger",
+        "leger"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q03",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Quel est le domaine d’explosibilité du gaz naturel dans l’air selon la consigne ?",
+      "explication": "La consigne donne une LIE de 5 % et une LSE de 15 %.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "De 5 % à 15 %",
+        "De 0 % à 5 %",
+        "De 15 % à 20 %",
+        "De 20 % à 50 %"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-06-pgr-q04",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Que mesure un explosimètre ?",
+      "explication": "Le document explique qu’il ne mesure pas directement une concentration, mais un pourcentage par rapport à la LIE.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "consigne-2014-06-pgr-q05",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "difficile",
+      "enonce": "Quelles sont les deux alarmes de l’explosimètre citées ?",
+      "explication": "Le texte mentionne deux alarmes, à 10 % et 30 % de la LIE.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "qcm-multiple",
+      "choix": [
+        "10 % de la LIE",
+        "20 % de la LIE",
+        "30 % de la LIE",
+        "50 % de la LIE"
+      ],
+      "reponses": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q06",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Quelles catégories de scénario de fuite sont recensées ?",
+      "explication": "La section sur les scénarios énumère ces quatre configurations.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "qcm-multiple",
+      "choix": [
+        "Fuite fermée",
+        "Fuite ouverte",
+        "Fuite dans un bâtiment",
+        "Fuite enflammée",
+        "Fuite sous-marine"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q07",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Quelle est la composition principale du gaz naturel indiquée ?",
+      "explication": "La consigne indique que le gaz naturel est majoritairement composé de méthane (CH4).",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "méthane",
+        "methane",
+        "CH4"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q08",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "difficile",
+      "enonce": "Pour quelle raison la probabilité d’explosion augmente-t-elle si la fuite persiste ?",
+      "explication": "Le document indique explicitement que la probabilité d’explosion augmente avec le temps si la fuite persiste.",
+      "source": "Consigne PGR – fuite de gaz",
+      "type": "vrai-faux",
+      "reponse": true
+    }
+  ]
+}

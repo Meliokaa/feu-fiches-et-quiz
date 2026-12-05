@@ -1,0 +1,129 @@
+{
+  "document": "gdo-operations-milieu-routier-2025",
+  "questions": [
+    {
+      "id": "gdo-operations-milieu-routier-2025-q01",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "facile",
+      "enonce": "Quel est l’objet du guide ?",
+      "explication": "Le titre du document précise son champ : opérations de secours en milieu routier.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "opérations de secours en milieu routier",
+        "milieu routier"
+      ]
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q02",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "facile",
+      "enonce": "Le guide est-il destiné à aider les primo-intervenants à comprendre l’environnement routier ?",
+      "explication": "La préface indique qu’il présente le milieu routier et ses risques pour une meilleure compréhension par les premiers intervenants.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q03",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Quels types d’événements routiers sont cités dans la préface ?",
+      "explication": "La préface cite ces situations et souligne leurs effets sur l’environnement.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "qcm-multiple",
+      "choix": [
+        "Accidents de circulation",
+        "Incendies",
+        "Autres sinistres",
+        "Interventions exclusivement médicales"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q04",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Quelle caractéristique opérationnelle est mise en avant dans la préface ?",
+      "explication": "Le document demande de prendre en compte l’événement et ses effets sur l’environnement.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "qcm-unique",
+      "choix": [
+        "Considérer l’environnement global",
+        "Se limiter au véhicule accidenté",
+        "Ignorer les effets induits",
+        "Ne considérer que les victimes"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q05",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "difficile",
+      "enonce": "Quels exemples de nouvelles énergies du véhicule sont explicitement nommés ?",
+      "explication": "La préface évoque les évolutions technologiques et le verdissement des flottes, notamment batteries lithium et hydrogène.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "qcm-multiple",
+      "choix": [
+        "Batterie lithium",
+        "Hydrogène",
+        "Charbon",
+        "Vapeur"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q06",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "facile",
+      "enonce": "Le guide couvre-t-il uniquement les accidents de circulation ?",
+      "explication": "La préface comprend aussi la lutte contre un incendie ou tout autre sinistre en environnement routier.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q07",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Quelles installations de recharge sont traitées dans la structure du guide ?",
+      "explication": "La table des matières recense les installations de recharge en ces quatre énergies.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "qcm-multiple",
+      "choix": [
+        "Électricité",
+        "Hydrogène",
+        "Gaz naturel",
+        "GNL",
+        "Bois"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q08",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "difficile",
+      "enonce": "Quelle édition et quelle année figurent sur la couverture ?",
+      "explication": "La couverture mentionne DSP/SDDRH/BDFE, juillet 2025 et 1ère édition.",
+      "source": "GDO opérations de secours en milieu routier 2025",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "première édition, juillet 2025",
+        "1ère édition juillet 2025",
+        "juillet 2025"
+      ]
+    }
+  ]
+}

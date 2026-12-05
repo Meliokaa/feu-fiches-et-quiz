@@ -1,0 +1,142 @@
+{
+  "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+  "questions": [
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q01",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Quels facteurs météorologiques sont traités dans les caractéristiques ?",
+      "explication": "Température, humidité relative de l’air et vent.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "qcm-multiple",
+      "choix": [
+        "Température",
+        "Humidité relative",
+        "Vent",
+        "Pression sanguine"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q02",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Quels types de feu sont distingués ?",
+      "explication": "Feux de sols, feux de surface et feux de cimes.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "qcm-multiple",
+      "choix": [
+        "Feux de sols",
+        "Feux de surface",
+        "Feux de cimes",
+        "Feux de cheminée"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q03",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "Quels modes de propagation sont présentés ?",
+      "explication": "Conduction, rayonnement, convection et sautes de feu.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "qcm-multiple",
+      "choix": [
+        "Conduction",
+        "Rayonnement",
+        "Convection",
+        "Sautes de feu",
+        "Évaporation"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q04",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : la lecture du feu inclut vue, ouïe et odorat.",
+      "explication": "Ces trois sens sont des sous-sections de la lecture du feu.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q05",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Quels milieux sont nommés dans la partie environnement ?",
+      "explication": "Massifs forestiers, espaces cultivés, déprise agricole et interfaces péri-urbaines ou bâties.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "qcm-multiple",
+      "choix": [
+        "Massifs forestiers",
+        "Espaces cultivés",
+        "Espaces en déprise agricole",
+        "Interfaces péri-urbaines ou bâties",
+        "Milieux marins"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q06",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "Quels risques figurent dans le chapitre 2 ?",
+      "explication": "Risques liés à l’environnement et risques pour les personnes.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "qcm-multiple",
+      "choix": [
+        "Risques liés à l’environnement",
+        "Risques pour les personnes",
+        "Risques liés à l’activité",
+        "Risques nucléaires seulement"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q07",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : le guide comprend une partie sur la sécurité individuelle et collective des équipages.",
+      "explication": "Les sections traitent de la sécurité collective et individuelle.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q08",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Quel indice figure parmi les indices de danger ?",
+      "explication": "L’indice forêt météo.",
+      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "indice forêt météo",
+        "IFM"
+      ]
+    }
+  ]
+}

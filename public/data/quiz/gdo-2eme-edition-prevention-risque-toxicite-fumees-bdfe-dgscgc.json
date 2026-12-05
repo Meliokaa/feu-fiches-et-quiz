@@ -1,0 +1,117 @@
+{
+  "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+  "questions": [
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q01",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Quel est le sujet central de ce guide ?",
+      "explication": "Le titre du guide porte sur la prévention des risques liés à la toxicité des fumées.",
+      "source": "Titre",
+      "type": "qcm-unique",
+      "choix": [
+        "La prévention des risques liés à la toxicité des fumées",
+        "Le secours en montagne",
+        "La prise en charge multi-victimes",
+        "La lutte contre les gaz domestiques"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q02",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Quel sujet figure au chapitre 1 ?",
+      "explication": "Le chapitre 1 est consacré aux caractéristiques des fumées d’incendie.",
+      "source": "Chapitre 1",
+      "type": "qcm-unique",
+      "choix": [
+        "Caractéristiques des fumées d’incendie",
+        "Engagement en montagne",
+        "Damage control",
+        "Évacuation aérienne"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q03",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Le guide distingue le cas des feux de forêts et d’espaces naturels.",
+      "explication": "Une sous-partie spécifique traite de ce cas.",
+      "source": "Chapitre 1, toxicité des fumées",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q04",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Parmi ces thèmes, lequel concerne une voie de pénétration évoquée ?",
+      "explication": "Le chapitre traite de l’absorption, de l’adsorption et des voies de pénétration.",
+      "source": "Chapitre 1, exposition des personnels",
+      "type": "qcm-unique",
+      "choix": [
+        "L’absorption",
+        "Le balisage routier",
+        "Le triage",
+        "La radio"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q05",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Quel dispositif est abordé dans le chapitre sur la prévention dans les centres ?",
+      "explication": "Le chapitre 2 comprend une section sur le circuit « sale-propre ».",
+      "source": "Chapitre 2",
+      "type": "qcm-unique",
+      "choix": [
+        "Le circuit « sale-propre »",
+        "La ligne de vie",
+        "Le garrot tourniquet",
+        "La DZ de convergence"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q06",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Le guide traite des mesures pendant l’opération et après l’opération.",
+      "explication": "Les chapitres 3 et 4 portent respectivement sur ces phases.",
+      "source": "Chapitres 3 et 4",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q07",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "Quel thème est explicitement inclus dans la phase après opération ?",
+      "explication": "Le chapitre 4 comporte une section sur la désorption et le séchage au retour.",
+      "source": "Chapitre 4",
+      "type": "qcm-unique",
+      "choix": [
+        "Désorption et séchage au retour d’intervention",
+        "Engagement du PGHM",
+        "Utilisation d’ARTEMIS",
+        "Pose de garrot"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q08",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Quel circuit organisationnel est nommé « sale-propre » ?",
+      "explication": "Le guide intitule une section du chapitre 2 « Le circuit sale-propre ».",
+      "source": "Chapitre 2",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sale-propre"
+      ]
+    }
+  ]
+}

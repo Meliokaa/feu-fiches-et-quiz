@@ -1,0 +1,119 @@
+{
+  "document": "gto-sauvetage-et-mise-en-securite",
+  "questions": [
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q01",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "facile",
+      "enonce": "Quelle priorité le COS peut-il assigner aux opérations de sauvetage et de mise en sécurité ?",
+      "explication": "La préface précise que ces opérations sont la priorité du COS lors de nombreuses missions.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q02",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "facile",
+      "enonce": "Que présente principalement le guide ?",
+      "explication": "La préface évoque les matériels, les principes fondamentaux et les techniques à mettre en œuvre.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "qcm-multiple",
+      "choix": [
+        "Matériels utilisables",
+        "Principes fondamentaux",
+        "Techniques opérationnelles",
+        "Règles de fiscalité"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q03",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Quelles qualités d’exécution sont requises ?",
+      "explication": "La préface souligne ces qualités dans l’exécution des gestes.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sang-froid, célérité et précision",
+        "sang-froid",
+        "célérité",
+        "précision"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q04",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel rythme d’entraînement le guide estime-t-il nécessaire ?",
+      "explication": "Le texte indique que les techniques nécessitent un entraînement rigoureux et régulier.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "qcm-unique",
+      "choix": [
+        "Rigoureux et régulier",
+        "Uniquement avant chaque intervention",
+        "Facultatif",
+        "Une seule fois en formation initiale"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q05",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "difficile",
+      "enonce": "De quoi dépend la mise à jour annoncée du guide ?",
+      "explication": "La préface cite ces deux sources d’évolution du guide.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "qcm-multiple",
+      "choix": [
+        "Retours d’expérience",
+        "Résultats de recherche et développement",
+        "Évolution de la doctrine",
+        "Résultats sportifs"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q06",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "facile",
+      "enonce": "Le document traite-t-il à la fois du sauvetage et de la mise en sécurité ?",
+      "explication": "Ces deux actions constituent le sujet annoncé du GTO.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q07",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "À qui le guide doit-il être porté à connaissance ?",
+      "explication": "La préface demande de porter ses éléments à la connaissance de ces personnels.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "personnels impliqués",
+        "personnels concernés",
+        "gestion des interventions"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q08",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "difficile",
+      "enonce": "Le guide présente-t-il uniquement du matériel, sans techniques ?",
+      "explication": "La préface annonce également des principes fondamentaux, des techniques et des conditions de sécurité.",
+      "source": "GTO sauvetages et mises en sécurité",
+      "type": "vrai-faux",
+      "reponse": false
+    }
+  ]
+}

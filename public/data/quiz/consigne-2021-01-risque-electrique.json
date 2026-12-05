@@ -1,0 +1,173 @@
+{
+  "document": "consigne-2021-01-risque-electrique",
+  "questions": [
+    {
+      "id": "consigne-2021-01-risque-electrique-q01",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "facile",
+      "enonce": "Qui gère le réseau HTB selon la consigne ?",
+      "explication": "RTE gère la HTB.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "RTE"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q02",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "facile",
+      "enonce": "Qui gère les réseaux HTA et BT selon la consigne ?",
+      "explication": "ENEDIS gère la HTA et la BT, avec certaines régies locales.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "qcm-unique",
+      "choix": [
+        "ENEDIS",
+        "RTE",
+        "CODIS",
+        "SDIS"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q03",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "À partir de quelle tension la consigne classe-t-elle le réseau en HTB ?",
+      "explication": "HTB correspond à une tension supérieure à 50 000 V.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "plus de 50000 V",
+        "> 50000 V",
+        "50000 volts"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q04",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "Quelle est la plage HTA indiquée ?",
+      "explication": "HTA est comprise entre 1 000 V et 50 000 V.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1000 à 50000 V",
+        "1000-50000 V"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q05",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : l’EPI feux est obligatoire pour l’ensemble des sapeurs-pompiers.",
+      "explication": "La consigne l’indique explicitement.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q06",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "modere",
+      "enonce": "Quelles trois zones mettre en place si une ligne HTA ou HTB est tombée ou touchée par un sinistre ?",
+      "explication": "Zone d’exclusion, périmètre de sécurité sapeurs-pompiers et périmètre de sécurité public.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "qcm-multiple",
+      "choix": [
+        "Zone d’exclusion",
+        "Périmètre pompiers",
+        "Périmètre public",
+        "Zone de décontamination"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q07",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "modere",
+      "enonce": "Quelle démarche demander au CODIS pour une ligne électrique concernée ?",
+      "explication": "Demander la coupure d’urgence au gestionnaire : RTE, ENEDIS ou la régie.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "coupure d’urgence",
+        "coupure urgence"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q08",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "Quelle amplitude de petits pas recommande le texte pour réduire le risque de tension de pas ?",
+      "explication": "Des petits pas d’environ 10 à 20 cm.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "10 à 20 cm",
+        "10-20 cm"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q09",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "modere",
+      "enonce": "À quelle distance et sous quelle forme utiliser l’eau près d’une ligne haute tension ou d’une installation photovoltaïque en feu ?",
+      "explication": "À plus de 5 m et uniquement en jet diffusé d’attaque.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "qcm-multiple",
+      "choix": [
+        "À plus de 5 m",
+        "Jet diffusé uniquement",
+        "Jet bâton",
+        "À moins de 5 m"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q10",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : seule la confirmation de coupure par un agent sur place garantit l’absence de tension.",
+      "explication": "Le texte précise que seule la consignation garantit l’absence de tension; attendre la confirmation sur place.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q11",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "modere",
+      "enonce": "Que ne faut-il jamais franchir ?",
+      "explication": "La zone d’exclusion est interdite à tout intervenant.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "zone d’exclusion"
+      ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-q12",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "Comment réduire le risque pour une victime au contact d’un câble photovoltaïque continu non consignable ?",
+      "explication": "Ne pas toucher la victime et utiliser une gaffe composite, en tenant compte du risque résiduel.",
+      "source": "Consigne 2021-01, types d’ouvrages / conduite opérationnelle",
+      "type": "qcm-unique",
+      "choix": [
+        "Utiliser une gaffe composite sans toucher la victime",
+        "La saisir directement",
+        "Verser de l’eau",
+        "Couper le câble"
+      ],
+      "reponse": 0
+    }
+  ]
+}

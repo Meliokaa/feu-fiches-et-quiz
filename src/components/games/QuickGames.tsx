@@ -50,7 +50,7 @@ function Triage() {
 
 function Bilan() {
   const { data } = useSuspenseQuery(gameQuery("bilan-suap"));
-  return <Wrap exemple={data.exemple}><OrderGame game="bilan-suap" rules={`${data.manches} manches : remettez les étapes du bilan dans l'ordre le plus vite possible, en les touchant ou en les glissant dans la zone. Chaque erreur coûte des points.`} makeRounds={() => Array.from({ length: data.manches }, () => ({ titre: "Bilan XABCDE", reuse: false, target: data.etapes.map((e) => e.id), palette: shuffle(data.etapes.map((e) => ({ id: e.id, label: `${e.lettre} – ${e.label}` }))) }))} /></Wrap>;
+  return <Wrap exemple={data.exemple}><OrderGame game="bilan-suap" rules={`${data.manches} manches : remettez les étapes du bilan dans l'ordre le plus vite possible, en les touchant ou en les glissant dans la zone. Chaque erreur coûte des points.`} makeRounds={() => Array.from({ length: data.manches }, () => ({ titre: "Bilan (GO SSUAP)", reuse: false, target: data.etapes.map((e) => e.id), palette: shuffle(data.etapes.map((e) => ({ id: e.id, label: `${e.lettre} – ${e.label}` }))) }))} /></Wrap>;
 }
 
 function Etablissement() {

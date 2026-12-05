@@ -1,36 +1,31 @@
 {
-  "exemple": true,
+  "exemple": false,
   "manches": 3,
   "etapes": [
     {
-      "id": "x",
-      "lettre": "X",
-      "label": "Hémorragie massive"
+      "id": "circ",
+      "lettre": "1",
+      "label": "Bilan circonstanciel"
     },
     {
-      "id": "a",
-      "lettre": "A",
-      "label": "Voies aériennes"
+      "id": "uv",
+      "lettre": "2",
+      "label": "Bilan d'urgence vitale"
     },
     {
-      "id": "b",
-      "lettre": "B",
-      "label": "Respiration"
+      "id": "comp",
+      "lettre": "3",
+      "label": "Bilan complémentaire"
     },
     {
-      "id": "c",
-      "lettre": "C",
-      "label": "Circulation"
+      "id": "surv",
+      "lettre": "4",
+      "label": "Surveillance"
     },
     {
-      "id": "d",
-      "lettre": "D",
-      "label": "Neurologique"
-    },
-    {
-      "id": "e",
-      "lettre": "E",
-      "label": "Exposition / environnement"
+      "id": "trans",
+      "lettre": "5",
+      "label": "Transmission du bilan"
     }
   ]
 }

@@ -1,0 +1,105 @@
+{
+  "document": "gdo-impm-v2",
+  "questions": [
+    {
+      "id": "gdo-impm-v2-q01",
+      "document": "gdo-impm-v2",
+      "niveau": "facile",
+      "enonce": "Quel est l’objet général de l’IMPM ?",
+      "explication": "Le guide traite des interventions impliquant un milieu périlleux ou montagneux.",
+      "source": "GDO IMPM v2",
+      "type": "qcm-unique",
+      "choix": [
+        "L’intervention en milieu périlleux et montagneux",
+        "Les interventions en milieu routier",
+        "La gestion des feux de navires",
+        "Le secours en milieu urbain courant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-impm-v2-q02",
+      "document": "gdo-impm-v2",
+      "niveau": "facile",
+      "enonce": "Une intervention en milieu périlleux nécessite-t-elle une prise en compte particulière du risque ?",
+      "explication": "Le domaine du guide suppose l’analyse des dangers et l’adaptation de l’engagement.",
+      "source": "GDO IMPM v2",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-impm-v2-q03",
+      "document": "gdo-impm-v2",
+      "niveau": "modere",
+      "enonce": "Quel principe doit précéder un engagement spécialisé ?",
+      "explication": "L’engagement en milieu périlleux s’appuie sur l’évaluation de la situation et des risques.",
+      "source": "GDO IMPM v2",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "évaluation des risques",
+        "analyse des risques",
+        "évaluer les risques"
+      ]
+    },
+    {
+      "id": "gdo-impm-v2-q04",
+      "document": "gdo-impm-v2",
+      "niveau": "modere",
+      "enonce": "Les moyens doivent-ils être adaptés au milieu et à la mission ?",
+      "explication": "Le cadre IMPM implique une adaptation des moyens aux contraintes du terrain et de la mission.",
+      "source": "GDO IMPM v2",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-impm-v2-q05",
+      "document": "gdo-impm-v2",
+      "niveau": "difficile",
+      "enonce": "L’engagement des moyens spécialisés dispense-t-il de la coordination opérationnelle ?",
+      "explication": "La mise en œuvre spécialisée demeure intégrée à l’organisation opérationnelle.",
+      "source": "GDO IMPM v2",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-impm-v2-q06",
+      "document": "gdo-impm-v2",
+      "niveau": "facile",
+      "enonce": "Quelle dimension est essentielle lors d’une intervention en milieu périlleux ?",
+      "explication": "La sécurité des intervenants fait partie des principes fondamentaux de l’engagement.",
+      "source": "GDO IMPM v2",
+      "type": "qcm-unique",
+      "choix": [
+        "La sécurité des intervenants",
+        "La rapidité au détriment de la sécurité",
+        "L’intervention isolée",
+        "L’absence de reconnaissance"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-impm-v2-q07",
+      "document": "gdo-impm-v2",
+      "niveau": "modere",
+      "enonce": "Faut-il tenir compte de l’accessibilité et des caractéristiques du terrain ?",
+      "explication": "Les contraintes du milieu sont déterminantes pour définir l’engagement et les moyens adaptés.",
+      "source": "GDO IMPM v2",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-impm-v2-q08",
+      "document": "gdo-impm-v2",
+      "niveau": "difficile",
+      "enonce": "Quel type de compétence le recours à des équipes spécialisées mobilise-t-il ?",
+      "explication": "Le guide s’attache aux modalités de l’intervention spécialisée dans ces environnements.",
+      "source": "GDO IMPM v2",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "compétences spécialisées",
+        "compétences adaptées",
+        "spécialistes"
+      ]
+    }
+  ]
+}

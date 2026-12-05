@@ -5,15 +5,15 @@
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q01",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "facile",
-      "enonce": "Quel est l’objectif de la consigne sur les moyens SP sur autoroute ?",
-      "explication": "Son objectif est de faciliter la facturation de l’engagement sur autoroutes.",
-      "source": "Objectif",
+      "enonce": "Quel est l’objectif de la consigne autoroutière ?",
+      "explication": "L’objectif indiqué est de faciliter la facturation de l’engagement des moyens sur autoroutes.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Objectif et procédure",
       "type": "qcm-unique",
       "choix": [
         "Faciliter la facturation",
-        "Limiter les renforts",
-        "Remplacer le CTA",
-        "Définir les évacuations"
+        "Déterminer les itinéraires d’évacuation",
+        "Déclencher le PSS",
+        "Organiser les transmissions radio"
       ],
       "reponse": 0
     },
@@ -21,41 +21,33 @@
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q02",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "facile",
-      "enonce": "Pour AREA, auprès de qui faut-il demander le numéro d’événement ?",
-      "explication": "La procédure AREA prévoit une demande auprès du CESAR.",
-      "source": "Procédure",
-      "type": "qcm-unique",
-      "choix": [
-        "CESAM",
-        "CESAR",
-        "COG",
-        "SIDPC"
-      ],
-      "reponse": 1
+      "enonce": "Quel interlocuteur est associé au réseau AREA pour obtenir le numéro d’événement ?",
+      "explication": "Pour AREA, la consigne demande le numéro d’événement auprès du CESAR.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Procédure",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CESAR"
+      ]
     },
     {
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q03",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "facile",
-      "enonce": "Quel organisme est concerné pour le réseau SFTRF ?",
-      "explication": "La consigne prévoit la même procédure avec le CESAM pour SFTRF.",
-      "source": "Procédure",
-      "type": "qcm-unique",
-      "choix": [
-        "CESAR",
-        "CESAM",
-        "CODIS",
-        "PGHM"
-      ],
-      "reponse": 1
+      "enonce": "Quel interlocuteur est associé au réseau SFTRF ?",
+      "explication": "La procédure identique sur SFTRF est liée au CESAM.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Procédure",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CESAM"
+      ]
     },
     {
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q04",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "modere",
-      "enonce": "Le numéro doit-il être inscrit dans « message pour historique » ?",
-      "explication": "La synthèse demande de noter « inter autoroute » dans message pour historique; la procédure exige l’inscription du numéro dans l’historique/messagerie opérationnelle.",
-      "source": "Procédure et synthèse",
+      "enonce": "Que doit systématiquement demander le CTA lors d’un engagement sur AREA ?",
+      "explication": "L’opérateur doit demander à l’opérateur du CESAR le numéro d’événement relatif à l’intervention.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Procédure",
       "type": "vrai-faux",
       "reponse": true
     },
@@ -63,61 +55,61 @@
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q05",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "modere",
-      "enonce": "Si le requérant est un particulier, comment obtenir le numéro ?",
-      "explication": "Il faut le demander directement au CESAR ou au CESAM selon le réseau concerné.",
-      "source": "N.B.",
+      "enonce": "Que faut-il inscrire dans le champ « message pour historique » ?",
+      "explication": "La consigne demande d’inscrire « inter autoroute » afin notamment de permettre la facturation.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Procédure",
       "type": "qcm-unique",
       "choix": [
-        "Auprès du particulier",
-        "En appelant le CESAR ou le CESAM",
-        "Auprès du COG",
-        "À la fin du mois"
+        "inter autoroute",
+        "inter réseau",
+        "autoroute AREA",
+        "facturation CESAR"
       ],
-      "reponse": 1
+      "reponse": 0
     },
     {
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q06",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
       "niveau": "difficile",
-      "enonce": "Si le requérant est le CESAR ou CESAM, le numéro peut-il être communiqué immédiatement ou à défaut avant la fin de l’opération ?",
-      "explication": "La consigne prévoit une communication immédiate ou à défaut en fin d’opération.",
-      "source": "N.B.",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Si le requérant est un particulier sur le réseau, comment obtenir le numéro ?",
+      "explication": "Le numéro doit être demandé directement en appelant le CESAR ou le CESAM.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Cas du requérant particulier",
+      "type": "qcm-unique",
+      "choix": [
+        "Appeler directement le CESAR ou le CESAM",
+        "Attendre le rapport de fin de garde",
+        "Le demander au maire",
+        "Il n’est pas requis"
+      ],
+      "reponse": 0
     },
     {
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q07",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
-      "niveau": "modere",
-      "enonce": "Quels mots-clés sont cités dans l’en-tête ?",
-      "explication": "Les mots-clés listés sont autoroute, AREA, SFTRF, CESAR et CESAM.",
-      "source": "En-tête",
-      "type": "qcm-multiple",
-      "choix": [
-        "Autoroute",
-        "AREA",
-        "SFTRF",
-        "CESAR et CESAM",
-        "PSS Montagne"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "niveau": "difficile",
+      "enonce": "Quand le CESAR ou le CESAM est lui-même requérant, quand le numéro est-il communiqué ?",
+      "explication": "Le numéro est communiqué immédiatement ou, à défaut, avant la fin de l’opération.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Cas du CESAR/CESAM requérant",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-q08",
       "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
-      "niveau": "difficile",
-      "enonce": "Quel numéro de consigne figure sur le document ?",
-      "explication": "Le document est identifié comme consigne opérationnelle 2005-07.",
-      "source": "En-tête",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "2005-07",
-        "200507"
+      "niveau": "modere",
+      "enonce": "La consigne associe le dispositif de numéro d’événement à quel besoin administratif ?",
+      "explication": "Elle relie le numéro d’événement à la traçabilité et à la facturation de la prestation sur le réseau concerné.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier, Objectif et procédure",
+      "type": "qcm-multiple",
+      "choix": [
+        "Facturation",
+        "Historique de l’intervention",
+        "Déclenchement du PSS",
+        "Neutralisation pyrotechnique"
+      ],
+      "reponses": [
+        0,
+        1
       ]
     }
   ]

@@ -1,0 +1,111 @@
+{
+  "document": "rdp-engagement-en-milieu-vicie",
+  "questions": [
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q01",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "facile",
+      "enonce": "Le document est un référentiel départemental pédagogique propre au SDIS 73.",
+      "explication": "Le préambule présente explicitement le document comme un référentiel du SDIS 73.",
+      "source": "Préambule",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q02",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "facile",
+      "enonce": "Le référentiel affirme que chaque situation opérationnelle présente des particularités.",
+      "explication": "Le texte rappelle que le terrain commande et que chaque situation a ses particularités.",
+      "source": "Préambule",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q03",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "Quel appareil est développé par le sigle ARICO ?",
+      "explication": "Le sommaire développe ARICO comme appareil respiratoire isolant à circuit ouvert.",
+      "source": "Chapitre 1, matériels",
+      "type": "qcm-unique",
+      "choix": [
+        "Appareil respiratoire isolant à circuit ouvert",
+        "Appareil respiratoire isolant à circuit fermé",
+        "Appareil respiratoire individuel de contrôle opérationnel",
+        "Appareil de régulation isolant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q04",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "Quel équipement est traité comme matériel complémentaire ?",
+      "explication": "La ligne de vie figure parmi les matériels complémentaires.",
+      "source": "Chapitre 1, matériels complémentaires",
+      "type": "qcm-unique",
+      "choix": [
+        "La ligne de vie",
+        "Le garrot tourniquet",
+        "Le détecteur de CO uniquement",
+        "Le brancard cuillère"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q05",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "facile",
+      "enonce": "Parmi ces choix, lequel est explicitement traité comme contrainte liée à l’ARI ?",
+      "explication": "Le chapitre recense les contraintes liées à la réserve d’air.",
+      "source": "Chapitre 1, contraintes ARI",
+      "type": "qcm-unique",
+      "choix": [
+        "La réserve d’air",
+        "La météo maritime",
+        "Le trafic routier",
+        "Le triage médical"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q06",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "Les facteurs psychologiques du porteur sont abordés dans le document.",
+      "explication": "Ils font partie des contraintes relatives au porteur.",
+      "source": "Chapitre 1, contraintes relatives au porteur",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q07",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "facile",
+      "enonce": "Quel équipement respiratoire à circuit fermé est désigné par le sigle ARICF ?",
+      "explication": "Le sommaire développe ARICF en toutes lettres.",
+      "source": "Chapitre 1, matériels",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "appareil respiratoire isolant à circuit fermé"
+      ]
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q08",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "difficile",
+      "enonce": "Quel principe encadre l’usage opérationnel rappelé au préambule ?",
+      "explication": "Le préambule énonce « Seul le terrain commande ».",
+      "source": "Préambule",
+      "type": "qcm-unique",
+      "choix": [
+        "Le terrain commande",
+        "Le matériel commande toujours",
+        "La procédure est identique quelles que soient les circonstances",
+        "Seul le formateur décide"
+      ],
+      "reponse": 0
+    }
+  ]
+}

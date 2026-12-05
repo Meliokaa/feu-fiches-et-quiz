@@ -1,0 +1,103 @@
+{
+  "document": "gto-engagement-milieux-vicies",
+  "questions": [
+    {
+      "id": "gto-engagement-milieux-vicies-q01",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Quel sujet traite le GTO ?",
+      "explication": "Le titre désigne l’engagement en milieux viciés.",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "qcm-unique",
+      "choix": [
+        "L’engagement en milieux viciés",
+        "Les interventions autoroutières",
+        "Le secours en montagne",
+        "Les accidents ULM"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q02",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Le document est-il un guide consacré au secours en montagne ?",
+      "explication": "Son intitulé porte sur l’engagement en milieux viciés.",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q03",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quel terme figure dans le titre après « engagement » ?",
+      "explication": "Le titre est « Engagement en milieux viciés ».",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "milieux viciés",
+        "milieu vicié"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Le GTO est-il une consigne sur la facturation des interventions autoroutières ?",
+      "explication": "Le titre identifie le sujet comme l’engagement en milieux viciés.",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quel document opérationnel est identifiable par l’acronyme GTO dans ce titre ?",
+      "explication": "Le fichier est un GTO intitulé « Engagement en milieux viciés ».",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "qcm-unique",
+      "choix": [
+        "Guide de techniques opérationnelles",
+        "Guide tarifaire opérationnel",
+        "Grille de transport opérationnel",
+        "Guide de transmissions officielles"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Le thème du document porte-t-il sur des milieux viciés ?",
+      "explication": "C’est précisément le thème explicité par le titre du document.",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Complétez le titre : « Engagement en milieux … »",
+      "explication": "Le titre complet donne « Engagement en milieux viciés ».",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "viciés",
+        "vicié"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Le titre donne-t-il une valeur chiffrée ou un seuil de toxicité ?",
+      "explication": "Le titre du document ne mentionne aucun seuil chiffré.",
+      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "type": "vrai-faux",
+      "reponse": false
+    }
+  ]
+}

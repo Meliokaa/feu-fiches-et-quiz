@@ -1,39 +1,37 @@
 {
-  "exemple": true,
-  "consigneChef": "Binôme, reconnaissance et sauvetage dans le volume. Une victime serait encore à l'intérieur. Vous progressez en suivant la paroi, ligne guide fixée à l'entrée. Au signal de repli, vous ressortez immédiatement.",
+  "exemple": false,
+  "consigneChef": "Binôme d'exploration, mission : reconnaissance et recherche de victime. Le binôme est indissociable : contact permanent, physique, visuel ou verbal. Vous progressez sur ligne de vie, ligne guide reliée au point d'entrée. Surveillez votre autonomie : elle doit permettre l'aller, la mission et le retour. Rendez compte régulièrement.",
   "checklist": [
     {
-      "id": "equipement",
-      "label": "Équipement complet et appareil respiratoire capelé"
+      "id": "materiel",
+      "label": "Vérifier l'état du matériel (EPI, ARI, matériel d'exploration)"
+    },
+    {
+      "id": "indicatif",
+      "label": "Percevoir son indicatif radio auprès du contrôleur et faire un test de communication"
+    },
+    {
+      "id": "capelage",
+      "label": "Ouvrir les bouteilles, capeler à l'air frais et contrôler la pression au manomètre"
+    },
+    {
+      "id": "pression",
+      "label": "Pression avant engagement au moins égale à la pression nominale moins 10 %"
     },
     {
       "id": "controle-croise",
-      "label": "Contrôle croisé avec le coéquipier"
+      "label": "Contrôle croisé réalisé et satisfaisant"
     },
     {
-      "id": "signal-repli",
-      "label": "Définir le signal de repli"
+      "id": "enregistrement",
+      "label": "Binôme enregistré par le contrôleur (TGR)"
     },
     {
-      "id": "lampe",
-      "label": "Prise de la lampe"
-    },
-    {
-      "id": "camera",
-      "label": "Prise de la caméra thermique"
-    },
-    {
-      "id": "ligne-guide",
-      "label": "Fixer la ligne guide à l'entrée"
-    },
-    {
-      "id": "annonce",
-      "label": "Annoncer l'engagement au chef"
+      "id": "ligne-vie",
+      "label": "Ligne de vie : ligne guide + liaison personnelle"
     }
   ],
   "signauxRepli": [
-    "Message radio « Repli »",
-    "Coup de sifflet long",
-    "Trois tractions sur la ligne guide"
+    "Code général d'évacuation établi par le contrôleur"
   ]
 }

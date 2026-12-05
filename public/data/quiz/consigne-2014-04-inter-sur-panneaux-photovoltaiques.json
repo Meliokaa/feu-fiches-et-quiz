@@ -1,0 +1,147 @@
+{
+  "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+  "questions": [
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q01",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "facile",
+      "enonce": "Quel est le risque spécifique des panneaux photovoltaïques en intervention ?",
+      "explication": "Ils peuvent produire de l’électricité et provoquer électrisation ou électrocution.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "qcm-unique",
+      "choix": [
+        "Électrisation/électrocution",
+        "Intoxication au monoxyde de carbone",
+        "Rayonnement ionisant",
+        "Manque d’oxygène"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q02",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : les panneaux thermiques produisent de l’électricité.",
+      "explication": "Le document indique qu’ils produisent de l’eau chaude et ne présentent pas de risque électrique.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q03",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "modere",
+      "enonce": "Quel équipement caractérise souvent une installation photovoltaïque ?",
+      "explication": "La présence d’un onduleur et de câbles électriques permet de l’identifier.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "onduleur"
+      ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q04",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "modere",
+      "enonce": "Que faire des panneaux en cas d’intervention ?",
+      "explication": "Ne pas marcher directement dessus ni y appuyer une échelle ou une nacelle.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "qcm-multiple",
+      "choix": [
+        "Ne pas marcher dessus",
+        "Ne pas appuyer une échelle",
+        "Les couvrir de neige pour sécuriser",
+        "Sectionner les câbles"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q05",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "difficile",
+      "enonce": "À quelle distance minimale le document demande-t-il d’utiliser un jet diffusé d’attaque en cas d’incendie ?",
+      "explication": "La consigne indique une distance supérieure à 5 mètres.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "plus de 5 mètres",
+        "5 mètres"
+      ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q06",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "modere",
+      "enonce": "Qui peut isoler les panneaux à la demande après contact avec l’exploitant ?",
+      "explication": "Un agent ERDF ou un électricien agréé peut isoler les panneaux.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "qcm-unique",
+      "choix": [
+        "Un agent ERDF ou un électricien agréé",
+        "Tout intervenant",
+        "L’occupant uniquement",
+        "Le chef d’agrès seul"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q07",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "difficile",
+      "enonce": "Vrai ou faux : bâcher les modules constitue un moyen effectif de sécurisation.",
+      "explication": "La consigne précise que bâchage, mousse ou neige ne sont pas des moyens de sécurisation effectifs.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q08",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "modere",
+      "enonce": "Que faut-il considérer en cas de doute après reconnaissance ?",
+      "explication": "Toujours considérer l’installation comme photovoltaïque et appliquer la consigne risque électrique.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "photovoltaïque",
+        "installation photovoltaïque"
+      ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q09",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "facile",
+      "enonce": "À quel moment faut-il aussi se méfier de la production électrique pendant une intervention nocturne ?",
+      "explication": "Les éclairages artificiels dirigés vers les panneaux et la levée du jour peuvent générer ou rétablir une production.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "qcm-multiple",
+      "choix": [
+        "Éclairage artificiel dirigé vers les panneaux",
+        "Levée du jour",
+        "Pluie",
+        "Baisse de température"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-q10",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "difficile",
+      "enonce": "Quelle chaleur peut atteindre le liquide d’une installation solaire thermique ?",
+      "explication": "La consigne mentionne 70 à 80 °C.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "70 à 80 °C",
+        "70-80°C",
+        "80 °C"
+      ]
+    }
+  ]
+}

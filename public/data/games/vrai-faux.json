@@ -1,46 +1,326 @@
 {
-  "exemple": true,
+  "exemple": false,
   "duree": 60,
   "affirmations": [
     {
-      "texte": "Affirmation exemple n°1 : à remplacer par une phrase tirée des consignes.",
+      "texte": "Le message d’ambiance à l’arrivée est-il obligatoire ?",
       "reponse": true,
-      "explication": "Explication à remplacer."
+      "explication": "La consigne indique qu’il faut obligatoirement passer un message d’ambiance. (Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines))"
     },
     {
-      "texte": "Affirmation exemple n°2 : à remplacer par une phrase tirée des consignes.",
-      "reponse": false,
-      "explication": "Explication à remplacer."
-    },
-    {
-      "texte": "Affirmation exemple n°3 : à remplacer par une phrase tirée des consignes.",
+      "texte": "Quelle consigne de sécurité faut-il transmettre aux personnes bloquées ?",
       "reponse": true,
-      "explication": "Explication à remplacer."
+      "explication": "Il faut leur indiquer de rester au fond de la cabine et de ne sortir que sur ordre des sapeurs-pompiers. (Consigne 2012-14 – Technique operationnelle pour intervenir sur les ascenseurs bloques)"
     },
     {
-      "texte": "Affirmation exemple n°4 : à remplacer par une phrase tirée des consignes.",
-      "reponse": false,
-      "explication": "Explication à remplacer."
-    },
-    {
-      "texte": "Affirmation exemple n°5 : à remplacer par une phrase tirée des consignes.",
+      "texte": "Quelle priorité le COS peut-il assigner aux opérations de sauvetage et de mise en sécurité ?",
       "reponse": true,
-      "explication": "Explication à remplacer."
+      "explication": "La préface précise que ces opérations sont la priorité du COS lors de nombreuses missions. (GTO Sauvetage Et Mise En Securite)"
     },
     {
-      "texte": "Affirmation exemple n°6 : à remplacer par une phrase tirée des consignes.",
-      "reponse": false,
-      "explication": "Explication à remplacer."
-    },
-    {
-      "texte": "Affirmation exemple n°7 : à remplacer par une phrase tirée des consignes.",
+      "texte": "En règle générale, les moyens terrestres sont engagés vers la victime isolée à Chambéry.",
       "reponse": true,
-      "explication": "Explication à remplacer."
+      "explication": "La consigne précise qu’en règle générale des moyens terrestres sont engagés et se dirigent vers la victime. (Consigne 2004-06 – Intervention montagne)"
     },
     {
-      "texte": "Affirmation exemple n°8 : à remplacer par une phrase tirée des consignes.",
+      "texte": "Les fiches médicales de l’avant sont utilisées.",
+      "reponse": true,
+      "explication": "La consigne l’indique lors de la conduite à tenir en situation multi-victimes. (Consigne 2016-11 – Prise en charge de victimes en situation multi victimes)"
+    },
+    {
+      "texte": "L’EPIM peut contribuer au brancardage et au sondage.",
+      "reponse": true,
+      "explication": "Ces deux missions figurent dans la liste des prestations EPIM. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
+    },
+    {
+      "texte": "Le référentiel aborde-t-il l’auto-sauvetage ?",
+      "reponse": true,
+      "explication": "La table des matières mentionne les éléments favorisant la réussite d’un auto-sauvetage. (RDP Sauvegarde opérationnelle)"
+    },
+    {
+      "texte": "Quel dispositif est abordé pour le binôme en difficulté ?",
+      "reponse": true,
+      "explication": "La table des matières comporte une section sur les situations susceptibles de mettre en jeu la sécurité du binôme. (RDP Sauvegarde opérationnelle)"
+    },
+    {
+      "texte": "Pour une victime isolée en Maurienne ou Tarentaise, l’appel est transféré par conférence aux secours en montagne de permanence.",
+      "reponse": true,
+      "explication": "La consigne décrit ce transfert et demande à l’opérateur de renseigner ARTEMIS. (Consigne 2004-06 – Intervention montagne)"
+    },
+    {
+      "texte": "L’engagement des moyens spécialisés dispense-t-il de la coordination opérationnelle ?",
       "reponse": false,
-      "explication": "Explication à remplacer."
+      "explication": "La mise en œuvre spécialisée demeure intégrée à l’organisation opérationnelle. (GDO IMPM V2)"
+    },
+    {
+      "texte": "Le document recommande-t-il de procéder à la neutralisation sans coordination avec les forces de l’ordre ?",
+      "reponse": false,
+      "explication": "Le mode opératoire est à déterminer avec les forces de l’ordre. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+    },
+    {
+      "texte": "Quand le CESAR ou le CESAM est lui-même requérant, quand le numéro est-il communiqué ?",
+      "reponse": true,
+      "explication": "Le numéro est communiqué immédiatement ou, à défaut, avant la fin de l’opération. (Consigne 2005-07 – Engagement de moyens sur reseau autoroutier)"
+    },
+    {
+      "texte": "Vrai ou faux : la lecture du feu inclut vue, ouïe et odorat.",
+      "reponse": true,
+      "explication": "Ces trois sens sont des sous-sections de la lecture du feu. (GDO FDF 1e edition 2021 BDFE DGSCGC)"
+    },
+    {
+      "texte": "Vrai ou faux : seule la confirmation de coupure par un agent sur place garantit l’absence de tension.",
+      "reponse": true,
+      "explication": "Le texte précise que seule la consignation garantit l’absence de tension; attendre la confirmation sur place. (Consigne 2021-01 – RISQUE ELECTRIQUE)"
+    },
+    {
+      "texte": "Vrai ou faux : l’EPI feux est obligatoire pour l’ensemble des sapeurs-pompiers.",
+      "reponse": true,
+      "explication": "La consigne l’indique explicitement. (Consigne 2021-01 – RISQUE ELECTRIQUE)"
+    },
+    {
+      "texte": "Le système présente-t-il un risque de déclenchement pendant la reconnaissance ?",
+      "reponse": true,
+      "explication": "Le document avertit qu’un accident peut entraîner une percussion accidentelle lors des reconnaissances ou des gestes de premiers secours. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+    },
+    {
+      "texte": "Le guide organise notamment son contenu en principes généraux, bilans et conduites à tenir.",
+      "reponse": true,
+      "explication": "La structure annoncée comporte ces chapitres. (GO SSUAP)"
+    },
+    {
+      "texte": "Vrai ou faux : la formation des personnels aux techniques et matériels fait partie de la réponse au risque tunnel.",
+      "reponse": true,
+      "explication": "Le préambule mentionne la formation des personnels. (Consigne 2014-17 – Tunnels routiers et ouvrages assimiles)"
+    },
+    {
+      "texte": "Vrai ou faux : le référentiel peut évoluer selon les retours d’expérience et la doctrine.",
+      "reponse": true,
+      "explication": "Le préambule prévoit des mises à jour selon retours d’expérience et évolutions. (RDP Sauvetages et Mises en Sécurité)"
+    },
+    {
+      "texte": "Le risque concerne-t-il tous les aéronefs sans distinction ?",
+      "reponse": false,
+      "explication": "Le texte parle de certains ULM équipés de ce dispositif, et non de tous les aéronefs. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+    },
+    {
+      "texte": "Le thème du document porte-t-il sur des milieux viciés ?",
+      "reponse": true,
+      "explication": "C’est précisément le thème explicité par le titre du document. (GTO Engagement Milieux Vicies)"
+    },
+    {
+      "texte": "Le guide comprend-il une partie sur le réseau de transport de l’électricité ?",
+      "reponse": true,
+      "explication": "La table des matières comprend une section intitulée « Le réseau de transport de l’électricité ».  (GDO Operations Presence Electricite)"
+    },
+    {
+      "texte": "Que mesure un explosimètre ?",
+      "reponse": false,
+      "explication": "Le document explique qu’il ne mesure pas directement une concentration, mais un pourcentage par rapport à la LIE. (Consigne 2014-06 – PGR)"
+    },
+    {
+      "texte": "Le guide aborde-t-il les systèmes de stockage électrochimique ?",
+      "reponse": true,
+      "explication": "La table des matières comprend une partie consacrée aux systèmes de stockage de l’énergie et aux systèmes de stockage électrochimique. (GDO Operations Presence Electricite)"
+    },
+    {
+      "texte": "Le référentiel affirme que chaque situation opérationnelle présente des particularités.",
+      "reponse": true,
+      "explication": "Le texte rappelle que le terrain commande et que chaque situation a ses particularités. (RDP Engagement en milieu vicié)"
+    },
+    {
+      "texte": "Les facteurs psychologiques du porteur sont abordés dans le document.",
+      "reponse": true,
+      "explication": "Ils font partie des contraintes relatives au porteur. (RDP Engagement en milieu vicié)"
+    },
+    {
+      "texte": "Les moyens doivent-ils être adaptés au milieu et à la mission ?",
+      "reponse": true,
+      "explication": "Le cadre IMPM implique une adaptation des moyens aux contraintes du terrain et de la mission. (GDO IMPM V2)"
+    },
+    {
+      "texte": "Vrai ou faux : chaque intervention doit inclure une levée de doute sur la présence d’engrais ou de produits phytosanitaires.",
+      "reponse": true,
+      "explication": "Le document demande une levée de doute systématique. (Consigne 2019-003 – Intervention en milieu agricole)"
+    },
+    {
+      "texte": "Le guide est-il organisé en fonction de domaines d’activité et d’environnements opérationnels ?",
+      "reponse": true,
+      "explication": "Le résumé indique que les parties sont consacrées aux domaines d’activité ou environnements nécessitant des techniques opérationnelles. (GTO Etablissement Techniques Extinction)"
+    },
+    {
+      "texte": "L’alerte immédiate des services de secours d’urgence est présentée comme indispensable.",
+      "reponse": true,
+      "explication": "Le guide indique que l’alerte immédiate est indispensable à la prise en charge. (GO SSUAP)"
+    },
+    {
+      "texte": "Sous quelle condition l’intervention des secours peut-elle se dérouler ?",
+      "reponse": true,
+      "explication": "La consigne conditionne le déroulement de l’intervention à la sécurité de tous les acteurs. (Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines))"
+    },
+    {
+      "texte": "Le document est-il un guide consacré au secours en montagne ?",
+      "reponse": false,
+      "explication": "Son intitulé porte sur l’engagement en milieux viciés. (GTO Engagement Milieux Vicies)"
+    },
+    {
+      "texte": "Une alerte précoce, correcte et bien renseignée permet de gagner du temps.",
+      "reponse": true,
+      "explication": "Le guide indique qu’elle permet de gagner un temps précieux. (GO SSUAP)"
+    },
+    {
+      "texte": "Faut-il tenir compte de l’accessibilité et des caractéristiques du terrain ?",
+      "reponse": true,
+      "explication": "Les contraintes du milieu sont déterminantes pour définir l’engagement et les moyens adaptés. (GDO IMPM V2)"
+    },
+    {
+      "texte": "Le guide est-il destiné à aider les primo-intervenants à comprendre l’environnement routier ?",
+      "reponse": true,
+      "explication": "La préface indique qu’il présente le milieu routier et ses risques pour une meilleure compréhension par les premiers intervenants. (GDO OPERATIONS MILIEU ROUTIER 2025)"
+    },
+    {
+      "texte": "Le GTO est-il une consigne sur la facturation des interventions autoroutières ?",
+      "reponse": false,
+      "explication": "Le titre identifie le sujet comme l’engagement en milieux viciés. (GTO Engagement Milieux Vicies)"
+    },
+    {
+      "texte": "La surveillance doit notamment rechercher une reprise d’hémorragie.",
+      "reponse": true,
+      "explication": "La surveillance est répétée en particulier pour dépister une reprise d’hémorragie. (Consigne 2016-11 – Prise en charge de victimes en situation multi victimes)"
+    },
+    {
+      "texte": "Le document comporte-t-il une section « 3 règles de base » ?",
+      "reponse": false,
+      "explication": "La table des matières indique une section « Généralités » comportant « 3 règles de base ». (RDP Sauvegarde opérationnelle)"
+    },
+    {
+      "texte": "Pourquoi faut-il identifier la présence d’installations électriques avant d’agir ?",
+      "reponse": true,
+      "explication": "Le guide est consacré à la sécurité et aux conduites opérationnelles en présence d’électricité. (GDO Operations Presence Electricite)"
+    },
+    {
+      "texte": "Vrai ou faux : bâcher les modules constitue un moyen effectif de sécurisation.",
+      "reponse": false,
+      "explication": "La consigne précise que bâchage, mousse ou neige ne sont pas des moyens de sécurisation effectifs. (Consigne 2014-04 – Inter sur panneaux photovoltaiques)"
+    },
+    {
+      "texte": "Vrai ou faux : le document affirme que toutes les situations opérationnelles sont identiques.",
+      "reponse": false,
+      "explication": "Il dit au contraire que chaque situation présente des particularités. (RDP Sauvetages et Mises en Sécurité)"
+    },
+    {
+      "texte": "Le document traite-t-il à la fois du sauvetage et de la mise en sécurité ?",
+      "reponse": true,
+      "explication": "Ces deux actions constituent le sujet annoncé du GTO. (GTO Sauvetage Et Mise En Securite)"
+    },
+    {
+      "texte": "En l’absence de déclenchement du PSS, de qui relève la participation au renfort ?",
+      "reponse": true,
+      "explication": "En l’absence du PSS, l’intervention relève du maire; toute participation doit être acceptée par l’OSG. (Consigne 2003-36 – Renfort sur intervention de secours en montagne)"
+    },
+    {
+      "texte": "Le guide traite-t-il à la fois de l’électricité statique, de la foudre et de l’électricité dynamique ?",
+      "reponse": false,
+      "explication": "Le chapitre « L’électricité » comporte des sections consacrées à l’électricité statique, à la foudre et à l’électricité dynamique. (GDO Operations Presence Electricite)"
+    },
+    {
+      "texte": "Le guide distingue le cas des feux de forêts et d’espaces naturels.",
+      "reponse": true,
+      "explication": "Une sous-partie spécifique traite de ce cas. (GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC)"
+    },
+    {
+      "texte": "Les techniques présentées sont-elles indépendantes de l’environnement opérationnel ?",
+      "reponse": false,
+      "explication": "Le classement du guide tient compte des domaines d’activité ou environnements opérationnels. (GTO Etablissement Techniques Extinction)"
+    },
+    {
+      "texte": "Une personne disparue sans localisation probable relève-t-elle, selon le texte, d’une opération de recherche des sapeurs-pompiers ?",
+      "reponse": false,
+      "explication": "Le texte qualifie cette situation de problème de police et indique que les sapeurs-pompiers ne sont pas concernés. (Consigne 2003-36 – Renfort sur intervention de secours en montagne)"
+    },
+    {
+      "texte": "Le document est un référentiel départemental pédagogique propre au SDIS 73.",
+      "reponse": true,
+      "explication": "Le préambule présente explicitement le document comme un référentiel du SDIS 73. (RDP Engagement en milieu vicié)"
+    },
+    {
+      "texte": "L’appui logistique du GHMSP figure parmi les missions EPIM.",
+      "reponse": true,
+      "explication": "La liste des missions EPIM comprend l’appui logistique du GHMSP. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
+    },
+    {
+      "texte": "Vrai ou faux : les panneaux thermiques produisent de l’électricité.",
+      "reponse": false,
+      "explication": "Le document indique qu’ils produisent de l’eau chaude et ne présentent pas de risque électrique. (Consigne 2014-04 – Inter sur panneaux photovoltaiques)"
+    },
+    {
+      "texte": "Vrai ou faux : les eaux d’extinction peuvent poser un risque de pollution.",
+      "reponse": true,
+      "explication": "Le document demande de prendre en compte le risque de pollution par les eaux d’extinction. (Consigne 2019-003 – Intervention en milieu agricole)"
+    },
+    {
+      "texte": "La sécurité des secouristes, de la victime et des témoins constitue un premier maillon de la prise en charge.",
+      "reponse": true,
+      "explication": "Le guide affirme que cette sécurité constitue le premier maillon. (GO SSUAP)"
+    },
+    {
+      "texte": "Vrai ou faux : le guide comprend une partie sur la sécurité individuelle et collective des équipages.",
+      "reponse": true,
+      "explication": "Les sections traitent de la sécurité collective et individuelle. (GDO FDF 1e edition 2021 BDFE DGSCGC)"
+    },
+    {
+      "texte": "Le guide traite des mesures pendant l’opération et après l’opération.",
+      "reponse": true,
+      "explication": "Les chapitres 3 et 4 portent respectivement sur ces phases. (GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC)"
+    },
+    {
+      "texte": "Le document prévoit-il l’identification des façades ?",
+      "reponse": false,
+      "explication": "La table des matières énumère l’identification des façades parmi les éléments du référentiel. (RDP Sauvegarde opérationnelle)"
+    },
+    {
+      "texte": "Une intervention en milieu périlleux nécessite-t-elle une prise en compte particulière du risque ?",
+      "reponse": true,
+      "explication": "Le domaine du guide suppose l’analyse des dangers et l’adaptation de l’engagement. (GDO IMPM V2)"
+    },
+    {
+      "texte": "Que doit systématiquement demander le CTA lors d’un engagement sur AREA ?",
+      "reponse": true,
+      "explication": "L’opérateur doit demander à l’opérateur du CESAR le numéro d’événement relatif à l’intervention. (Consigne 2005-07 – Engagement de moyens sur reseau autoroutier)"
+    },
+    {
+      "texte": "Pour quelle raison la probabilité d’explosion augmente-t-elle si la fuite persiste ?",
+      "reponse": true,
+      "explication": "Le document indique explicitement que la probabilité d’explosion augmente avec le temps si la fuite persiste. (Consigne 2014-06 – PGR)"
+    },
+    {
+      "texte": "Les sapeurs-pompiers non spécialisés peuvent effectuer une remontée de victime selon la consigne.",
+      "reponse": false,
+      "explication": "Pour les non-spécialisés, la prestation exclut la remontée de victime. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
+    },
+    {
+      "texte": "Le titre donne-t-il une valeur chiffrée ou un seuil de toxicité ?",
+      "reponse": false,
+      "explication": "Le titre du document ne mentionne aucun seuil chiffré. (GTO Engagement Milieux Vicies)"
+    },
+    {
+      "texte": "Les fiches portent-elles sur des techniques opérationnelles ?",
+      "reponse": true,
+      "explication": "Le résumé décrit les fiches comme consacrées aux techniques opérationnelles. (GTO Etablissement Techniques Extinction)"
+    },
+    {
+      "texte": "Le guide présente-t-il uniquement du matériel, sans techniques ?",
+      "reponse": false,
+      "explication": "La préface annonce également des principes fondamentaux, des techniques et des conditions de sécurité. (GTO Sauvetage Et Mise En Securite)"
+    },
+    {
+      "texte": "Le guide couvre-t-il uniquement les accidents de circulation ?",
+      "reponse": false,
+      "explication": "La préface comprend aussi la lutte contre un incendie ou tout autre sinistre en environnement routier. (GDO OPERATIONS MILIEU ROUTIER 2025)"
+    },
+    {
+      "texte": "Vrai ou faux : les spécificités de chaque ouvrage figurent dans les plans ETARE et les PIS.",
+      "reponse": true,
+      "explication": "Le guide précise que les spécificités sont déclinées dans les plans ETARE et PIS. (Consigne 2014-17 – Tunnels routiers et ouvrages assimiles)"
     }
   ]
 }

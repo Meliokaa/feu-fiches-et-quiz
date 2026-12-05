@@ -1,0 +1,124 @@
+{
+  "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+  "questions": [
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q01",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Quel principe d’évaluation s’applique à chaque acteur ?",
+      "explication": "La consigne pose ce principe comme base afin d’anticiper ou d’adapter les moyens et mesures.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "évaluation permanente",
+        "evaluation permanente",
+        "évaluer en permanence"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q02",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Sous quelle condition l’intervention des secours peut-elle se dérouler ?",
+      "explication": "La consigne conditionne le déroulement de l’intervention à la sécurité de tous les acteurs.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q03",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "modere",
+      "enonce": "Qu’est-il demandé aux moyens de niveau 1 avant leur engagement ?",
+      "explication": "C’est l’organisation prévue par le document pour le niveau 1.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "qcm-unique",
+      "choix": [
+        "Sous la protection et en coordination avec les forces de l’ordre",
+        "D’intervenir seuls avant les forces de l’ordre",
+        "D’éviter le point de regroupement",
+        "D’attendre systématiquement le niveau 2"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q04",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "modere",
+      "enonce": "Que doit faire l’équipage pendant le transit ?",
+      "explication": "La consigne énumère ces actions pendant le transit.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "qcm-multiple",
+      "choix": [
+        "Rechercher des informations sur le contexte",
+        "Rejoindre le point de regroupement défini",
+        "S’engager dans une impasse",
+        "Se séparer pour reconnaître"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q05",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "difficile",
+      "enonce": "Citez trois éléments de sécurité/positionnement recherchés à l’arrivée.",
+      "explication": "Le document demande de rechercher le meilleur positionnement au regard de ces critères.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "accessibilité, éclairage, échappatoire",
+        "accessibilité",
+        "éclairage",
+        "échappatoire"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q06",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "modere",
+      "enonce": "Le message d’ambiance à l’arrivée est-il obligatoire ?",
+      "explication": "La consigne indique qu’il faut obligatoirement passer un message d’ambiance.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q07",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "difficile",
+      "enonce": "Quelle action relève du CTA-CODIS en cas de contexte sensible ?",
+      "explication": "La consigne attribue ces actions au CTA et précise la validation du chef de colonne CODIS pour les niveaux 1 ou 2.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "qcm-unique",
+      "choix": [
+        "Recouper avec le CIC/CORG et engager après validation",
+        "Engager automatiquement tous les moyens disponibles",
+        "Ne pas informer les autres acteurs",
+        "Laisser l’équipage choisir seul le niveau"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q08",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Quel comportement est demandé aux personnels ?",
+      "explication": "Le document demande un comportement calme et l’évitement de toute provocation.",
+      "source": "Consigne comportement agressif – intervention",
+      "type": "qcm-multiple",
+      "choix": [
+        "Conserver un comportement calme",
+        "Éviter toute provocation",
+        "S’isoler pour agir plus vite",
+        "Provoquer une réaction pour clarifier la situation"
+      ],
+      "reponses": [
+        0,
+        1
+      ]
+    }
+  ]
+}

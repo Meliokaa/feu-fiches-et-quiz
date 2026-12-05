@@ -1,46 +1,97 @@
 {
-  "exemple": true,
+  "exemple": false,
   "duree": 60,
+  "source": "GDO Opérations en milieu routier 2025",
   "elements": [
     {
       "type": "onu",
-      "libelle": "ONU-EX1",
-      "risque": "Risque exemple A"
+      "libelle": "Code danger : 1er chiffre 1",
+      "risque": "Matières et objets explosibles"
     },
     {
       "type": "onu",
-      "libelle": "ONU-EX2",
-      "risque": "Risque exemple B"
+      "libelle": "Code danger : 1er chiffre 2",
+      "risque": "Gaz"
     },
     {
       "type": "onu",
-      "libelle": "ONU-EX3",
-      "risque": "Risque exemple C"
+      "libelle": "Code danger : 1er chiffre 3",
+      "risque": "Liquides inflammables"
     },
     {
       "type": "onu",
-      "libelle": "ONU-EX4",
-      "risque": "Risque exemple D"
+      "libelle": "Code danger : 1er chiffre 4",
+      "risque": "Solides inflammables"
     },
     {
-      "type": "pictogramme",
-      "libelle": "Pictogramme exemple 1",
-      "risque": "Risque exemple A"
+      "type": "onu",
+      "libelle": "Code danger : 1er chiffre 5",
+      "risque": "Comburants ou peroxydes"
     },
     {
-      "type": "pictogramme",
-      "libelle": "Pictogramme exemple 2",
-      "risque": "Risque exemple B"
+      "type": "onu",
+      "libelle": "Code danger : 1er chiffre 6",
+      "risque": "Matières toxiques"
     },
     {
-      "type": "pictogramme",
-      "libelle": "Pictogramme exemple 3",
-      "risque": "Risque exemple C"
+      "type": "onu",
+      "libelle": "Code danger : 1er chiffre 7",
+      "risque": "Matières radioactives"
     },
     {
-      "type": "pictogramme",
-      "libelle": "Pictogramme exemple 4",
-      "risque": "Risque exemple D"
+      "type": "onu",
+      "libelle": "Code danger : 1er chiffre 8",
+      "risque": "Matières corrosives"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code danger : 1er chiffre 9",
+      "risque": "Matières dangereuses diverses (réaction violente spontanée)"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code danger 22",
+      "risque": "Gaz réfrigéré"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code danger 44",
+      "risque": "Solide inflammable fondu à température élevée"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code danger 99",
+      "risque": "Matières dangereuses diverses transportées à chaud (ex : goudron)"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code danger 333",
+      "risque": "Matière liquide pyrophorique"
+    },
+    {
+      "type": "onu",
+      "libelle": "Code précédé d'un X",
+      "risque": "Réaction violente avec l'eau"
+    },
+    {
+      "type": "onu",
+      "libelle": "Chiffre doublé (hors exceptions)",
+      "risque": "Danger amplifié"
+    },
+    {
+      "type": "onu",
+      "libelle": "Chiffre complété par un 0",
+      "risque": "Danger suffisamment indiqué par un seul chiffre"
+    },
+    {
+      "type": "onu",
+      "libelle": "2e ligne de la plaque orange (4 chiffres)",
+      "risque": "Code matière ONU : identifie la matière transportée"
+    },
+    {
+      "type": "onu",
+      "libelle": "Plaque orange vierge",
+      "risque": "Transport en colis ou de matières différentes"
     }
   ]
 }

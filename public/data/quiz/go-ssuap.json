@@ -1,0 +1,154 @@
+{
+  "document": "go-ssuap",
+  "questions": [
+    {
+      "id": "go-ssuap-q01",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quel est l’objectif du guide opérationnel de secours à personnes ?",
+      "explication": "Le texte explique que le guide indique la conduite à tenir à appliquer.",
+      "source": "Introduction",
+      "type": "qcm-unique",
+      "choix": [
+        "Indiquer la conduite à tenir à appliquer",
+        "Remplacer le bilan médical",
+        "Décrire uniquement les matériels",
+        "Réglementer les enquêtes"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q02",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "La sécurité des secouristes, de la victime et des témoins constitue un premier maillon de la prise en charge.",
+      "explication": "Le guide affirme que cette sécurité constitue le premier maillon.",
+      "source": "Principes généraux",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "go-ssuap-q03",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Quel numéro est indiqué pour joindre les sapeurs-pompiers ?",
+      "explication": "Le texte mentionne le 18 pour les centres d’alerte des sapeurs-pompiers.",
+      "source": "Principes généraux, alerte",
+      "type": "qcm-unique",
+      "choix": [
+        "18",
+        "15",
+        "112 uniquement",
+        "17"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q04",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Combien de fiches le chapitre « Bilans » regroupe-t-il selon la présentation ?",
+      "explication": "La présentation du guide indique que le chapitre regroupe 6 fiches.",
+      "source": "Présentation du guide",
+      "type": "qcm-unique",
+      "choix": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q05",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Une alerte précoce, correcte et bien renseignée permet de gagner du temps.",
+      "explication": "Le guide indique qu’elle permet de gagner un temps précieux.",
+      "source": "Principes généraux, alerte",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "go-ssuap-q06",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Quel bilan est cité comme indispensable pour choisir la conduite à tenir ?",
+      "explication": "Le guide relie la réalisation du bilan au choix de la conduite à tenir.",
+      "source": "Présentation du guide",
+      "type": "qcm-unique",
+      "choix": [
+        "Le bilan secouriste",
+        "Le bilan administratif",
+        "Le bilan annuel",
+        "Le bilan matériel"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q07",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Lequel appartient aux éléments décrits dans les fiches de conduite à tenir ?",
+      "explication": "Les fiches détaillent notamment la liste du matériel nécessaire à l’action.",
+      "source": "Présentation du guide",
+      "type": "qcm-unique",
+      "choix": [
+        "Le matériel nécessaire",
+        "Le dossier judiciaire",
+        "Le planning de garde",
+        "Le rapport financier"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q08",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quel principe de sécurité peut nécessiter un balisage de la zone dangereuse ?",
+      "explication": "Le texte mentionne le balisage pour assurer la sécurité de la zone.",
+      "source": "Principes généraux",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "protection",
+        "sécurité"
+      ]
+    },
+    {
+      "id": "go-ssuap-q09",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "L’alerte immédiate des services de secours d’urgence est présentée comme indispensable.",
+      "explication": "Le guide indique que l’alerte immédiate est indispensable à la prise en charge.",
+      "source": "Principes généraux, alerte",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "go-ssuap-q10",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "La conduite à tenir détaillée dans les fiches dépend de quoi ?",
+      "explication": "La présentation précise que les fiches indiquent le résultat du bilan secouriste et le principe d’action associé.",
+      "source": "Présentation du guide",
+      "type": "qcm-unique",
+      "choix": [
+        "Du résultat du bilan secouriste",
+        "Du seul type de véhicule",
+        "De l’âge du sauveteur",
+        "De la saison"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-q11",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "Le guide organise notamment son contenu en principes généraux, bilans et conduites à tenir.",
+      "explication": "La structure annoncée comporte ces chapitres.",
+      "source": "Organisation du guide",
+      "type": "vrai-faux",
+      "reponse": true
+    }
+  ]
+}

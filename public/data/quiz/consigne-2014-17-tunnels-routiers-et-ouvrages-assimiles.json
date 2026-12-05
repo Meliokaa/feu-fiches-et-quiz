@@ -1,0 +1,123 @@
+{
+  "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+  "questions": [
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q01",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quel est un objectif opérationnel du guide tunnel ?",
+      "explication": "Présenter une méthodologie adaptée aux différents types d’ouvrages.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "qcm-unique",
+      "choix": [
+        "Présenter une méthodologie adaptée",
+        "Remplacer les plans ETARE",
+        "Supprimer les exercices",
+        "Décrire uniquement les véhicules"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q02",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Quels partenaires sont nommés pour une intervention en tunnel ?",
+      "explication": "Le préambule cite notamment exploitant, préfecture, gendarmerie et SAMU.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "qcm-multiple",
+      "choix": [
+        "Exploitant",
+        "Préfecture",
+        "Gendarmerie",
+        "SAMU",
+        "Météo-France"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q03",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "difficile",
+      "enonce": "Quelle autorité est normalement DOS ?",
+      "explication": "Le maire, ou à défaut le préfet ou son représentant.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "maire",
+        "préfet",
+        "le maire"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q04",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Vrai ou faux : les spécificités de chaque ouvrage figurent dans les plans ETARE et les PIS.",
+      "explication": "Le guide précise que les spécificités sont déclinées dans les plans ETARE et PIS.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q05",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Quelle moyenne annuelle de départs pour feu est rapportée ?",
+      "explication": "Le préambule indique 15 départs pour feu par an.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "15",
+        "15 départs"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q06",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "difficile",
+      "enonce": "Dans quelle proportion les moyens hydrauliques sont-ils mis en œuvre ?",
+      "explication": "Le texte mentionne 27 % des cas.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "27 %",
+        "27%"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q07",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quelles configurations de tunnels sont mentionnées ?",
+      "explication": "Bi-tube monodirectionnel, mono-tube bidirectionnel et mono-tube monodirectionnel.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "qcm-multiple",
+      "choix": [
+        "Bi-tube monodirectionnel",
+        "Mono-tube bidirectionnel",
+        "Mono-tube monodirectionnel",
+        "Tunnel vertical"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q08",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Vrai ou faux : la formation des personnels aux techniques et matériels fait partie de la réponse au risque tunnel.",
+      "explication": "Le préambule mentionne la formation des personnels.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "type": "vrai-faux",
+      "reponse": true
+    }
+  ]
+}
