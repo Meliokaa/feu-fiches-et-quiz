@@ -13,21 +13,10 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 const githubPages = process.env["GITHUB_PAGES"] === "1";
 
 export default defineConfig({
-  // Static hosting needs a local render server only to generate _shell.html.
-  // Pin its preset/layout: Netlify auto-detection otherwise writes main.mjs
-  // into .netlify/functions-internal, which the prerender preview cannot import.
-  ...(githubPages
-    ? {
-        nitro: {
-          preset: "node-server",
-          output: {
-            dir: "dist",
-            publicDir: "dist/client",
-            serverDir: "dist/server",
-          },
-        },
-      }
-    : {}),
+  // Static hosting uses TanStack's native fetch entry to generate _shell.html.
+  // No deploy adapter: node-server starts a listener but exports no fetch,
+  // breaking the prerender preview shim and keeping the build alive.
+  ...(githubPages ? { nitro: false } : {}),
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

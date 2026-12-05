@@ -9,7 +9,25 @@ vi.mock("@lovable.dev/vite-tanstack-config", () => ({
 }));
 
 describe("static hosting publication", () => {
-  it("pins the static render output even when Netlify is detected, preserving the default Lovable build", async () => {
+  it("resolves the real static config without Nitro or its incompatible preview shim", () => {
+    const output = execFileSync("bun", ["-e", `
+      import config from "./vite.config.ts";
+      const resolved = await config({ command: "build", mode: "production" });
+      const plugins = (resolved.plugins ?? []).flat(Infinity).filter(Boolean).map(p => p.name);
+      console.log(JSON.stringify({ base: resolved.base, plugins }));
+    `], {
+      cwd: resolve("."),
+      env: { ...process.env, GITHUB_PAGES: "1", NETLIFY: "true", NITRO_PRESET: "netlify" },
+      encoding: "utf8",
+      timeout: 30000,
+    });
+    const resolved = JSON.parse(output.trim().split("\n").at(-1) ?? "null") as { base: string; plugins: string[] };
+    expect(resolved.base).toBe("./");
+    expect(resolved.plugins).toContain("tanstack-start-core:config");
+    expect(resolved.plugins.filter((name) => name.includes("nitro") || name.includes("prerender-preview"))).toEqual([]);
+  });
+
+  it("disables deploy adapters for static hosting even on Netlify, preserving the default Lovable build", async () => {
     vi.stubEnv("GITHUB_PAGES", "1");
     vi.stubEnv("NETLIFY", "true");
     vi.stubEnv("NITRO_PRESET", "netlify");
@@ -17,10 +35,7 @@ describe("static hosting publication", () => {
       vi.resetModules();
       const staticBuild = (await import("../../vite.config")).default;
       expect(staticBuild).toMatchObject({
-        nitro: {
-          preset: "node-server",
-          output: { dir: "dist", publicDir: "dist/client", serverDir: "dist/server" },
-        },
+        nitro: false,
         tanstackStart: { spa: { enabled: true } },
         vite: { base: "./" },
       });

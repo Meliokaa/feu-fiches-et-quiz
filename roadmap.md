@@ -1,7 +1,7 @@
 # Feuille de route
 
 ## Publication Netlify
-- [x] Corriger le réglage responsable de l’échec de pré-rendu : serveur temporaire node-server et sorties explicites ; 4 tests réussis, pages mobiles et rafraîchissement vérifiés, nouvelle compilation Netlify restant à confirmer.
+- [x] Supprimer l’adaptateur Nitro du build statique : le rapport confirme que node-server ne fournit pas fetch et reste actif après l’échec ; configuration réelle vérifiée sans Nitro ni shim, tests ajoutés. Nouvelle compilation Netlify restant à confirmer.
 - [x] Configurer Netlify pour publier le build statique avec son fichier index.html, sans serveur Lovable.
 - [x] Tester la génération du point d’entrée statique et les pages avec navigation hash.
 - [ ] Vérifier le site Netlify après redéploiement : https://zesty-naiad-677357.netlify.app/ répond actuellement 404, ainsi que /data/library.json ; attend que Netlify publie la nouvelle configuration depuis GitHub.

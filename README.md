@@ -14,11 +14,11 @@ produit `dist/client/index.html` à partir du shell de l’application ; le buil
 Lovable par défaut n’est pas destiné à être publié directement comme site statique.
 Ne pas publier `dist`, `public` ou `dist/server`.
 
-Le build statique fixe le serveur temporaire de rendu sur `node-server` et les
-sorties sur `dist/client` et `dist/server`. Cela évite que la détection automatique
-de Netlify déplace le serveur dans `.netlify/functions-internal` et fasse échouer
-la création du shell avec `Cannot find module dist/server/server.js`.
-Seul `dist/client` est publié ; aucun serveur n’est nécessaire une fois en ligne.
+Le build statique désactive Nitro et utilise directement le rendu de TanStack
+pour créer le shell. Cela évite les déplacements de fichiers par l’adaptateur
+Netlify et le serveur Node qui restait actif après l’erreur `server.fetch is not a function`.
+Les sorties natives sont `dist/client` et `dist/server` ; seul `dist/client`
+est publié, sans serveur en ligne. La publication Lovable conserve son adaptateur.
 
 Les pages utilisent `#/bibliotheque`, `#/quiz` et `#/jeux` : pas de règle de
 redirection nécessaire. Les fichiers JSON et les documents restent statiques.
