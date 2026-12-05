@@ -1,5 +1,26 @@
 # Feu Fiches Et Quiz
 
+## Publication Netlify
+
+Le fichier `netlify.toml` configure automatiquement la publication du site statique :
+
+- Commande : `bun run build:github` (également utilisable avec `npm run build:github`).
+- Dossier publié : `dist/client`.
+- Dossier de base : racine du dépôt (laisser vide).
+- Node.js 22 ; Bun 1.3.3.
+
+Après synchronisation GitHub, relancer un déploiement Netlify. Le build statique
+produit `dist/client/index.html` à partir du shell de l’application ; le build
+Lovable par défaut n’est pas destiné à être publié directement comme site statique.
+Ne pas publier `dist`, `public` ou `dist/server`.
+
+Les pages utilisent `#/bibliotheque`, `#/quiz` et `#/jeux` : pas de règle de
+redirection nécessaire. Les fichiers JSON et les documents restent statiques.
+Seul le top 10 partagé utilise Lovable Cloud, avec un repli local hors connexion.
+Les visiteurs ne peuvent pas écrire dans `public` : il faudrait un service
+d’écriture et une nouvelle publication pour partager les scores via un fichier.
+Ne jamais placer une clé GitHub privée dans le navigateur pour contourner cela.
+
 Contexte : je veux construire un site de révision pour sapeurs-pompiers, en français, utilisé surtout sur téléphone. Ce message te donne la vision globale et la feuille de route. Ne construis rien pour l'instant : relis tout, signale-moi les incohérences ou risques techniques, et pose-moi tes questions avant que je lance l'étape 1.
 
 CONTRAINTES TECHNIQUES (valables pour tout le projet)

@@ -1,0 +1,8 @@
+# Publish the browser-only SPA, not the Lovable Worker/server output.
+[build]
+  command = "bun run build:github"
+  publish = "dist/client"
+
+[build.environment]
+  NODE_VERSION = "22"
+  BUN_VERSION = "1.3.3"
