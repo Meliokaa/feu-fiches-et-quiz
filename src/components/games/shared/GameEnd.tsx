@@ -31,7 +31,7 @@ export function GameStart({ game, rules, onStart }: { game: string; rules: strin
 
 export function MediaBox({ image, fallback }: { image?: string | undefined; fallback: string }) {
   return image ? (
-    <img src={image} alt="" className="mx-auto aspect-square w-full max-w-64 rounded-lg bg-muted object-contain" />
+    <img src={image} alt="" className="mx-auto h-40 w-full max-w-64 rounded-lg bg-muted object-contain sm:h-56" />
   ) : (
     <div className="mx-auto flex aspect-square w-full max-w-64 items-center justify-center rounded-lg border-2 border-dashed bg-muted p-4 text-center text-sm font-semibold text-muted-foreground">{fallback}</div>
   );
