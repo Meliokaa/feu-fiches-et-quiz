@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { buildOptions, orderRoundScore, rafalePoints } from "@/lib/games/scoring";
 import { gameSchemas, parseGame, type QuickGameId } from "@/lib/games/content";
-import { TUNING, createSim, generateMap, startRecon, talk } from "@/lib/progression/engine";
+import { TUNING, createSim, stressRate, talkRelief, generateMap, startRecon, talk } from "@/lib/progression/engine";
 
 describe("quick game scoring", () => {
   it("streak bonus grows with consecutive answers, wrong answers score 0", () => {
@@ -39,6 +39,19 @@ describe("progression actions", () => {
     s.stress = 50;
     talk(s);
     expect(s.stress).toBe(50 - TUNING.TALK_RELIEF);
-    expect(s.air).toBe(100 - TUNING.TALK_AIR);
+    s.talkCd = 0; s.stress = 50; talk(s);
+    expect(s.stress).toBeCloseTo(50 - talkRelief(1));
+    expect(talkRelief(1)).toBeLessThan(TUNING.TALK_RELIEF);
+    expect(s.air).toBe(100 - 2 * TUNING.TALK_AIR);
+  });
+});
+
+describe("progression stress", () => {
+  const base = { contact: true, carrying: false, air: 100, time: 0 };
+  it("rises faster the longer you stay inside", () => expect(stressRate({ ...base, time: 120 }, true)).toBeGreaterThan(stressRate(base, true)));
+  it("rises when air gets low", () => expect(stressRate({ ...base, air: 30 }, true)).toBeGreaterThan(stressRate({ ...base, air: 45 }, true)));
+  it("only calms down when stopped against the wall", () => {
+    expect(stressRate(base, false)).toBeLessThan(0);
+    expect(stressRate({ ...base, contact: false }, false)).toBeGreaterThan(0);
   });
 });

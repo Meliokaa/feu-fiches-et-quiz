@@ -1,0 +1,118 @@
+{
+  "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+  "questions": [
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q01",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "facile",
+      "enonce": "Qui décide de la participation à un renfort si le PSS Montagne est déclenché ?",
+      "explication": "Lorsque le PSS est déclenché, la décision relève du Préfet.",
+      "source": "§1",
+      "type": "qcm-unique",
+      "choix": [
+        "Le maire",
+        "Le Préfet",
+        "Le COG",
+        "Le CODIS seul"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q02",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "facile",
+      "enonce": "En l’absence de déclenchement du PSS, de qui relève la participation au renfort ?",
+      "explication": "En l’absence de cette procédure, la décision relève du maire.",
+      "source": "§1",
+      "type": "qcm-unique",
+      "choix": [
+        "Du Préfet",
+        "Du maire",
+        "Du PGHM",
+        "Du SIDPC"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q03",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Sans PSS, toute participation ne peut-elle être acceptée que par l’OSG ?",
+      "explication": "La consigne l’indique pour l’intervention relevant du maire.",
+      "source": "§1-1",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q04",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Qui le CODIS prévient-il lorsque l’intervention relève du maire ?",
+      "explication": "Le CODIS prévient le fonctionnaire de permanence du SIDPC, qui confirme l’absence de PSS.",
+      "source": "§1-1",
+      "type": "qcm-unique",
+      "choix": [
+        "Le fonctionnaire de permanence du SIDPC",
+        "Le CESAM",
+        "Le COG uniquement",
+        "Le maire voisin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q05",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Si une demande sous PSS vient d’un autre service, d’une collectivité ou de la mairie, quelle autorisation est sollicitée ?",
+      "explication": "Le CODIS demande au préalable l’autorisation au Sous-Préfet de permanence.",
+      "source": "§1-2-b",
+      "type": "qcm-unique",
+      "choix": [
+        "Autorisation du COG",
+        "Autorisation du Sous-Préfet de permanence",
+        "Accord du requérant",
+        "Autorisation du chef de centre"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q06",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Une recherche avec secteur délimité est-elle considérée comme une opération de secours ?",
+      "explication": "La consigne la distingue d’une disparition sans localisation probable, qui relève de la police.",
+      "source": "§2",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q07",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Comment la consigne qualifie-t-elle une disparition sans endroit probable ?",
+      "explication": "Elle s’agit d’un problème de police, auquel les sapeurs-pompiers ne sont pas concernés.",
+      "source": "§2",
+      "type": "qcm-unique",
+      "choix": [
+        "Opération de secours systématique",
+        "Problème de police",
+        "Intervention GHMSP obligatoire",
+        "Déclenchement automatique du PSS"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q08",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Quel organisme reçoit la demande en zone police/gendarmerie ?",
+      "explication": "La demande est transmise au COG, qui engage les moyens ad hoc.",
+      "source": "§2",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "COG",
+        "Centre opérationnel de gendarmerie"
+      ]
+    }
+  ]
+}

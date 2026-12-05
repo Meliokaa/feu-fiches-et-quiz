@@ -27,13 +27,19 @@ export const TUNING = {
   AIR_BASE: 0.35,
   AIR_CARRY: 0.6,
   AIR_STRESS: 0.3,
-  STRESS_BASE: 1.6,
-  STRESS_NO_CONTACT: 2.2,
-  STRESS_CARRY: 0.8,
-  STRESS_REST: 3,
-  STRESS_BUMP: 3, // per bump
-  TALK_RELIEF: 18,
-  TALK_COOLDOWN: 6,
+  STRESS_BASE: 1.8,
+  STRESS_TIME: 0.012, // extra walking stress per second spent inside
+  STRESS_NO_CONTACT: 4,
+  STRESS_CARRY: 1.6,
+  STRESS_LOW_AIR: 1.5, // extra when air < 50 %, doubled under the retreat threshold
+  STRESS_REST: 1.5, // only while touching the wall
+  STRESS_BUMP: 6, // per bump
+  PANIC_LEVEL: 65, // above: slower steps and stumbling
+  PANIC_STEP_MULT: 1.35,
+  TALK_RELIEF: 14,
+  TALK_DECAY: 0.75, // each talk is less effective than the previous one
+  TALK_MIN: 5,
+  TALK_COOLDOWN: 9,
   TALK_AIR: 2,
   RECON_TIME: 4,
   RECON_AIR: 4,
@@ -168,7 +174,7 @@ export interface Sim {
   map: GameMap;
   x: number; y: number; dir: number; hand: Hand;
   stress: number; air: number;
-  carrying: boolean; moveCd: number; time: number; talkCd: number;
+  carrying: boolean; moveCd: number; time: number; talkCd: number; talks: number;
   contact: boolean; contactLost: number; bumps: number;
   trail: Pt[]; recon: Recon | null;
   status: "playing" | "won" | "lost"; reason: string; retreat: boolean;
@@ -178,7 +184,7 @@ export interface Input { dir: number | null }
 export function createSim(map: GameMap, hand: Hand): Sim {
   return {
     map, x: map.exit.x, y: map.exit.y, dir: 0, hand,
-    stress: 10, air: 100, carrying: false, moveCd: 0, time: 0, talkCd: 0,
+    stress: 10, air: 100, carrying: false, moveCd: 0, time: 0, talkCd: 0, talks: 0,
     contact: true, contactLost: 0, bumps: 0,
     trail: [{ ...map.exit }], recon: null, status: "playing", reason: "", retreat: false,
   };
@@ -193,9 +199,19 @@ export function hasContact(s: Sim): boolean {
 
 const clamp = (v: number) => Math.max(0, Math.min(100, v));
 
+export const talkRelief = (talks: number) => Math.max(TUNING.TALK_MIN, TUNING.TALK_RELIEF * TUNING.TALK_DECAY ** talks);
+
+/** Stress change per second: walking, time inside, lost wall contact, carrying and low air all add up. */
+export function stressRate(s: Pick<Sim, "contact" | "carrying" | "air" | "time">, moving: boolean): number {
+  const lowAir = s.air < 50 ? TUNING.STRESS_LOW_AIR * (s.air <= TUNING.RETREAT_AIR ? 2 : 1) : 0;
+  if (!moving) return lowAir + (s.contact ? -TUNING.STRESS_REST : TUNING.STRESS_NO_CONTACT / 2);
+  return TUNING.STRESS_BASE + TUNING.STRESS_TIME * s.time + (s.contact ? 0 : TUNING.STRESS_NO_CONTACT) + (s.carrying ? TUNING.STRESS_CARRY : 0) + lowAir;
+}
+
 export function talk(s: Sim): boolean {
   if (s.status !== "playing" || s.talkCd > 0) return false;
-  s.stress = clamp(s.stress - TUNING.TALK_RELIEF);
+  s.stress = clamp(s.stress - talkRelief(s.talks));
+  s.talks++;
   s.talkCd = TUNING.TALK_COOLDOWN;
   s.air = clamp(s.air - TUNING.TALK_AIR);
   return true;
@@ -224,6 +240,7 @@ export function step(s: Sim, input: Input, rawDt: number) {
     const nx = s.x + d.x, ny = s.y + d.y;
     let cd = TUNING.WALK_STEP;
     if (s.carrying) cd *= TUNING.CARRY_STEP_MULT;
+    if (s.stress > TUNING.PANIC_LEVEL) cd *= TUNING.PANIC_STEP_MULT;
     if (!isSolid(s.map, nx, ny)) {
       s.x = nx; s.y = ny;
       const last = s.trail[s.trail.length - 1];
@@ -239,7 +256,7 @@ export function step(s: Sim, input: Input, rawDt: number) {
   if (moving && !s.contact) s.contactLost += dt;
 
   s.air = clamp(s.air - (TUNING.AIR_BASE + (s.carrying ? TUNING.AIR_CARRY : 0) + (s.stress > 70 ? TUNING.AIR_STRESS : 0)) * dt);
-  s.stress = clamp(s.stress + (moving ? TUNING.STRESS_BASE + (s.contact ? 0 : TUNING.STRESS_NO_CONTACT) + (s.carrying ? TUNING.STRESS_CARRY : 0) : -TUNING.STRESS_REST) * dt);
+  s.stress = clamp(s.stress + stressRate(s, moving) * dt);
   if (s.air <= TUNING.RETREAT_AIR) s.retreat = true;
 
   if (s.carrying && s.x === s.map.exit.x && s.y === s.map.exit.y) { s.status = "won"; s.reason = "Victime évacuée !"; }

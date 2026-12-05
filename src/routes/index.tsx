@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
 
 const sections = [
   { to: "/bibliotheque", titre: "Bibliothèque", texte: "Doctrines, consignes et secourisme, à lire ou télécharger.", icon: BookOpen, dispo: true },
-  { to: "/quiz", titre: "Quiz", texte: "Testez-vous sur un ou plusieurs documents.", icon: ListChecks, dispo: false },
+  { to: "/quiz", titre: "Quiz", texte: "Testez-vous sur un ou plusieurs documents.", icon: ListChecks, dispo: true },
   { to: "/jeux", titre: "Mini-jeux", texte: "Sept jeux chronométrés pour réviser autrement.", icon: Gamepad2, dispo: false },
 ] as const;
 

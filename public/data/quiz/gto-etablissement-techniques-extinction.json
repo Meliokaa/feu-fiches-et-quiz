@@ -1,0 +1,115 @@
+{
+  "document": "gto-etablissement-techniques-extinction",
+  "questions": [
+    {
+      "id": "gto-etablissement-techniques-extinction-q01",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "facile",
+      "enonce": "Quels domaines les fiches du guide couvrent-elles ?",
+      "explication": "Le résumé classe les fiches en ressources en eau, établissements et techniques d’extinction.",
+      "source": "Résumé",
+      "type": "qcm-unique",
+      "choix": [
+        "Ressources en eau, établissements et techniques d’extinction",
+        "Secours routier, montagne et nautique",
+        "Commandement, transmissions et santé",
+        "Prévention, formation et recrutement"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q02",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "facile",
+      "enonce": "Le guide décrit-il des actions contribuant aux objectifs fixés par le COS ?",
+      "explication": "La préface précise que le guide décrit des actions pour atteindre les objectifs du commandant des opérations de secours.",
+      "source": "Préface",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q03",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Comment les services choisissent-ils leurs méthodes ?",
+      "explication": "Les méthodes sont adaptées aux risques et à l’organisation du service.",
+      "source": "Résumé",
+      "type": "qcm-unique",
+      "choix": [
+        "Selon une méthode nationale obligatoire",
+        "Selon les besoins, les risques et l’organisation du service",
+        "Selon le seul type de véhicule",
+        "Sans tenir compte de l’environnement"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q04",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Le guide est-il conçu sous forme de fiches en lien avec le GDO incendie de structures ?",
+      "explication": "C’est indiqué dans la préface.",
+      "source": "Préface",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q05",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "difficile",
+      "enonce": "Quelle portée l’avertissement attribue-t-il au GTO ?",
+      "explication": "Il s’agit d’un document de doctrine sans portée réglementaire.",
+      "source": "Avertissement",
+      "type": "qcm-unique",
+      "choix": [
+        "Acte juridique obligatoire",
+        "Document de doctrine sans portée réglementaire",
+        "Règlement exhaustif",
+        "Manuel réservé à l’industrie"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q06",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Quelles affirmations correspondent à l’avertissement ?",
+      "explication": "La doctrine aide à guider l’action, doit être adaptée au terrain et laisse place au discernement du commandement.",
+      "source": "Avertissement",
+      "type": "qcm-multiple",
+      "choix": [
+        "Elle guide l’action et facilite la décision",
+        "Elle impose strictement une méthode dans chaque situation",
+        "Elle doit être adaptée aux particularités du terrain",
+        "Le commandement exerce son pouvoir d’appréciation"
+      ],
+      "reponses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q07",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "difficile",
+      "enonce": "En quelle année le guide technique opérationnel est-il daté ?",
+      "explication": "La page de titre indique GTO 2018.",
+      "source": "Page de titre",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "2018"
+      ]
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q08",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "facile",
+      "enonce": "Le GTO vient-il en appui des guides de doctrine opérationnelle ?",
+      "explication": "L’avertissement le présente comme un appui aux différents GDO.",
+      "source": "Avertissement",
+      "type": "vrai-faux",
+      "reponse": true
+    }
+  ]
+}

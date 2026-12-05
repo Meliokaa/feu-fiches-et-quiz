@@ -1,0 +1,123 @@
+{
+  "document": "rdp-sauvegarde-operationnelle",
+  "questions": [
+    {
+      "id": "rdp-sauvegarde-operationnelle-q01",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "facile",
+      "enonce": "Combien de sauveteurs réalisent le déshabillage rapide ?",
+      "explication": "La fiche précise que la technique est réalisée à deux sauveteurs.",
+      "source": "Fiche 3.10",
+      "type": "qcm-unique",
+      "choix": [
+        "Un",
+        "Deux",
+        "Trois",
+        "Quatre"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q02",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "modere",
+      "enonce": "Où se place le sauveteur 1 ?",
+      "explication": "Le sauveteur 1 est placé à la tête, le second au niveau des jambes.",
+      "source": "Fiche 3.10",
+      "type": "qcm-unique",
+      "choix": [
+        "À la tête",
+        "Aux pieds",
+        "Au dos",
+        "À côté"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q03",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "modere",
+      "enonce": "Le sauveteur 2 retire-t-il la sangle ventrale et les gants ?",
+      "explication": "Ces gestes figurent dans la liste des actions du sauveteur 2.",
+      "source": "Fiche 3.10",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q04",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "En combien de temps environ cette technique permet-elle le déshabillage ?",
+      "explication": "Le texte indique une trentaine de secondes.",
+      "source": "Fiche 3.10",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "30 secondes",
+        "trente secondes",
+        "une trentaine de secondes"
+      ]
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q05",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "facile",
+      "enonce": "Qui devrait, dans la mesure du possible, réaliser le déshabillage rapide ?",
+      "explication": "Le document recommande du personnel frais et lucide autre que celui ayant effectué le sauvetage.",
+      "source": "Fiche 3.10",
+      "type": "qcm-unique",
+      "choix": [
+        "Le sauveteur ayant réalisé l’extraction",
+        "Du personnel frais et lucide différent du sauveteur",
+        "Uniquement un formateur",
+        "Un seul sauveteur"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q06",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Lors d’une séquence pédagogique d’évacuation sur échelle, la victime doit-elle être sécurisée par LSPCC ?",
+      "explication": "Le check-up indique que la victime est assurée au moyen du LSPCC.",
+      "source": "Fiche de sécurité, Évacuation sur échelle",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q07",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "modere",
+      "enonce": "Combien de critères de sécurité sont listés pour la séquence pédagogique sur échelle ?",
+      "explication": "Le document énumère sept critères.",
+      "source": "Fiche de sécurité, Évacuation sur échelle",
+      "type": "qcm-unique",
+      "choix": [
+        "Cinq",
+        "Six",
+        "Sept",
+        "Huit"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q08",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Quels éléments figurent dans le check-up de sécurité ?",
+      "explication": "Le check-up mentionne le pied augmenté, l’échelle amarrée/maintenue/calée et les nœuds/parachutes verrouillés.",
+      "source": "Fiche de sécurité",
+      "type": "qcm-multiple",
+      "choix": [
+        "Pied d’échelle augmenté",
+        "Échelle amarrée, maintenue ou calée",
+        "Nœud de cabestan et parachutes verrouillés",
+        "Victime maintenue uniquement par les poignets"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

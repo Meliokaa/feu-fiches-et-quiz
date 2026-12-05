@@ -1,0 +1,119 @@
+{
+  "document": "gdo-operations-presence-electricite",
+  "questions": [
+    {
+      "id": "gdo-operations-presence-electricite-q01",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "facile",
+      "enonce": "Quel est le rôle général du guide ?",
+      "explication": "Il constitue une référence adaptable pour sécuriser les actions des intervenants.",
+      "source": "Préface",
+      "type": "qcm-unique",
+      "choix": [
+        "Imposer un cadre juridique unique",
+        "Guider les actions en sécurité selon les situations",
+        "Remplacer les exploitants",
+        "Définir seulement les installations"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q02",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "facile",
+      "enonce": "Quelle séquence de principes opérationnels le chapitre 5 présente-t-il ?",
+      "explication": "Le chapitre présente analyser, stabiliser et maîtriser.",
+      "source": "Chapitre 5, principes opérationnels",
+      "type": "qcm-unique",
+      "choix": [
+        "Analyser, stabiliser, maîtriser",
+        "Alerter, isoler, évacuer",
+        "Couper, consigner, éteindre",
+        "Reconnaître, ventiler, déblayer"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q03",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Le guide traite-t-il des installations photovoltaïques et du stockage par batteries ?",
+      "explication": "Ces sujets apparaissent dans le guide, notamment dans les chapitres sur connaissances générales et risques.",
+      "source": "Chapitres 1 et 2",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q04",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Quelles possibilités de mise en sécurité sont citées ?",
+      "explication": "Le chapitre 3 distingue mise hors tension, consignation et matériel spécifique de sécurité.",
+      "source": "Chapitre 3, sécurité des intervenants",
+      "type": "qcm-multiple",
+      "choix": [
+        "Mise hors tension",
+        "Consignation",
+        "Matériel spécifique de sécurité",
+        "Désactivation permanente sans vérification"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q05",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "difficile",
+      "enonce": "Que signifie BMS ?",
+      "explication": "Le texte développe BMS par Battery Management System.",
+      "source": "Chapitre 4, système de gestion de la batterie",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "Battery Management System",
+        "Battery management system"
+      ]
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q06",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "La conduite des opérations comprend-elle un zonage opérationnel ?",
+      "explication": "Le chapitre 5 commence par le zonage opérationnel.",
+      "source": "Chapitre 5, conduite des opérations",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q07",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "difficile",
+      "enonce": "Quelle thématique aborde le chapitre 3 ?",
+      "explication": "Le chapitre 3 porte sur la sécurité des intervenants.",
+      "source": "Chapitre 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Construction des installations",
+        "Sécurité des intervenants",
+        "Facturation",
+        "Maintenance des réseaux"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q08",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "facile",
+      "enonce": "Quel type de guide est le document source ?",
+      "explication": "La couverture le désigne comme guide de doctrine opérationnelle.",
+      "source": "Couverture",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "Guide de doctrine opérationnelle",
+        "doctrine opérationnelle"
+      ]
+    }
+  ]
+}

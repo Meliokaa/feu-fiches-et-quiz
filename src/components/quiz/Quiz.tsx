@@ -1,0 +1,156 @@
+import { useMemo, useState } from "react";
+import { CheckCircle2, Printer, XCircle } from "lucide-react";
+import { ExempleBanner } from "@/components/app/ExempleBanner";
+import type { Library } from "@/lib/content";
+import type { Question } from "@/lib/quiz-schema";
+import { niveaux } from "@/lib/quiz-schema";
+import { correctLabel, isCorrect, niveauLabels, selectQuestions, typeLabels, types, type Answer, type Niveau, type QuestionType } from "@/lib/quiz";
+
+type Phase = { name: "setup" } | { name: "play"; qs: Question[]; i: number; answers: Answer[]; checked: boolean } | { name: "result"; qs: Question[]; answers: Answer[] } | { name: "print"; qs: Question[]; corrige: boolean };
+
+const chip = "rounded-full border px-3 py-1.5 text-sm font-medium aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground";
+const btn = "w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50";
+const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
+
+export function Quiz({ library, questions, exemple }: { library: Library; questions: Question[]; exemple: boolean }) {
+  const counts = useMemo(() => { const m = new Map<string, number>(); questions.forEach((q) => m.set(q.document, (m.get(q.document) ?? 0) + 1)); return m; }, [questions]);
+  const docs = library.documents.filter((d) => counts.has(d.id));
+  const [sel, setSel] = useState<string[]>([]);
+  const [nv, setNv] = useState<Niveau[]>([...niveaux]);
+  const [tp, setTp] = useState<QuestionType[]>([...types]);
+  const [nombre, setNombre] = useState(10);
+  const [phase, setPhase] = useState<Phase>({ name: "setup" });
+  const available = questions.filter((q) => sel.includes(q.document) && nv.includes(q.niveau) && tp.includes(q.type)).length;
+  const make = () => selectQuestions(questions, { documents: sel, niveaux: nv, types: tp, nombre });
+  const titre = (id: string) => library.documents.find((d) => d.id === id)?.titre ?? id;
+
+  if (phase.name === "print") return <PrintSheet qs={phase.qs} corrige={phase.corrige} titre={titre} onBack={() => setPhase({ name: "setup" })} onToggle={() => setPhase({ ...phase, corrige: !phase.corrige })} />;
+  if (phase.name === "play") return <Play key={phase.i} q={phase.qs[phase.i]!} index={phase.i} total={phase.qs.length} titre={titre} checked={phase.checked} answer={phase.answers[phase.i] ?? null}
+    onAnswer={(a) => { const answers = [...phase.answers]; answers[phase.i] = a; setPhase({ ...phase, answers }); }}
+    onCheck={() => setPhase({ ...phase, checked: true })}
+    onNext={() => phase.i + 1 < phase.qs.length ? setPhase({ ...phase, i: phase.i + 1, checked: false }) : setPhase({ name: "result", qs: phase.qs, answers: phase.answers })} />;
+  if (phase.name === "result") {
+    const ok = phase.qs.filter((q, i) => isCorrect(q, phase.answers[i] ?? null)).length;
+    return (
+      <div className="space-y-4">
+        <div className="rounded-xl border bg-card p-5 text-center">
+          <p className="text-sm font-semibold uppercase text-muted-foreground">Résultat</p>
+          <p className="mt-1 text-5xl font-extrabold text-primary tabular-nums">{ok}/{phase.qs.length}</p>
+          <p className="text-sm text-muted-foreground">{Math.round((ok / phase.qs.length) * 100)} % de bonnes réponses</p>
+        </div>
+        <ol className="space-y-2">
+          {phase.qs.map((q, i) => { const good = isCorrect(q, phase.answers[i] ?? null); return (
+            <li key={q.id} className="rounded-lg border bg-card p-3 text-sm">
+              <p className="flex gap-2 font-semibold">{good ? <CheckCircle2 className="h-4 w-4 shrink-0 text-chart-2" aria-label="Juste" /> : <XCircle className="h-4 w-4 shrink-0 text-destructive" aria-label="Faux" />}{q.enonce}</p>
+              {!good && <p className="mt-1 text-muted-foreground">Réponse : <strong className="text-foreground">{correctLabel(q)}</strong></p>}
+            </li>); })}
+        </ol>
+        <button className={btn} onClick={() => setPhase({ name: "play", qs: make(), i: 0, answers: [], checked: false })}>Nouveau quiz avec ces réglages</button>
+        <button className="w-full rounded-lg border py-3 font-semibold" onClick={() => setPhase({ name: "setup" })}>Modifier les réglages</button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-4">
+      {exemple && <ExempleBanner />}
+      <section className="rounded-xl border bg-card p-4">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="font-bold">Documents</h2>
+          <button className="text-sm font-medium text-primary" onClick={() => setSel(sel.length === docs.length ? [] : docs.map((d) => d.id))}>{sel.length === docs.length ? "Tout retirer" : "Tout choisir"}</button>
+        </div>
+        <div className="mt-3 max-h-72 space-y-1.5 overflow-y-auto">
+          {docs.map((d) => (
+            <label key={d.id} className="grid cursor-pointer grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 rounded-lg border px-3 py-2 text-sm has-checked:border-primary has-checked:bg-accent">
+              <input type="checkbox" checked={sel.includes(d.id)} onChange={() => setSel(toggle(sel, d.id))} className="accent-primary" />
+              <span className="min-w-0 truncate font-medium">{d.titre}</span>
+              <span className="shrink-0 text-xs text-muted-foreground">{counts.get(d.id)} q.</span>
+            </label>
+          ))}
+        </div>
+      </section>
+      <section className="rounded-xl border bg-card p-4">
+        <h2 className="font-bold">Niveau de précision</h2>
+        <div className="mt-2 flex flex-wrap gap-2">{niveaux.map((n) => <button key={n} aria-pressed={nv.includes(n)} className={chip} onClick={() => setNv(toggle(nv, n))}>{niveauLabels[n]}</button>)}</div>
+        <h2 className="mt-4 font-bold">Types de questions</h2>
+        <div className="mt-2 flex flex-wrap gap-2">{types.map((t) => <button key={t} aria-pressed={tp.includes(t)} className={chip} onClick={() => setTp(toggle(tp, t))}>{typeLabels[t]}</button>)}</div>
+        <label className="mt-4 block font-bold">Nombre de questions : {nombre}
+          <input type="range" min={5} max={40} step={5} value={nombre} onChange={(e) => setNombre(Number(e.target.value))} className="mt-2 w-full accent-primary" />
+        </label>
+      </section>
+      <p className="text-center text-sm text-muted-foreground">{available} question{available > 1 ? "s" : ""} disponible{available > 1 ? "s" : ""} avec ces réglages</p>
+      <button className={btn} disabled={available === 0} onClick={() => setPhase({ name: "play", qs: make(), i: 0, answers: [], checked: false })}>Commencer le quiz</button>
+      <button className="flex w-full items-center justify-center gap-2 rounded-lg border py-3 font-semibold disabled:opacity-50" disabled={available === 0} onClick={() => setPhase({ name: "print", qs: make(), corrige: true })}><Printer className="h-4 w-4" aria-hidden />Version à imprimer (PDF)</button>
+    </div>
+  );
+}
+
+function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onNext }: { q: Question; index: number; total: number; titre: (id: string) => string; answer: Answer; checked: boolean; onAnswer: (a: Answer) => void; onCheck: () => void; onNext: () => void }) {
+  const good = checked && isCorrect(q, answer);
+  const opt = (selected: boolean, right: boolean) => `w-full rounded-lg border px-3 py-3 text-left text-sm font-medium ${checked ? (right ? "border-chart-2 bg-chart-2/15" : selected ? "border-destructive bg-destructive/10" : "") : selected ? "border-primary bg-accent" : ""}`;
+  const hasAnswer = answer !== null && !(Array.isArray(answer) && answer.length === 0) && answer !== "";
+  return (
+    <div className="space-y-4">
+      <div className="flex justify-between text-xs font-semibold text-muted-foreground"><span className="truncate">{titre(q.document)}</span><span className="shrink-0 tabular-nums">{index + 1}/{total}</span></div>
+      <div className="h-1.5 overflow-hidden rounded bg-muted"><div className="h-full bg-primary" style={{ width: `${((index + 1) / total) * 100}%` }} /></div>
+      <div className="rounded-xl border bg-card p-4">
+        <p className="text-xs font-semibold uppercase text-primary">{typeLabels[q.type]} · {niveauLabels[q.niveau]}</p>
+        <p className="mt-2 text-lg font-bold leading-snug">{q.enonce}</p>
+      </div>
+      <div className="space-y-2">
+        {q.type === "qcm-unique" && q.choix.map((c, i) => <button key={i} disabled={checked} className={opt(answer === i, i === q.reponse)} onClick={() => onAnswer(i)}>{c}</button>)}
+        {q.type === "qcm-multiple" && <>
+          <p className="text-sm text-muted-foreground">Plusieurs réponses possibles.</p>
+          {q.choix.map((c, i) => { const cur = Array.isArray(answer) ? answer : []; return <button key={i} disabled={checked} aria-pressed={cur.includes(i)} className={opt(cur.includes(i), q.reponses.includes(i))} onClick={() => onAnswer(toggle(cur, i))}>{c}</button>; })}
+        </>}
+        {q.type === "vrai-faux" && <div className="grid grid-cols-2 gap-2">{[true, false].map((v) => <button key={String(v)} disabled={checked} className={opt(answer === v, v === q.reponse)} onClick={() => onAnswer(v)}>{v ? "Vrai" : "Faux"}</button>)}</div>}
+        {q.type === "reponse-courte" && <input aria-label="Votre réponse" disabled={checked} value={typeof answer === "string" ? answer : ""} onChange={(e) => onAnswer(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && hasAnswer && !checked) onCheck(); }} className="w-full rounded-lg border bg-background px-3 py-3" placeholder="Votre réponse" autoComplete="off" />}
+      </div>
+      {checked && (
+        <div className={`rounded-xl border p-4 text-sm ${good ? "border-chart-2 bg-chart-2/10" : "border-destructive bg-destructive/10"}`}>
+          <p className="font-bold">{good ? "Bonne réponse !" : `Réponse attendue : ${correctLabel(q)}`}</p>
+          {q.explication && <p className="mt-1">{q.explication}</p>}
+          {q.source && <p className="mt-1 text-xs text-muted-foreground">Source : {q.source}</p>}
+        </div>
+      )}
+      {checked ? <button className={btn} onClick={onNext}>{index + 1 < total ? "Question suivante" : "Voir le résultat"}</button> : <button className={btn} disabled={!hasAnswer} onClick={onCheck}>Valider</button>}
+    </div>
+  );
+}
+
+function PrintSheet({ qs, corrige, titre, onBack, onToggle }: { qs: Question[]; corrige: boolean; titre: (id: string) => string; onBack: () => void; onToggle: () => void }) {
+  const docs = [...new Set(qs.map((q) => titre(q.document)))];
+  return (
+    <div className="space-y-4">
+      <div className="space-y-2 print:hidden">
+        <p className="text-sm text-muted-foreground">Touchez « Imprimer », puis choisissez « Enregistrer en PDF » comme imprimante pour obtenir le fichier.</p>
+        <div className="grid grid-cols-2 gap-2">
+          <button className="rounded-lg border py-3 font-semibold" onClick={onBack}>Retour</button>
+          <button className="flex items-center justify-center gap-2 rounded-lg bg-primary py-3 font-semibold text-primary-foreground" onClick={() => window.print()}><Printer className="h-4 w-4" aria-hidden />Imprimer</button>
+        </div>
+        <label className="flex items-center gap-2 text-sm font-medium"><input type="checkbox" checked={corrige} onChange={onToggle} className="accent-primary" />Ajouter le corrigé en fin de document</label>
+      </div>
+      <article className="quiz-print rounded-xl border bg-card p-5 text-sm print:border-0 print:p-0">
+        <h2 className="text-xl font-extrabold">Quiz de révision</h2>
+        <p className="mt-1 text-muted-foreground">{docs.join(" · ")}</p>
+        <p className="mt-1">Nom : ________________________ Date : ____________</p>
+        <ol className="mt-4 list-decimal space-y-4 pl-5">
+          {qs.map((q) => (
+            <li key={q.id} className="break-inside-avoid">
+              <p className="font-semibold">{q.enonce} <span className="font-normal text-muted-foreground">({typeLabels[q.type]})</span></p>
+              {(q.type === "qcm-unique" || q.type === "qcm-multiple") && <ul className="mt-1 space-y-0.5">{q.choix.map((c, i) => <li key={i}>☐ {c}</li>)}</ul>}
+              {q.type === "vrai-faux" && <p className="mt-1">☐ Vrai &nbsp;&nbsp; ☐ Faux</p>}
+              {q.type === "reponse-courte" && <p className="mt-2">______________________________________________</p>}
+            </li>
+          ))}
+        </ol>
+        {corrige && (
+          <section className="mt-6 break-before-page">
+            <h3 className="text-lg font-bold">Corrigé</h3>
+            <ol className="mt-2 list-decimal space-y-1 pl-5">{qs.map((q) => <li key={q.id}><strong>{correctLabel(q)}</strong>{q.explication ? ` — ${q.explication}` : ""}</li>)}</ol>
+          </section>
+        )}
+      </article>
+    </div>
+  );
+}

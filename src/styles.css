@@ -170,3 +170,9 @@
 .fiche img { max-width: 100%; border-radius: 0.5rem; margin: 1rem 0; }
 .fiche table { width: 100%; border-collapse: collapse; font-size: 0.9rem; display: block; overflow-x: auto; }
 .fiche th, .fiche td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; }
+
+@media print {
+  body * { visibility: hidden; }
+  .quiz-print, .quiz-print * { visibility: visible; }
+  .quiz-print { position: absolute; inset: 0 auto auto 0; width: 100%; color: #000; background: #fff; }
+}

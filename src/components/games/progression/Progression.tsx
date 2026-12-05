@@ -192,14 +192,22 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
     ><Icon className="h-6 w-6" aria-hidden /></button>
   );
 
+  // Full-screen, non-scrolling layout while playing so gauges and controls stay visible on phones.
+  useEffect(() => {
+    const html = document.documentElement, body = document.body;
+    const prev = [html.style.overflow, body.style.overflow, body.style.overscrollBehavior];
+    html.style.overflow = "hidden"; body.style.overflow = "hidden"; body.style.overscrollBehavior = "none";
+    return () => { html.style.overflow = prev[0] ?? ""; body.style.overflow = prev[1] ?? ""; body.style.overscrollBehavior = prev[2] ?? ""; };
+  }, []);
+
   return (
-    <div className="space-y-3">
-      <div className="grid grid-cols-2 gap-2">
+    <div className="fixed inset-0 z-50 flex h-dvh flex-col gap-2 bg-background p-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]" data-testid="progression-play">
+      <div className="grid shrink-0 grid-cols-2 gap-2">
         <Gauge label="Air" value={hud.air} danger={hud.air < 35} invert />
         <Gauge label="Stress" value={hud.stress} danger={hud.stress > 70} />
       </div>
-      <div className="relative overflow-hidden rounded-xl border bg-black">
-        <canvas ref={canvas} className="block h-[min(60vh,520px)] w-full" aria-label="Vue de la progression" />
+      <div className="relative min-h-0 flex-1 overflow-hidden rounded-xl border bg-black">
+        <canvas ref={canvas} className="block h-full w-full" aria-label="Vue de la progression" />
         <div className="pointer-events-none absolute inset-x-2 top-2 flex flex-wrap gap-1.5 text-xs font-semibold">
           <span className={`rounded px-2 py-1 ${hud.contact ? "bg-card/90 text-foreground" : "bg-destructive text-destructive-foreground"}`}>{hud.contact ? `Contact paroi main ${hand}` : "Contact paroi perdu !"}</span>
           {hud.carrying && <span className="rounded bg-warning px-2 py-1 text-warning-foreground">Victime prise en charge : suivez la ligne guide</span>}
@@ -207,7 +215,7 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
           {hud.recon && <span className="rounded bg-card/90 px-2 py-1">Reconnaissance du coéquipier…</span>}
         </div>
       </div>
-      <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
+      <div className="grid shrink-0 grid-cols-[auto_minmax(0,1fr)] items-center gap-3">
         <div className="grid grid-cols-3 gap-1.5">
           <span />{pad(0, ArrowUp, "Haut")}<span />
           {pad(3, ArrowLeft, "Gauche")}{pad(2, ArrowDown, "Bas")}{pad(1, ArrowRight, "Droite")}
@@ -217,7 +225,7 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
           <button disabled={hud.recon} onClick={() => startRecon(sim.current)} className="rounded-lg border py-2.5 disabled:opacity-50">Reco en cercle</button>
         </div>
       </div>
-      <p className="text-xs text-muted-foreground">Clavier : flèches ou ZQSD, T = parler, C = reco en cercle. Parler et la reco consomment de l'air ; la reco ajoute du stress. S'arrêter fait baisser le stress.</p>
+      <p className="hidden shrink-0 text-xs text-muted-foreground sm:block">Clavier : flèches ou ZQSD, T = parler, C = reco en cercle. Parler et la reco consomment de l'air ; la reco ajoute du stress. S'arrêter contre la paroi calme le stress ; chaque échange rassure un peu moins.</p>
     </div>
   );
 }

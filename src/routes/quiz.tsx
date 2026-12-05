@@ -1,26 +1,38 @@
+import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
-import { Construction } from "lucide-react";
+import { ContentError } from "@/components/app/ContentError";
+import { Quiz } from "@/components/quiz/Quiz";
+import { libraryQuery } from "@/lib/content";
+import { quizBankQuery } from "@/lib/quiz";
 
+const desc = "Quiz sur un ou plusieurs documents opérationnels : niveau, types de questions, version imprimable en PDF.";
 export const Route = createFileRoute("/quiz")({
   head: () => ({
     meta: [
       { title: "Quiz – Révision SP" },
-      { name: "description", content: "Les quiz arrivent à l'étape suivante." },
+      { name: "description", content: desc },
       { property: "og:title", content: "Quiz – Révision SP" },
-      { property: "og:description", content: "Les quiz arrivent à l'étape suivante." },
+      { property: "og:description", content: desc },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
+  loader: ({ context }) => Promise.all([context.queryClient.ensureQueryData(libraryQuery), context.queryClient.ensureQueryData(quizBankQuery)]),
+  errorComponent: ContentError,
+  notFoundComponent: () => <p>Quiz introuvable.</p>,
   component: Page,
 });
 
 function Page() {
+  const { data: library } = useSuspenseQuery(libraryQuery);
+  const { data: bank } = useSuspenseQuery(quizBankQuery);
   return (
-    <div className="flex flex-col items-center rounded-2xl border bg-card p-10 text-center">
-      <Construction className="h-10 w-10 text-primary" aria-hidden />
-      <h1 className="mt-3 text-2xl font-extrabold">Quiz</h1>
-      <p className="mt-1 text-muted-foreground">Bientôt disponible. Les quiz arrivent à l'étape suivante.</p>
+    <div className="space-y-4">
+      <div>
+        <h1 className="text-2xl font-extrabold">Quiz</h1>
+        <p className="text-sm text-muted-foreground">Choisissez un ou plusieurs documents, le niveau et les types de questions.</p>
+      </div>
+      <Quiz library={library} questions={bank.questions} exemple={bank.exemple} />
     </div>
   );
 }
