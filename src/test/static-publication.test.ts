@@ -1,10 +1,40 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { resolve, join } from "node:path";
 import { execFileSync } from "node:child_process";
 
+vi.mock("@lovable.dev/vite-tanstack-config", () => ({
+  defineConfig: (options: unknown) => options,
+}));
+
 describe("static hosting publication", () => {
+  it("pins the static render output even when Netlify is detected, preserving the default Lovable build", async () => {
+    vi.stubEnv("GITHUB_PAGES", "1");
+    vi.stubEnv("NETLIFY", "true");
+    vi.stubEnv("NITRO_PRESET", "netlify");
+    try {
+      vi.resetModules();
+      const staticBuild = (await import("../../vite.config")).default;
+      expect(staticBuild).toMatchObject({
+        nitro: {
+          preset: "node-server",
+          output: { dir: "dist", publicDir: "dist/client", serverDir: "dist/server" },
+        },
+        tanstackStart: { spa: { enabled: true } },
+        vite: { base: "./" },
+      });
+      vi.stubEnv("GITHUB_PAGES", "0");
+      vi.resetModules();
+      const lovableBuild = (await import("../../vite.config")).default;
+      expect(lovableBuild).not.toHaveProperty("nitro");
+      expect(lovableBuild).not.toHaveProperty("tanstackStart.spa");
+    } finally {
+      vi.unstubAllEnvs();
+      vi.resetModules();
+    }
+  });
+
   it("configures Netlify to publish the static browser entry, not server output", () => {
     const config = readFileSync(resolve("netlify.toml"), "utf8");
     expect(config).toMatch(/command\s*=\s*"bun run build:github"/);

@@ -14,6 +14,12 @@ produit `dist/client/index.html` à partir du shell de l’application ; le buil
 Lovable par défaut n’est pas destiné à être publié directement comme site statique.
 Ne pas publier `dist`, `public` ou `dist/server`.
 
+Le build statique fixe le serveur temporaire de rendu sur `node-server` et les
+sorties sur `dist/client` et `dist/server`. Cela évite que la détection automatique
+de Netlify déplace le serveur dans `.netlify/functions-internal` et fasse échouer
+la création du shell avec `Cannot find module dist/server/server.js`.
+Seul `dist/client` est publié ; aucun serveur n’est nécessaire une fois en ligne.
+
 Les pages utilisent `#/bibliotheque`, `#/quiz` et `#/jeux` : pas de règle de
 redirection nécessaire. Les fichiers JSON et les documents restent statiques.
 Seul le top 10 partagé utilise Lovable Cloud, avec un repli local hors connexion.

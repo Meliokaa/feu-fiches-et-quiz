@@ -33,7 +33,7 @@ use the editor.
 - Static browser app except the user-authorized Lovable Cloud global leaderboard; no AI or other external API calls. Keep GitHub Pages and Netlify-compatible browser access, with local-only scores as the offline fallback.
 - Routing uses hash history (`#/…`) and the app renders client-only behind `<ClientOnly>` in __root, so the server never renders route HTML (the hash is invisible to the server, and SSR HTML would mismatch).
 - `bun run build:github` (GITHUB_PAGES=1) builds a SPA with `base: "./"` and post-processes `dist/client` via scripts/github-pages-postbuild.mjs; the workflow is .github/workflows/pages.yml. Keep the default build working for Lovable publishing too.
-- Netlify must use the existing static build and publish `dist/client` through root `netlify.toml`; this creates the required `index.html` without deploying a Worker or needing hash-route rewrites.
+- Netlify must use the existing static build and publish `dist/client` through root `netlify.toml`; the static-only Vite branch pins Nitro to `node-server` with explicit `dist/client` and `dist/server` outputs so platform auto-detection cannot break shell prerendering; the render server is build-time only, never deployed.
 - All content lives in /public/data (JSON) and /public/documents (Markdown fiches + PDFs), fetched at runtime with URLs built by `assetUrl()` from `import.meta.env.BASE_URL`: the user edits it on GitHub without touching code.
 - Content files are validated with zod schemas in src/lib (library: content.ts, quiz: quiz-schema.ts) and errors name the file and field.
 - localStorage goes only through src/lib/storage.ts (versioned prefix, try/catch, in-memory fallback).
