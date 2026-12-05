@@ -164,6 +164,39 @@
       "source": "GTO Sauvetage Et Mise En Securite — Page PDF 23 — « Ne jamais mettre les deux pieds sur le même échelon »",
       "type": "vrai-faux",
       "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-lspcc-diametre",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel est le diamètre de la corde semi-statique du LSPCC selon le GTO Sauvetage et mise en sécurité ?",
+      "type": "qcm-unique",
+      "choix": ["7 mm", "9 mm", "12 à 13 mm", "18 à 20 mm"],
+      "reponse": 2,
+      "explication": "La corde du LSPCC a un diamètre de 12 à 13 mm. Il s’agit du diamètre de la corde complète, composée d’une gaine et d’une âme, et non de l’épaisseur de la seule gaine.",
+      "source": "GTO Sauvetage et mise en sécurité, p. PDF 45 ; même valeur dans le RDP Sauvetages et mises en sécurité, p. PDF 58."
+    },
+    {
+      "id": "gto-sauvetage-lspcc-lot-echelle-hardcore",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle longueur de corde LSPCC le GTO attribue-t-il au lot échelle ?",
+      "type": "qcm-unique",
+      "choix": ["20 m", "30 m", "50 m", "60 m"],
+      "reponse": 3,
+      "explication": "Le lot engin comporte une corde de 30 m et le lot échelle une corde de 60 m ; leur diamètre est de 12 à 13 mm.",
+      "source": "GTO Sauvetage et mise en sécurité, p. PDF 45."
+    },
+    {
+      "id": "gto-sauvetage-noeud-autobloquant-hardcore",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien de tours au minimum le GTO exige-t-il pour un nœud autobloquant réalisé avec les cordelettes du LSPCC ?",
+      "type": "qcm-unique",
+      "choix": ["Un tour", "Deux tours", "Trois tours", "Cinq tours"],
+      "reponse": 2,
+      "explication": "Le GTO demande trois tours minimum, avec des brins parallèles. Les cordelettes de 50 à 60 cm ne doivent pas servir à confectionner des amarrages.",
+      "source": "GTO Sauvetage et mise en sécurité, p. PDF 48."
     }
   ]
 }

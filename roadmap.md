@@ -15,3 +15,11 @@
 - [x] Compléter les jeux restants : 5 montages, 4 photos, 12 situations de tri du document (choix confirmé).
 - [x] Corriger le suivi du coéquipier pendant le portage et vérifier les échanges jusqu'à la sortie.
 - [ ] Questions pour les 9 autres documents : textes inexploitables ou correspondance documentaire à confirmer ; nécessite extraction/OCR fiable et validation des références avant intégration.
+
+## Révision du 5 décembre 2026
+- [ ] Ajouter le niveau hardcore et enrichir les banques, notamment compression longue, olives de ligne guide et diamètre LSPCC, uniquement avec valeurs attestées.
+- [ ] Ajouter des corrections détaillées en fin de quiz et de mini-jeu.
+- [ ] Progression : une seule préparation et suivi de la ligne guide au retour, sans fausse perte de contact.
+- [ ] Établissement express : vérifier les montages, regrouper le matériel par familles, ajouter pictogrammes et missions.
+- [ ] Raccord mystère : ajouter des photos et matériels extraits des PDF.
+- [ ] Top 10 mondial autorisé avec Lovable Cloud : table publique validée, lecture/insertion anonymes et repli local hors ligne.

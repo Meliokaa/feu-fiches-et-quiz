@@ -19,7 +19,7 @@ export const types = ["qcm-unique", "qcm-multiple", "vrai-faux", "reponse-courte
 export type QuestionType = (typeof types)[number];
 export type Niveau = (typeof niveaux)[number];
 export const typeLabels: Record<QuestionType, string> = { "qcm-unique": "QCM une réponse", "qcm-multiple": "QCM plusieurs réponses", "vrai-faux": "Vrai / Faux", "reponse-courte": "Réponse courte" };
-export const niveauLabels: Record<Niveau, string> = { facile: "Facile", modere: "Modéré", difficile: "Difficile" };
+export const niveauLabels: Record<Niveau, string> = { facile: "Facile", modere: "Modéré", difficile: "Difficile", hardcore: "Hardcore" };
 
 function issue(file: string, e: z.ZodError): Error {
   const f = e.issues[0];

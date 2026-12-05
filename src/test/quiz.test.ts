@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
-import { isCorrect, parseQuizFile, quizIndexSchema, selectQuestions } from "@/lib/quiz";
+import { correctLabel, isCorrect, parseQuizFile, quizIndexSchema, selectQuestions } from "@/lib/quiz";
 import type { Question } from "@/lib/quiz-schema";
 
 const dir = "public/data/quiz";
@@ -34,6 +34,30 @@ describe("quiz rules", () => {
     expect(q.reponses.map((i) => q.choix[i])).toEqual(["Systolique", "Diastolique"]);
     expect(isCorrect(q, [0, 1])).toBe(true);
     expect(isCorrect(q, [0])).toBe(false);
+  });
+  it("compression prolonged means strictly more than two hours", () => {
+    const bank = parseQuizFile("go-ssuap.json", JSON.parse(readFileSync(`${dir}/go-ssuap.json`, "utf8")));
+    const q = bank.questions.find((q) => q.id === "go-ssuap-compression-longue-duree");
+    expect(q?.niveau).toBe("difficile");
+    expect(q && correctLabel(q)).toBe("Strictement plus de 2 heures");
+  });
+  it("guide-line olive groups are 2.5 metres apart", () => {
+    const bank = parseQuizFile("rdp-engagement-en-milieu-vicie.json", JSON.parse(readFileSync(`${dir}/rdp-engagement-en-milieu-vicie.json`, "utf8")));
+    const q = bank.questions.find((q) => q.id === "rdp-engagement-olives-distance");
+    expect(q?.niveau).toBe("difficile");
+    expect(q && correctLabel(q)).toBe("2,5 mètres");
+  });
+  it("LSPCC rope diameter is 12 to 13 mm", () => {
+    const bank = parseQuizFile("gto-sauvetage-et-mise-en-securite.json", JSON.parse(readFileSync(`${dir}/gto-sauvetage-et-mise-en-securite.json`, "utf8")));
+    const q = bank.questions.find((q) => q.id === "gto-sauvetage-lspcc-diametre");
+    expect(q?.niveau).toBe("difficile");
+    expect(q && correctLabel(q)).toBe("12 à 13 mm");
+  });
+  it("the documented 300-bar filling condition is 15 degrees and hardcore", () => {
+    const bank = parseQuizFile("gto-engagement-milieux-vicies.json", JSON.parse(readFileSync(`${dir}/gto-engagement-milieux-vicies.json`, "utf8")));
+    const q = bank.questions.find((q) => q.id === "gto-engagement-ari-temperature-hardcore");
+    expect(q?.niveau).toBe("hardcore");
+    expect(q && correctLabel(q)).toBe("15 °C");
   });
   const base = { id: "x", document: "d", niveau: "facile" as const, enonce: "?", explication: "", source: "" };
   it("short answers ignore case and accents", () => {

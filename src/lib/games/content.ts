@@ -29,14 +29,19 @@ export const bilanSchema = z.object({
 export const etablissementSchema = z
   .object({
     ...ex,
-    pieces: z.array(z.object({ id: z.string().min(1), label: z.string().min(1) })).min(2),
-    etablissements: z.array(z.object({ nom: z.string().min(1), type: z.enum(["LDT", "LDV"]), sequence: z.array(z.string().min(1)).min(2), source: z.string().default("") })).min(1),
+    pieces: z.array(z.object({ id: z.string().min(1), label: z.string().min(1), famille: z.enum(["sources", "tuyaux", "distribution", "projection", "accessoires"]) })).min(2),
+    etablissements: z.array(z.object({ nom: z.string().min(1), description: z.string().default(""), type: z.enum(["LDT", "LDV"]), sequence: z.array(z.string().min(1)).min(2), accessoires: z.array(z.string().min(1)).default([]), source: z.string().default("") })).min(1),
   })
   .superRefine((c, ctx) => {
     const ids = new Set(c.pieces.map((p) => p.id));
-    c.etablissements.forEach((e, i) => e.sequence.forEach((s, j) => {
-      if (!ids.has(s)) ctx.addIssue({ code: "custom", path: ["etablissements", i, "sequence", j], message: `pièce inconnue « ${s} »` });
-    }));
+    c.etablissements.forEach((e, i) => {
+      e.sequence.forEach((s, j) => {
+        if (!ids.has(s)) ctx.addIssue({ code: "custom", path: ["etablissements", i, "sequence", j], message: `pièce inconnue « ${s} »` });
+      });
+      e.accessoires.forEach((s, j) => {
+        if (!ids.has(s)) ctx.addIssue({ code: "custom", path: ["etablissements", i, "accessoires", j], message: `accessoire inconnu « ${s} »` });
+      });
+    });
   });
 
 export const gameSchemas = {

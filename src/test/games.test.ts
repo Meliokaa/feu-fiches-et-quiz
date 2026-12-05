@@ -15,6 +15,27 @@ describe("quick game scoring", () => {
     const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
     expect(data.etablissements.some((e) => e.type === "LDV" && e.sequence.join(",") === "engin,souples-45,lance-ldv")).toBe(true);
   });
+  it("division d'attaque en prolongation keeps the documented division d'alimentation", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    const round = data.etablissements.find((e) => e.nom.includes("division d’attaque en prolongation"));
+    expect(round?.sequence).toEqual(["engin", "ligne-70", "division-alimentation", "ligne-70-prolongation", "division-attaque", "souples-45", "lance-ldv"]);
+  });
+  it("wet-column attack starts at the fixed building pump, not an engine", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    const round = data.etablissements.find((e) => e.nom === "Attaque sur colonne humide");
+    expect(round?.sequence[0]).toBe("pompe-fixe");
+    expect(round?.sequence).not.toContain("engin");
+  });
+  it("forcing equipment follows the source wording instead of imposing a Halligan", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    expect(data.pieces.some((p) => p.id === "outil-forcement")).toBe(true);
+    expect(data.pieces.some((p) => p.label.toLowerCase().includes("halligan"))).toBe(false);
+  });
+  it("raccord mystère now offers twelve sourced photographs", () => {
+    const data = parseGame("raccord-mystere", "raccord-mystere.json", JSON.parse(readFileSync("public/data/games/raccord-mystere.json", "utf8")));
+    expect(data.materiels).toHaveLength(12);
+    expect(data.materiels.every((m) => m.image?.startsWith("https://") && m.source.length > 0)).toBe(true);
+  });
   it("walking alone requires secondary triage, not automatic indemne classification", () => {
     const data = parseGame("triage", "triage.json", JSON.parse(readFileSync("public/data/games/triage.json", "utf8")));
     expect(data.victimes[5]?.categorie).toBe("Tri secondaire nécessaire");

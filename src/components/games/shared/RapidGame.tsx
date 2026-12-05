@@ -2,11 +2,11 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Flame, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { rafalePoints } from "@/lib/games/scoring";
-import { GameEnd, GameStart } from "./GameEnd";
+import { GameEnd, GameStart, type ReviewItem } from "./GameEnd";
 
 export interface RapidRound { prompt: ReactNode; options: string[]; answer: number; explication?: string; dragLabel?: string }
 
-// Countdown, rapid-fire answers with a streak bonus. Used by Vrai/Faux, Raccord, Plaques, Triage.
+// Countdown, rapid-fire answers with a streak bonus and a full end-of-game review.
 export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game: string; duree: number; rules: string; nextRound: () => RapidRound; columns?: 1 | 2 }) {
   const [phase, setPhase] = useState<"start" | "play" | "end">("start");
   const [round, setRound] = useState<RapidRound | null>(null);
@@ -15,6 +15,7 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
   const [streak, setStreak] = useState(0);
   const [stats, setStats] = useState({ ok: 0, ko: 0, best: 0 });
   const [flash, setFlash] = useState<{ ok: boolean; text: string } | null>(null);
+  const [review, setReview] = useState<ReviewItem[]>([]);
   const endAt = useRef(0);
 
   useEffect(() => {
@@ -29,23 +30,26 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
 
   const start = () => {
     endAt.current = performance.now() + duree * 1000;
-    setScore(0); setStreak(0); setStats({ ok: 0, ko: 0, best: 0 }); setFlash(null); setLeft(duree);
+    setScore(0); setStreak(0); setStats({ ok: 0, ko: 0, best: 0 }); setFlash(null); setLeft(duree); setReview([]);
     setRound(nextRound()); setPhase("play");
   };
   const pick = (i: number) => {
     if (!round || phase !== "play") return;
     const ok = i === round.answer;
     const pts = rafalePoints(ok, streak);
+    const given = round.options[i] ?? "";
+    const expected = round.options[round.answer] ?? "";
     setScore((s) => s + pts);
     setStreak(ok ? streak + 1 : 0);
     setStats((s) => ({ ok: s.ok + (ok ? 1 : 0), ko: s.ko + (ok ? 0 : 1), best: Math.max(s.best, ok ? streak + 1 : 0) }));
-    setFlash({ ok, text: ok ? `+${pts}` : `Réponse : ${round.options[round.answer] ?? ""}${round.explication ? ` — ${round.explication}` : ""}` });
+    setReview((items) => [...items, { question: round.prompt, given, expected, correct: ok, explanation: round.explication ?? "" }]);
+    setFlash({ ok, text: ok ? `+${pts}` : `Réponse : ${expected}${round.explication ? ` — ${round.explication}` : ""}` });
     setRound(nextRound());
   };
 
   if (phase === "start") return <GameStart game={game} rules={rules} onStart={start} />;
   if (phase === "end")
-    return <GameEnd game={game} score={score} onReplay={start} details={[["Bonnes réponses", String(stats.ok)], ["Erreurs", String(stats.ko)], ["Meilleure série", String(stats.best)]]} />;
+    return <GameEnd game={game} score={score} onReplay={start} review={review} details={[["Bonnes réponses", String(stats.ok)], ["Erreurs", String(stats.ko)], ["Meilleure série", String(stats.best)]]} />;
   return (
     <div className="space-y-3">
       <div className="grid grid-cols-3 gap-2 text-center text-sm font-bold">

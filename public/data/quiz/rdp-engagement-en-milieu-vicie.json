@@ -159,6 +159,28 @@
         "Il attend sur place sans rendre compte",
         "Il retourne immédiatement au point de pénétration"
       ]
+    },
+    {
+      "id": "rdp-engagement-olives-distance",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "difficile",
+      "enonce": "Quelle distance le RDP Engagement en milieu vicié donne-t-il entre deux tas d’olives d’une ligne guide ?",
+      "type": "qcm-unique",
+      "choix": ["1 mètre", "1,5 mètre", "2,5 mètres", "5 mètres"],
+      "reponse": 2,
+      "explication": "Le RDP indique précisément que chaque tas d’olives est distant de 2,5 mètres. Cette valeur concerne l’espacement des groupes de repères, pas la longueur de la ligne guide.",
+      "source": "RDP Engagement en milieu vicié, p. PDF 11."
+    },
+    {
+      "id": "rdp-engagement-liaison-courte-hardcore",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "hardcore",
+      "enonce": "Quelle longueur le RDP donne-t-il pour la version courte de la liaison personnelle ?",
+      "type": "qcm-unique",
+      "choix": ["0,75 m", "1,25 m", "2,5 m", "6 m"],
+      "reponse": 1,
+      "explication": "La liaison personnelle mesure 6 m au total, 1,25 m en version courte, pour un diamètre de 4 mm. Ces dimensions ne sont pas celles de la ligne guide.",
+      "source": "RDP Engagement en milieu vicié, p. PDF 12."
     }
   ]
 }

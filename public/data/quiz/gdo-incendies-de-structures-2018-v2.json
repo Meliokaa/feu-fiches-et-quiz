@@ -151,6 +151,17 @@
       "source": "GDO incendies de structures 2018 V2 — p. PDF 33 — « en se vaporisant, absorbe l’e nergie des fume es »",
       "type": "vrai-faux",
       "reponse": true
+    },
+    {
+      "id": "gdo-incendies-pvnrt-hardcore",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "hardcore",
+      "enonce": "Dans quelle section le GDO Incendies de structures utilise-t-il explicitement la relation P × V = n × R × T ?",
+      "type": "qcm-unique",
+      "choix": ["Inertage, pour la quantité de vapeur d’eau formée", "Lecture de la pression d’une bouteille ARI", "Calcul de la portée d’une lance", "Mesure de l’épaisseur des parois"],
+      "reponse": 0,
+      "explication": "La relation est appliquée à la vapeur d’eau supposée se comporter comme un gaz parfait dans la section Inertage. Le document ne l’utilise pas pour déterminer une température d’air dans une bouteille ARI.",
+      "source": "GDO Incendies de structures 2018 V2, p. PDF et imprimée 119, § 4."
     }
   ]
 }

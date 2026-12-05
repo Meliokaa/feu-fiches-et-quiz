@@ -1,103 +1,103 @@
 {
   "exemple": false,
   "pieces": [
-    {
-      "id": "engin",
-      "label": "Engin-pompe"
-    },
-    {
-      "id": "semi-rigides",
-      "label": "Tuyaux semi-rigides Ø25/33 (LDT)"
-    },
-    {
-      "id": "lance-ldt",
-      "label": "Lance du dévidoir tournant"
-    },
-    {
-      "id": "ligne-70",
-      "label": "Ligne de tuyaux Ø70"
-    },
-    {
-      "id": "division-alimentation",
-      "label": "Division d’alimentation mixte 65-65/2×40"
-    },
-    {
-      "id": "souples-45",
-      "label": "Ligne de tuyaux souples Ø45"
-    },
-    {
-      "id": "lance-ldv",
-      "label": "LDV de la ligne d’attaque"
-    },
-    {
-      "id": "division-attaque",
-      "label": "Division d’attaque généralement 65/2×40"
-    },
-    {
-      "id": "colonne",
-      "label": "Colonne sèche ou humide"
-    },
-    {
-      "id": "ligne-70-prolongation",
-      "label": "Prolongation en tuyaux Ø70"
-    }
+    { "id": "engin", "label": "Engin-pompe", "famille": "sources" },
+    { "id": "pompe-fixe", "label": "Pompe fixe du bâtiment", "famille": "sources" },
+    { "id": "colonne-seche", "label": "Colonne sèche", "famille": "sources" },
+    { "id": "colonne-humide", "label": "Colonne humide", "famille": "sources" },
+    { "id": "semi-rigides", "label": "Tuyaux semi-rigides Ø25/33 (LDT)", "famille": "tuyaux" },
+    { "id": "ligne-70", "label": "Ligne de tuyaux Ø70", "famille": "tuyaux" },
+    { "id": "ligne-70-prolongation", "label": "Prolongation en tuyaux Ø70", "famille": "tuyaux" },
+    { "id": "souples-45", "label": "Ligne de tuyaux souples Ø45", "famille": "tuyaux" },
+    { "id": "division-alimentation", "label": "Division d’alimentation, très généralement mixte 65-65/2×40", "famille": "distribution" },
+    { "id": "division-attaque", "label": "Division d’attaque, généralement 65/2×40", "famille": "distribution" },
+    { "id": "vanne-arret", "label": "Vanne d’arrêt", "famille": "distribution" },
+    { "id": "lance-ldt", "label": "Lance du dévidoir tournant", "famille": "projection" },
+    { "id": "lance-ldv", "label": "Lance de la ligne d’attaque", "famille": "projection" },
+    { "id": "commande", "label": "Commande de hissage", "famille": "accessoires" },
+    { "id": "outil-forcement", "label": "Outil de forcement", "famille": "accessoires" },
+    { "id": "bouchons-colonne", "label": "Bouchons des orifices de colonne", "famille": "accessoires" }
   ],
   "etablissements": [
     {
-      "nom": "LDT sur engin",
+      "nom": "LDT de plain-pied près du fourgon",
+      "description": "Établissez le dévidoir tournant depuis l’engin.",
       "type": "LDT",
-      "sequence": [
-        "engin",
-        "semi-rigides",
-        "lance-ldt"
-      ],
-      "source": "GTO Établissements et techniques d’extinction, p. 51, 55, 56, 57 — ordre hydraulique du schéma."
+      "sequence": ["engin", "semi-rigides", "lance-ldt"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 55–56."
     },
     {
-      "nom": "Ligne d’attaque directement sur engin",
-      "type": "LDV",
-      "sequence": [
-        "engin",
-        "souples-45",
-        "lance-ldv"
-      ],
-      "source": "GTO Établissements et techniques d’extinction, p. 50, 63, 65 — ordre hydraulique du schéma."
+      "nom": "LDT par les escaliers",
+      "description": "Reconstruisez la chaîne pour une attaque à l’étage avec le dévidoir tournant.",
+      "type": "LDT",
+      "sequence": ["engin", "semi-rigides", "lance-ldt"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 55–57. Sangles et crochets sont des possibilités de solidarisation, pas une obligation générale."
     },
     {
-      "nom": "Ligne d’attaque sur division d’alimentation",
-      "type": "LDV",
-      "sequence": [
-        "engin",
-        "ligne-70",
-        "division-alimentation",
-        "souples-45",
-        "lance-ldv"
-      ],
-      "source": "GTO Établissements et techniques d’extinction, p. 51, 61, 65 — ordre hydraulique du schéma."
+      "nom": "LDT hissée par balcon ou jour d’escalier",
+      "description": "Après la chaîne hydraulique, ajoutez l’accessoire nécessaire au hissage.",
+      "type": "LDT",
+      "sequence": ["engin", "semi-rigides", "lance-ldt"],
+      "accessoires": ["commande"],
+      "source": "GTO Établissements et techniques d’extinction, p. 55 et 57 — Variante hissée avec commande."
     },
     {
-      "nom": "Ligne d’attaque sur division d’attaque",
+      "nom": "LDV à proximité immédiate du fourgon",
+      "description": "Maison, garage ou atelier proche : ajoutez ensuite l’outil de forcement proposé dans le tableau de la mission.",
       "type": "LDV",
-      "sequence": [
-        "engin",
-        "ligne-70",
-        "division-alimentation",
-        "ligne-70-prolongation",
-        "division-attaque",
-        "souples-45",
-        "lance-ldv"
-      ],
-      "source": "GTO Établissements et techniques d’extinction, p. 51, 61, 66 — ordre hydraulique du schéma."
+      "sequence": ["engin", "souples-45", "lance-ldv"],
+      "accessoires": ["outil-forcement"],
+      "source": "GTO Établissements et techniques d’extinction, p. 63 et 65. L’outil de forcement est proposé par le tableau ; le document ne prescrit pas un modèle Halligan."
     },
     {
-      "nom": "Ligne d’attaque sur colonne",
+      "nom": "LDV avec sac d’attaque et vanne d’arrêt",
+      "description": "Reconstituez la variante photographiée avec sa vanne d’arrêt.",
       "type": "LDV",
-      "sequence": [
-        "colonne",
-        "souples-45",
-        "lance-ldv"
-      ],
-      "source": "GTO Établissements et techniques d’extinction, p. 65, 66 — ordre hydraulique du schéma."
+      "sequence": ["engin", "souples-45", "vanne-arret", "lance-ldv"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 50 — Sac d’attaque avec vanne d’arrêt. Cette vanne n’est pas imposée à toutes les lignes souples."
+    },
+    {
+      "nom": "LDV sur division d’alimentation par les escaliers",
+      "description": "Établissez la ligne depuis l’engin jusqu’à la lance, pour un étage en général au maximum R+4.",
+      "type": "LDV",
+      "sequence": ["engin", "ligne-70", "division-alimentation", "souples-45", "lance-ldv"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 51, 61 et 65."
+    },
+    {
+      "nom": "LDV sur division d’attaque en prolongation",
+      "description": "Cas particulier au-delà du R+4 sans colonne : la division d’alimentation appartient à ce montage en prolongation, sans en faire une règle universelle.",
+      "type": "LDV",
+      "sequence": ["engin", "ligne-70", "division-alimentation", "ligne-70-prolongation", "division-attaque", "souples-45", "lance-ldv"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 51, 60–61 et 66."
+    },
+    {
+      "nom": "Attaque sur colonne sèche",
+      "description": "Alimentez la colonne depuis l’engin, puis ajoutez les bouchons à contrôler sur les orifices.",
+      "type": "LDV",
+      "sequence": ["engin", "ligne-70", "colonne-seche", "souples-45", "lance-ldv"],
+      "accessoires": ["bouchons-colonne"],
+      "source": "GTO Établissements et techniques d’extinction, p. 60, 62 et 65–66 — Vérification des bouchons des orifices."
+    },
+    {
+      "nom": "Attaque sur colonne humide",
+      "description": "La pompe fixe du bâtiment alimente la colonne : ne rajoutez pas d’engin-pompe dans cette chaîne.",
+      "type": "LDV",
+      "sequence": ["pompe-fixe", "colonne-humide", "souples-45", "lance-ldv"],
+      "accessoires": [],
+      "source": "GTO Établissements et techniques d’extinction, p. 65–66."
+    },
+    {
+      "nom": "Ligne souple hissée verticalement",
+      "description": "Partez directement de l’engin en Ø45, puis choisissez l’accessoire de hissage.",
+      "type": "LDV",
+      "sequence": ["engin", "souples-45", "lance-ldv"],
+      "accessoires": ["commande"],
+      "source": "GTO Établissements et techniques d’extinction, p. 63 et 65–66."
     }
   ]
 }

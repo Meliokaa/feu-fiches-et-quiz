@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 // Format of prepared question files in /public/data/quiz (used from step 2).
-export const niveaux = ["facile", "modere", "difficile"] as const;
+export const niveaux = ["facile", "modere", "difficile", "hardcore"] as const;
 
 const base = {
   id: z.string().min(1),

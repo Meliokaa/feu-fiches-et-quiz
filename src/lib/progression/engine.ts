@@ -193,6 +193,9 @@ export function createSim(map: GameMap, hand: Hand): Sim {
 }
 
 export function hasContact(s: Sim): boolean {
+  // With a victim, the crew retreats along the guide line, not by wall-following.
+  // Membership in the outbound trail avoids false wall-contact warnings in open rooms.
+  if (s.carrying) return s.trail.some((p) => p.x === s.x && p.y === s.y);
   const side = DIRS[(s.dir + (s.hand === "gauche" ? 3 : 1)) % 4];
   const f = DIRS[s.dir];
   if (!side || !f) return false;

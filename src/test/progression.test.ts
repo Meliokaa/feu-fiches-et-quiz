@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { FLOOR, WALL, cellAt, computeScore, createSim, generateMap, reachable, step, talk, type GameMap } from "@/lib/progression/engine";
+import { FLOOR, WALL, cellAt, computeScore, createSim, generateMap, hasContact, reachable, step, talk, type GameMap } from "@/lib/progression/engine";
 import { TOP_N, addScore, getScores, qualifies } from "@/lib/scores";
 
 describe("progression map", () => {
@@ -17,6 +17,9 @@ describe("progression map", () => {
       expect(s.trail).toEqual(guide);
     }
     expect(s.status).toBe("won");
+    expect(hasContact(s)).toBe(true);
+    s.x = 1; s.y = 1;
+    expect(hasContact(s)).toBe(false);
   });
   it("can talk while evacuating the victim to lower stress at an air cost", () => {
     const s = createSim(generateMap(2), "gauche");

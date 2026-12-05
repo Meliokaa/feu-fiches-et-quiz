@@ -432,6 +432,17 @@
       ],
       "explication": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais.",
       "source": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais."
+    },
+    {
+      "id": "go-ssuap-compression-longue-duree",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "À partir de quelle durée le GO SSUAP considère-t-il qu’une compression de membre est prolongée ?",
+      "type": "qcm-unique",
+      "choix": ["Strictement plus de 30 minutes", "Strictement plus de 1 heure", "Strictement plus de 2 heures", "Exactement 2 heures, sans dépasser ce seuil"],
+      "reponse": 2,
+      "explication": "Le seuil du GO SSUAP est strict : la compression est dite prolongée lorsqu’elle dure plus de 2 heures. Une compression d’exactement 2 heures ne satisfait donc pas cette définition.",
+      "source": "GO SSUAP, fiche IV-E-6, p. PDF 305, p. interne 1/4."
     }
   ]
 }

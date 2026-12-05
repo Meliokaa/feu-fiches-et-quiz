@@ -43,9 +43,12 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
         </div>
         <ol className="space-y-2">
           {phase.qs.map((q, i) => { const good = isCorrect(q, phase.answers[i] ?? null); return (
-            <li key={q.id} className="rounded-lg border bg-card p-3 text-sm">
+            <li key={q.id} className="rounded-lg border bg-card p-4 text-sm">
               <p className="flex gap-2 font-semibold">{good ? <CheckCircle2 className="h-4 w-4 shrink-0 text-chart-2" aria-label="Juste" /> : <XCircle className="h-4 w-4 shrink-0 text-destructive" aria-label="Faux" />}{q.enonce}</p>
-              {!good && <p className="mt-1 text-muted-foreground">Réponse : <strong className="text-foreground">{correctLabel(q)}</strong></p>}
+              <p className="mt-2 text-muted-foreground">Votre réponse : <span className="text-foreground">{answerText(q, phase.answers[i] ?? null)}</span></p>
+              {!good && <p className="mt-1">Réponse attendue : <strong>{correctLabel(q)}</strong></p>}
+              {q.explication && <p className="mt-2 leading-relaxed text-muted-foreground">{q.explication}</p>}
+              {q.source && <p className="mt-1 text-xs text-muted-foreground">Source : {q.source}</p>}
             </li>); })}
         </ol>
         <button className={btn} onClick={() => setPhase({ name: "play", qs: make(), i: 0, answers: [], checked: false })}>Nouveau quiz avec ces réglages</button>
@@ -86,6 +89,14 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
       <button className="flex w-full items-center justify-center gap-2 rounded-lg border py-3 font-semibold disabled:opacity-50" disabled={available === 0} onClick={() => setPhase({ name: "print", qs: make(), corrige: true })}><Printer className="h-4 w-4" aria-hidden />Version à imprimer (PDF)</button>
     </div>
   );
+}
+
+function answerText(q: Question, answer: Answer): string {
+  if (answer === null || answer === "") return "Je ne sais pas";
+  if (q.type === "qcm-unique" && typeof answer === "number") return q.choix[answer] ?? "Sans réponse";
+  if (q.type === "qcm-multiple" && Array.isArray(answer)) return answer.length ? answer.map((i) => q.choix[i] ?? "").join(" ; ") : "Je ne sais pas";
+  if (q.type === "vrai-faux" && typeof answer === "boolean") return answer ? "Vrai" : "Faux";
+  return typeof answer === "string" ? answer : "Sans réponse";
 }
 
 function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onSkip, onNext }: { q: Question; index: number; total: number; titre: (id: string) => string; answer: Answer; checked: boolean; onAnswer: (a: Answer) => void; onCheck: () => void; onSkip: () => void; onNext: () => void }) {

@@ -143,6 +143,39 @@
         "Le requérant",
         "Le contrôleur"
       ]
+    },
+    {
+      "id": "gto-engagement-ari-temperature-hardcore",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans l’annexe C du GTO, à quelle température est donnée la pression de remplissage de 300 bar avec un facteur Z de 1,1 ?",
+      "type": "qcm-unique",
+      "choix": ["0 °C", "15 °C", "20 °C", "100 °C"],
+      "reponse": 1,
+      "explication": "L’annexe C définit la pression de remplissage à 300 bar et 15 °C, avec un facteur de compressibilité Z de 1,1. Ce n’est pas une température universelle déduite de la seule pression.",
+      "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
+    },
+    {
+      "id": "gto-engagement-ari-volume-hardcore",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel volume d’air disponible l’exemple de l’annexe C annonce-t-il pour une bouteille de 7 litres à 300 bar ?",
+      "type": "qcm-unique",
+      "choix": ["1 400 litres", "1 909 litres", "2 100 litres", "2 310 litres"],
+      "reponse": 1,
+      "explication": "L’exemple du document annonce 1 909 litres disponibles et environ 19 minutes avec une consommation de 100 l/min. Ces résultats sont ceux de l’annexe, sans recalcul ajouté.",
+      "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
+    },
+    {
+      "id": "gto-engagement-trois-olives-hardcore",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Selon le GTO, vers où progresse-t-on lorsqu’on rencontre trois olives successives en deuxième position sur la ligne guide ?",
+      "type": "qcm-unique",
+      "choix": ["Vers la sortie", "Vers le sinistre", "Vers le contrôleur", "Vers le point de repli obligatoire"],
+      "reponse": 1,
+      "explication": "Trois olives successives en deuxième position indiquent la progression vers le sinistre ; une olive isolée en deuxième position indique la sortie.",
+      "source": "GTO Engagement en milieux viciés, p. PDF 19."
     }
   ]
 }

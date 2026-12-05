@@ -65,7 +65,7 @@ function Bilan() {
 
 function Etablissement() {
   const { data } = useSuspenseQuery(gameQuery("etablissement-express"));
-  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules="Reconstituez le chemin hydraulique, de la prise d’eau à la lance, selon le montage annoncé. Ce n’est pas l’ordre des gestes de déploiement. Chaque erreur coûte des points." makeRounds={() => shuffle(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, source: e.source, reuse: true, target: e.sequence, palette: shuffle(data.pieces) }))} /></Wrap>;
+  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules="Reconstituez le chemin hydraulique, de la prise d’eau à la lance, puis ajoutez les accessoires explicitement demandés par la mission. Le matériel est regroupé par famille. Ce n’est pas l’ordre des gestes de déploiement. Chaque erreur coûte des points." makeRounds={() => shuffle(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, description: e.description, source: e.source, reuse: true, target: e.sequence, accessoires: e.accessoires, palette: shuffle(data.pieces) }))} /></Wrap>;
 }
 
 function Wrap({ exemple, children }: { exemple: boolean; children: React.ReactNode }) {

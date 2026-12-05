@@ -7,7 +7,7 @@ import type { ProgressionContent } from "@/lib/progression/content";
 import { computeScore, createSim, generateMap, startRecon, step, talk, victimHint, type Hand, type Sim } from "@/lib/progression/engine";
 import { drawPlan, drawScene } from "./render";
 
-type Phase = "brief" | "checklist" | "croise" | "play" | "end";
+type Phase = "brief" | "checklist" | "play" | "end";
 
 export function Progression({ content }: { content: ProgressionContent }) {
   const [seed, setSeed] = useState(() => Math.floor(Math.random() * 1e9));
@@ -24,9 +24,8 @@ export function Progression({ content }: { content: ProgressionContent }) {
       {content.exemple && <ExempleBanner />}
       {phase === "brief" && <Brief content={content} map={map} hand={hand} setHand={setHand} onNext={() => setPhase("checklist")} />}
       {phase === "checklist" && (
-        <Checklist content={content} signal={signal} setSignal={setSignal} onDone={() => setPhase("croise")} />
+        <Checklist content={content} signal={signal} setSignal={setSignal} onDone={() => setPhase("play")} />
       )}
-      {phase === "croise" && <CrossCheck content={content} signal={signal} onDone={() => setPhase("play")} />}
       {phase === "play" && (
         <Play
           map={map}
@@ -48,7 +47,7 @@ export function Progression({ content }: { content: ProgressionContent }) {
             <dl className="mt-4 grid grid-cols-2 gap-2 text-left text-sm">
               <dt>Temps</dt><dd className="text-right tabular-nums">{Math.round(result.sim.time)} s</dd>
               <dt>Air restant</dt><dd className="text-right tabular-nums">{Math.round(result.sim.air)} %</dd>
-              <dt>Perte de contact paroi</dt><dd className="text-right tabular-nums">{Math.round(result.sim.contactLost)} s</dd>
+              <dt>Perte paroi / ligne guide</dt><dd className="text-right tabular-nums">{Math.round(result.sim.contactLost)} s</dd>
               <dt>Chocs</dt><dd className="text-right tabular-nums">{result.sim.bumps}</dd>
             </dl>
             <button onClick={restart} className="mt-5 w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground">Nouvelle mission</button>
@@ -104,7 +103,7 @@ function Brief({ content, map, hand, setHand, onNext }: { content: ProgressionCo
 function Checklist({ content, signal, setSignal, onDone }: { content: ProgressionContent; signal: string; setSignal: (s: string) => void; onDone: () => void }) {
   return (
     <div className="space-y-4">
-      <ChefBubble><p>Préparez-vous avant l'engagement et choisissez le signal de repli.</p></ChefBubble>
+      <ChefBubble><p>Effectuez ensemble cette préparation et le contrôle croisé avant l'engagement, puis choisissez le signal de repli.</p></ChefBubble>
       <ul className="space-y-2">
         {content.checklist.map((c) => <li key={c.id} className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm font-medium"><CheckCircle2 className="h-4 w-4 shrink-0 text-primary" aria-hidden />{c.label}</li>)}
       </ul>
@@ -115,26 +114,7 @@ function Checklist({ content, signal, setSignal, onDone }: { content: Progressio
           {content.signauxRepli.map((s) => <option key={s}>{s}</option>)}
         </select>
       </label>
-      <button disabled={!signal} onClick={onDone} className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50">Contrôle croisé</button>
-    </div>
-  );
-}
-
-function CrossCheck({ content, signal, onDone }: { content: ProgressionContent; signal: string; onDone: () => void }) {
-  const [i, setI] = useState(0);
-  const item = content.checklist[i];
-  return (
-    <div className="space-y-4">
-      <ChefBubble><p>Contrôle croisé avec votre coéquipier. Signal de repli convenu : <strong>{signal}</strong>.</p></ChefBubble>
-      {item ? (
-        <div className="rounded-xl border bg-card p-5 text-center">
-          <p className="text-xs font-semibold uppercase text-muted-foreground">Coéquipier · {i + 1}/{content.checklist.length}</p>
-          <p className="mt-2 text-lg font-bold">« {item.label} ? »</p>
-          <button onClick={() => setI(i + 1)} className="mt-4 w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground">Vérifié</button>
-        </div>
-      ) : (
-        <button onClick={onDone} className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground">Pénétrer dans le volume</button>
-      )}
+      <button disabled={!signal} onClick={onDone} className="w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50">Pénétrer dans le volume</button>
     </div>
   );
 }
@@ -212,7 +192,7 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
       <div className="relative min-h-0 flex-1 overflow-hidden rounded-xl border bg-black">
         <canvas ref={canvas} className="block h-full w-full" aria-label="Vue de la progression" />
         <div className="pointer-events-none absolute inset-x-2 top-2 flex flex-wrap gap-1.5 text-xs font-semibold">
-          <span className={`rounded px-2 py-1 ${hud.contact ? "bg-card/90 text-foreground" : "bg-destructive text-destructive-foreground"}`}>{hud.contact ? `Contact paroi main ${hand}` : "Contact paroi perdu !"}</span>
+          <span className={`rounded px-2 py-1 ${hud.contact ? "bg-card/90 text-foreground" : "bg-destructive text-destructive-foreground"}`}>{hud.carrying ? (hud.contact ? "Ligne guide suivie" : "Ligne guide perdue !") : (hud.contact ? `Contact paroi main ${hand}` : "Contact paroi perdu !")}</span>
           {hud.carrying && <span className="rounded bg-warning px-2 py-1 text-warning-foreground">Victime prise en charge : suivez la ligne guide</span>}
           {hud.retreat && <span className="rounded bg-destructive px-2 py-1 text-destructive-foreground">REPLI ! ({signal})</span>}
           {hud.recon && <span className="rounded bg-card/90 px-2 py-1">Reconnaissance du coéquipier…</span>}
