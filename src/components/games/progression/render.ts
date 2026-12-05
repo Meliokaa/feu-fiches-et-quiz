@@ -56,15 +56,16 @@ export function drawScene(ctx: CanvasRenderingContext2D, s: Sim, W: number, H: n
   }
 
   // teammate & player
-  const mate = s.trail[s.trail.length - 2] ?? s.trail[0];
-  if (mate) drawFF(ctx, ox + (mate.x + 0.5) * T, oy + (mate.y + 0.5) * T, s.dir, "#2f4f8f");
+  const mate = s.teammate;
+  drawFF(ctx, ox + (mate.x + 0.5) * T, oy + (mate.y + 0.5) * T, s.dir, "#2f4f8f");
   drawFF(ctx, cx, cy, s.dir, "#b8262b");
   if (s.carrying) { ctx.fillStyle = "#4b6fa8"; ctx.fillRect(cx - 7, cy + 6, 14, 8); }
 
   // smoke + darkness
   if (!dark) dark = document.createElement("canvas");
   if (dark.width !== W || dark.height !== H) { dark.width = W; dark.height = H; }
-  const d = dark.getContext("2d")!;
+  const d = dark.getContext("2d");
+  if (!d) return;
   d.globalCompositeOperation = "source-over";
   d.clearRect(0, 0, W, H);
   d.fillStyle = "rgba(6,6,8,0.97)";
@@ -96,7 +97,8 @@ export function drawScene(ctx: CanvasRenderingContext2D, s: Sim, W: number, H: n
 }
 
 function drawFF(ctx: CanvasRenderingContext2D, x: number, y: number, dir: number, color: string) {
-  const d = DIRS[dir]!;
+  const d = DIRS[dir];
+  if (!d) return;
   ctx.fillStyle = "#222"; ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fill();
   ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, 9, 0, 7); ctx.fill();
   ctx.fillStyle = "#e8e2d0"; ctx.beginPath(); ctx.arc(x + d.x * 6, y + d.y * 6, 4, 0, 7); ctx.fill();

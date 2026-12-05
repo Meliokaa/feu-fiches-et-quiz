@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { CheckCircle2, Printer, XCircle } from "lucide-react";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
+import { Button } from "@/components/ui/button";
 import type { Library } from "@/lib/content";
 import type { Question } from "@/lib/quiz-schema";
 import { niveaux } from "@/lib/quiz-schema";
@@ -23,11 +24,13 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
   const available = questions.filter((q) => sel.includes(q.document) && nv.includes(q.niveau) && tp.includes(q.type)).length;
   const make = () => selectQuestions(questions, { documents: sel, niveaux: nv, types: tp, nombre });
   const titre = (id: string) => library.documents.find((d) => d.id === id)?.titre ?? id;
+  const currentQuestion = phase.name === "play" ? phase.qs[phase.i] : undefined;
 
   if (phase.name === "print") return <PrintSheet qs={phase.qs} corrige={phase.corrige} titre={titre} onBack={() => setPhase({ name: "setup" })} onToggle={() => setPhase({ ...phase, corrige: !phase.corrige })} />;
-  if (phase.name === "play") return <Play key={phase.i} q={phase.qs[phase.i]!} index={phase.i} total={phase.qs.length} titre={titre} checked={phase.checked} answer={phase.answers[phase.i] ?? null}
+  if (phase.name === "play" && currentQuestion) return <Play key={phase.i} q={currentQuestion} index={phase.i} total={phase.qs.length} titre={titre} checked={phase.checked} answer={phase.answers[phase.i] ?? null}
     onAnswer={(a) => { const answers = [...phase.answers]; answers[phase.i] = a; setPhase({ ...phase, answers }); }}
     onCheck={() => setPhase({ ...phase, checked: true })}
+    onSkip={() => { const answers = [...phase.answers]; answers[phase.i] = null; setPhase({ ...phase, answers, checked: true }); }}
     onNext={() => phase.i + 1 < phase.qs.length ? setPhase({ ...phase, i: phase.i + 1, checked: false }) : setPhase({ name: "result", qs: phase.qs, answers: phase.answers })} />;
   if (phase.name === "result") {
     const ok = phase.qs.filter((q, i) => isCorrect(q, phase.answers[i] ?? null)).length;
@@ -70,7 +73,7 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
         </div>
       </section>
       <section className="rounded-xl border bg-card p-4">
-        <h2 className="font-bold">Niveau de précision</h2>
+        <h2 className="font-bold">Difficulté</h2>
         <div className="mt-2 flex flex-wrap gap-2">{niveaux.map((n) => <button key={n} aria-pressed={nv.includes(n)} className={chip} onClick={() => setNv(toggle(nv, n))}>{niveauLabels[n]}</button>)}</div>
         <h2 className="mt-4 font-bold">Types de questions</h2>
         <div className="mt-2 flex flex-wrap gap-2">{types.map((t) => <button key={t} aria-pressed={tp.includes(t)} className={chip} onClick={() => setTp(toggle(tp, t))}>{typeLabels[t]}</button>)}</div>
@@ -85,7 +88,7 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
   );
 }
 
-function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onNext }: { q: Question; index: number; total: number; titre: (id: string) => string; answer: Answer; checked: boolean; onAnswer: (a: Answer) => void; onCheck: () => void; onNext: () => void }) {
+function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onSkip, onNext }: { q: Question; index: number; total: number; titre: (id: string) => string; answer: Answer; checked: boolean; onAnswer: (a: Answer) => void; onCheck: () => void; onSkip: () => void; onNext: () => void }) {
   const good = checked && isCorrect(q, answer);
   const opt = (selected: boolean, right: boolean) => `w-full rounded-lg border px-3 py-3 text-left text-sm font-medium ${checked ? (right ? "border-chart-2 bg-chart-2/15" : selected ? "border-destructive bg-destructive/10" : "") : selected ? "border-primary bg-accent" : ""}`;
   const hasAnswer = answer !== null && !(Array.isArray(answer) && answer.length === 0) && answer !== "";
@@ -114,6 +117,7 @@ function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onNe
         </div>
       )}
       {checked ? <button className={btn} onClick={onNext}>{index + 1 < total ? "Question suivante" : "Voir le résultat"}</button> : <button className={btn} disabled={!hasAnswer} onClick={onCheck}>Valider</button>}
+      {!checked && q.type === "reponse-courte" && <Button variant="outline" className="w-full" onClick={onSkip}>Je ne sais pas</Button>}
     </div>
   );
 }

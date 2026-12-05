@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, Timer } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { orderRoundScore } from "@/lib/games/scoring";
 import { GameEnd, GameStart } from "./GameEnd";
 
-export interface OrderRound { titre: string; palette: { id: string; label: string }[]; target: string[]; reuse: boolean }
+export interface OrderRound { titre: string; palette: { id: string; label: string }[]; target: string[]; reuse: boolean; source?: string }
 
-// Build a sequence piece by piece, by tapping or dragging pieces onto the line. Used by Bilan SUAP and Établissement express.
+// Build a hydraulic sequence piece by piece, by tapping or dragging pieces onto the line.
 export function OrderGame({ game, rules, makeRounds }: { game: string; rules: string; makeRounds: () => OrderRound[] }) {
   const [phase, setPhase] = useState<"start" | "play" | "end">("start");
   const [rounds, setRounds] = useState<OrderRound[]>([]);
@@ -71,6 +72,7 @@ export function OrderGame({ game, rules, makeRounds }: { game: string; rules: st
         <span className="rounded-lg border bg-card py-2 tabular-nums">{score} pts</span>
       </div>
       <p className="text-center text-lg font-extrabold">{round.titre}</p>
+      {round.source && <p className="text-center text-xs text-muted-foreground">{round.source}</p>}
       <div data-drop className={`min-h-28 rounded-xl border-2 border-dashed p-3 transition-colors ${shake ? "border-destructive bg-destructive/10" : drag?.moved ? "border-primary bg-accent" : "bg-card"}`} aria-label="Zone de construction">
         {placed.length === 0 && <p className="py-6 text-center text-sm text-muted-foreground">Glissez ou touchez la première pièce</p>}
         <ol className="flex flex-wrap items-center gap-1.5">
@@ -82,7 +84,7 @@ export function OrderGame({ game, rules, makeRounds }: { game: string; rules: st
       </div>
       <div className="grid grid-cols-2 gap-2">
         {palette.map((p) => (
-          <button key={p.id} onPointerDown={(e) => onDown(e, p)} className="min-h-14 touch-none rounded-lg border bg-card px-3 py-3 text-sm font-semibold active:bg-muted">{p.label}</button>
+          <Button variant="outline" key={p.id} onPointerDown={(e) => onDown(e, p)} onClick={(e) => { if (e.detail === 0) add(p.id); }} className="h-auto min-h-14 touch-none whitespace-normal rounded-lg bg-card px-3 py-3 text-sm font-semibold active:bg-muted">{p.label}</Button>
         ))}
       </div>
       {drag?.moved && <div className="pointer-events-none fixed z-50 -translate-x-1/2 -translate-y-1/2 rounded-lg bg-primary px-3 py-2 text-sm font-bold text-primary-foreground shadow-lg" style={{ left: drag.x, top: drag.y }}>{drag.label}</div>}

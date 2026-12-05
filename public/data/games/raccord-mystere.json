@@ -1,30 +1,30 @@
 {
-  "exemple": true,
+  "exemple": false,
   "duree": 60,
   "materiels": [
     {
-      "id": "materiel-1",
-      "nom": "Matériel exemple 1"
+      "id": "lances-perforantes",
+      "nom": "Lances perforantes",
+      "image": "https://id-preview--e29fee70-8672-4da9-beba-ac4a4a71557c.lovable.app/__l5e/assets-v1/e47b65c4-ded9-4f56-a427-b5300127481f/lances-perforantes.png",
+      "source": "GTO Établissements et techniques d’extinction, p. 99 — Illustration n°3 : des lances perforantes."
     },
     {
-      "id": "materiel-2",
-      "nom": "Matériel exemple 2"
+      "id": "division",
+      "nom": "Division préconnectée sur dévidoir mobile",
+      "image": "https://id-preview--e29fee70-8672-4da9-beba-ac4a4a71557c.lovable.app/__l5e/assets-v1/f9570ac6-6cda-4f44-ade9-9177edf761a9/division.png",
+      "source": "GTO Établissements et techniques d’extinction, p. 51 — Division pré connectée sur dévidoir."
     },
     {
-      "id": "materiel-3",
-      "nom": "Matériel exemple 3"
+      "id": "tuyaux-sac-attaque",
+      "nom": "Tuyaux en sac d’attaque, dernier tuyau en O",
+      "image": "https://id-preview--e29fee70-8672-4da9-beba-ac4a4a71557c.lovable.app/__l5e/assets-v1/0afe012a-5660-4f53-9df8-41b660a0adb9/tuyaux-sac-attaque.png",
+      "source": "GTO Établissements et techniques d’extinction, p. 50 — Sac d’attaque (3 tuyaux dont le dernier en O, avec utilisation d’une vanne d’arrêt)."
     },
     {
-      "id": "materiel-4",
-      "nom": "Matériel exemple 4"
-    },
-    {
-      "id": "materiel-5",
-      "nom": "Matériel exemple 5"
-    },
-    {
-      "id": "materiel-6",
-      "nom": "Matériel exemple 6"
+      "id": "raccord-prise-agricole",
+      "nom": "Détail de raccordement bouchonné sur prise d’eau agricole",
+      "image": "https://id-preview--e29fee70-8672-4da9-beba-ac4a4a71557c.lovable.app/__l5e/assets-v1/549a603b-0846-4784-9fb4-a76c4d7e57ef/raccord-prise-agricole.png",
+      "source": "GTO Établissements et techniques d’extinction, p. 42 — Illustration n°14 : Prise d’eau agricole."
     }
   ]
 }

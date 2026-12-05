@@ -1,107 +1,162 @@
 {
   "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q01",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
-      "niveau": "facile",
-      "enonce": "Les sapeurs-pompiers non spécialisés peuvent effectuer une remontée de victime selon la consigne.",
-      "explication": "Pour les non-spécialisés, la prestation exclut la remontée de victime.",
-      "source": "Limites de prestation",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "modere",
+      "enonce": "Qui seul peut déclencher le PSS montagne ?",
+      "explication": "La consigne indique : « que seul le Préfet peut déclencher ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 1 — « que seul le Préfet peut déclencher »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "préfet",
+        "prefet",
+        "le préfet",
+        "le prefet"
+      ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q02",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
       "niveau": "modere",
-      "enonce": "Quelle opération de progression figure dans les limites des non-spécialisés ?",
-      "explication": "Le document énumère la marche sur sentier, l’utilisation du lot de sauvetage et la protection contre les chutes.",
-      "source": "Sapeurs-pompiers non spécialisés",
+      "enonce": "Sans déclenchement du PSS montagne, qui est responsable des opérations de secours ?",
+      "explication": "La consigne indique : « le maire de la commune est responsable des opérations de secours ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 1 — « le maire de la commune est responsable des opérations de secours »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "marche sur sentier"
+        "maire",
+        "le maire"
       ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q03",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
       "niveau": "modere",
-      "enonce": "Qui commande l’EPIM selon le document ?",
-      "explication": "L’EPIM est commandée par un chef de groupe territorial.",
-      "source": "EPIM",
-      "type": "qcm-unique",
-      "choix": [
-        "Un chef de groupe territorial",
-        "Le directeur",
-        "Un chef d’agrès",
-        "Le référent CTA"
-      ],
-      "reponse": 0
+      "enonce": "Dans quel arrondissement la consigne prévoit-elle l’engagement exclusif des moyens sapeurs-pompiers en secours montagne ?",
+      "explication": "La consigne indique : « Arrondissement de CHAMBERY ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 1 — « Arrondissement de CHAMBERY »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "Chambéry",
+        "Chambery"
+      ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q04",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
-      "niveau": "facile",
-      "enonce": "Laquelle est une mission EPIM citée ?",
-      "explication": "La recherche, victime localisée ou non, est citée parmi les missions EPIM.",
-      "source": "EPIM",
-      "type": "qcm-unique",
-      "choix": [
-        "Recherche de victime",
-        "Remontée de victime par non-spécialisés",
-        "Transport aérien",
-        "Enquête judiciaire"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "En Maurienne/Tarentaise, quel service faut-il immédiatement informer de l’engagement SP en montagne ?",
+      "explication": "La consigne indique : « information immédiate du PGHM (ou des CRS) ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 1 — « information immédiate du PGHM (ou des CRS) »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "PGHM ou CRS",
+        "PGHM",
+        "CRS"
+      ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q05",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
-      "niveau": "difficile",
-      "enonce": "L’EPIM peut contribuer au brancardage et au sondage.",
-      "explication": "Ces deux missions figurent dans la liste des prestations EPIM.",
-      "source": "EPIM",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "Quel niveau de commandement encadre les SP non spécialisés en montagne ?",
+      "explication": "La consigne indique : « Sapeurs pompiers non spécialisés, commandés par un Chef de Groupe ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Sapeurs pompiers non spécialisés, commandés par un Chef de Groupe »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef de groupe"
+      ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q06",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
-      "niveau": "difficile",
-      "enonce": "Quelle tenue est spécifiée pour les sapeurs-pompiers non spécialisés ?",
-      "explication": "La tenue indiquée est Rangers – Treillis F1 – Parka.",
-      "source": "Sapeurs-pompiers non spécialisés",
+      "niveau": "modere",
+      "enonce": "Les SP non spécialisés peuvent-ils effectuer une remontée de victime dans le cadre défini par cette consigne ?",
+      "explication": "La consigne indique : « Pas de remontée de victime. ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Pas de remontée de victime. »",
       "type": "qcm-unique",
       "choix": [
-        "Rangers, treillis F1, parka",
-        "Tenue EPIM et ARVA",
-        "Combinaison étanche",
-        "Tenue de feu complète"
+        "Oui",
+        "Non"
       ],
-      "reponse": 0
+      "reponse": 1
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q07",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
       "niveau": "modere",
-      "enonce": "Quel équipement de localisation est mentionné avec la tenue EPIM ?",
-      "explication": "La tenue EPIM est indiquée avec « ARVA + … ».",
-      "source": "EPIM",
+      "enonce": "Quel lot les SP non spécialisés peuvent-ils utiliser pour le prompt secours sur sentier ?",
+      "explication": "La consigne indique : « lot de sauvetage et de protection contre les chutes ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « lot de sauvetage et de protection contre les chutes »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "ARVA"
+        "lot de sauvetage et de protection contre les chutes",
+        "LSPCC"
       ]
     },
     {
       "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q08",
       "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
-      "niveau": "difficile",
-      "enonce": "L’appui logistique du GHMSP figure parmi les missions EPIM.",
-      "explication": "La liste des missions EPIM comprend l’appui logistique du GHMSP.",
-      "source": "EPIM",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "Quelle chaussure est prescrite aux SP non spécialisés pour ce prompt secours montagne ?",
+      "explication": "La consigne indique : « Tenue : Rangers ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Tenue : Rangers »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "rangers"
+      ]
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q09",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "modere",
+      "enonce": "Quel cadre commande l’EPIM ?",
+      "explication": "La consigne indique : « EPIM, commandée par un Chef de Groupe Territorial ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « EPIM, commandée par un Chef de Groupe Territorial »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef de groupe territorial"
+      ]
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q10",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "modere",
+      "enonce": "L’EPIM peut-elle rechercher une victime qui n’est pas localisée ?",
+      "explication": "La consigne indique : « Recherche (victime localisée ou non) ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Recherche (victime localisée ou non) »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q11",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "modere",
+      "enonce": "Quelle opération de détection sous la neige figure dans les missions de l’EPIM ?",
+      "explication": "La consigne indique : « Sondage ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Sondage »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sondage"
+      ]
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-q12",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "modere",
+      "enonce": "De quel groupe spécialisé l’EPIM assure-t-elle l’appui logistique ?",
+      "explication": "La consigne indique : « Appui logistique du GHMSP ».",
+      "source": "Consigne 2004-48 – Engagement des SP secteurs montagne — p. PDF 2 — « Appui logistique du GHMSP »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "GHMSP"
+      ]
     }
   ]
 }

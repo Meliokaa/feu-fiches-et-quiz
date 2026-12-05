@@ -1,117 +1,156 @@
 {
   "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+  "exemple": false,
   "questions": [
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q01",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
-      "niveau": "facile",
-      "enonce": "Quel est le sujet central de ce guide ?",
-      "explication": "Le titre du guide porte sur la prévention des risques liés à la toxicité des fumées.",
-      "source": "Titre",
-      "type": "qcm-unique",
-      "choix": [
-        "La prévention des risques liés à la toxicité des fumées",
-        "Le secours en montagne",
-        "La prise en charge multi-victimes",
-        "La lutte contre les gaz domestiques"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Aider au déshabillage d’un collègue peut exposer indirectement aux polluants des fumées.",
+      "explication": "Vrai. Le texte indique : « lorsque le sapeur-pompier aide au déshabillage ou range du matériel souillé. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 18 — « lorsque le sapeur-pompier aide au déshabillage ou range du matériel souillé. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q02",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
-      "niveau": "modere",
-      "enonce": "Quel sujet figure au chapitre 1 ?",
-      "explication": "Le chapitre 1 est consacré aux caractéristiques des fumées d’incendie.",
-      "source": "Chapitre 1",
-      "type": "qcm-unique",
-      "choix": [
-        "Caractéristiques des fumées d’incendie",
-        "Engagement en montagne",
-        "Damage control",
-        "Évacuation aérienne"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Manger avec des mains polluées par les suies peut constituer une exposition directe.",
+      "explication": "Vrai. Le texte indique : « de manger de la nourriture polluée par ses mains ou des gants pleins de suie. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 18 — « de manger de la nourriture polluée par ses mains ou des gants pleins de suie. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q03",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
       "niveau": "modere",
-      "enonce": "Le guide distingue le cas des feux de forêts et d’espaces naturels.",
-      "explication": "Une sous-partie spécifique traite de ce cas.",
-      "source": "Chapitre 1, toxicité des fumées",
+      "enonce": "Les phénomènes d’absorption et d’adsorption peuvent coexister lors de l’exposition d’un agent équipé.",
+      "explication": "Vrai. Le texte indique : « Les deux phénomènes d’absorption et d’adsorption coexistent ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 19 — « Les deux phénomènes d’absorption et d’adsorption coexistent »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q04",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
-      "niveau": "modere",
-      "enonce": "Parmi ces thèmes, lequel concerne une voie de pénétration évoquée ?",
-      "explication": "Le chapitre traite de l’absorption, de l’adsorption et des voies de pénétration.",
-      "source": "Chapitre 1, exposition des personnels",
-      "type": "qcm-unique",
-      "choix": [
-        "L’absorption",
-        "Le balisage routier",
-        "Le triage",
-        "La radio"
-      ],
-      "reponse": 0
+      "niveau": "difficile",
+      "enonce": "La désorption est nécessairement immédiate.",
+      "explication": "Faux. Le texte indique : « immédiateme nt ou à plus long terme ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 19 — « immédiateme nt ou à plus long terme »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q05",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
       "niveau": "facile",
-      "enonce": "Quel dispositif est abordé dans le chapitre sur la prévention dans les centres ?",
-      "explication": "Le chapitre 2 comprend une section sur le circuit « sale-propre ».",
-      "source": "Chapitre 2",
-      "type": "qcm-unique",
-      "choix": [
-        "Le circuit « sale-propre »",
-        "La ligne de vie",
-        "Le garrot tourniquet",
-        "La DZ de convergence"
-      ],
-      "reponse": 0
+      "enonce": "Les toxiques des fumées ne peuvent pénétrer que par inhalation.",
+      "explication": "Faux. Le texte indique : « l’inhalation ; • l’ingestion ; • les voies percutanée ; • la voie oculaire. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « l’inhalation ; • l’ingestion ; • les voies percutanée ; • la voie oculaire. »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q06",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
       "niveau": "modere",
-      "enonce": "Le guide traite des mesures pendant l’opération et après l’opération.",
-      "explication": "Les chapitres 3 et 4 portent respectivement sur ces phases.",
-      "source": "Chapitres 3 et 4",
+      "enonce": "Plus les particules sont fines, plus elles peuvent pénétrer profondément dans l’appareil pulmonaire.",
+      "explication": "Vrai. Le texte indique : « Plus les particules sont fines, plus elles pénètrent profondément dans l’appareil pulmonaire. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « Plus les particules sont fines, plus elles pénètrent profondément dans l’appareil pulmonaire. »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q07",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
-      "niveau": "difficile",
-      "enonce": "Quel thème est explicitement inclus dans la phase après opération ?",
-      "explication": "Le chapitre 4 comporte une section sur la désorption et le séchage au retour.",
-      "source": "Chapitre 4",
-      "type": "qcm-unique",
-      "choix": [
-        "Désorption et séchage au retour d’intervention",
-        "Engagement du PGHM",
-        "Utilisation d’ARTEMIS",
-        "Pose de garrot"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "L’hydratation et la restauration peuvent être des occasions d’ingestion de particules.",
+      "explication": "Vrai. Le texte indique : « Ces particules peuvent aussi entrer dans l’organism e par ingestion lors des phases de repos ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « Ces particules peuvent aussi entrer dans l’organism e par ingestion lors des phases de repos »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q08",
       "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "L’étanchéité du masque ARI peut être affectée par une barbe ou des branches de lunettes.",
+      "explication": "Vrai. Le texte indique : « l’étanchéité du masque n’est pas affectée par une barbe, des favoris ou des branches de lunettes. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 32 — « l’étanchéité du masque n’est pas affectée par une barbe, des favoris ou des branches de lunettes. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q09",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Pour les formateurs réguliers sur feux réels, un suivi médical renforcé annuel est proposé.",
+      "explication": "Vrai. Le texte indique : « un suivi médical renforcé avec une périodicité annuelle ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 33 — « un suivi médical renforcé avec une périodicité annuelle »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q10",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
       "niveau": "facile",
-      "enonce": "Quel circuit organisationnel est nommé « sale-propre » ?",
-      "explication": "Le guide intitule une section du chapitre 2 « Le circuit sale-propre ».",
-      "source": "Chapitre 2",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "sale-propre"
-      ]
+      "enonce": "Une odeur persistante de fumée dans un engin doit inciter à le nettoyer.",
+      "explication": "Vrai. Le texte indique : « la persistance d’une odeur de fumée dans les locaux ou dans les engins doit inciter à réaliser une action de nettoyage. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 34 — « la persistance d’une odeur de fumée dans les locaux ou dans les engins doit inciter à réaliser une action de nettoyage. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q11",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Le principe ALARA est transposable à la limitation de l’exposition aux fumées d’incendie.",
+      "explication": "Vrai. Le texte indique : « est parfaitement transposable lors des opérations de lutte contre les incendies. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 35 — « est parfaitement transposable lors des opérations de lutte contre les incendies. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q12",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Limiter l’exposition aux fumées ne concerne que le chef de site.",
+      "explication": "Faux. Le texte indique : « Tous les COS, du chef d’agrès aux chefs de site ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 35 — « Tous les COS, du chef d’agrès aux chefs de site »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q13",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Avant l’engagement en zone exposée, un contrôle croisé doit vérifier le positionnement des EPI.",
+      "explication": "Vrai. Le texte indique : « s’assurent par un con- trôle croisé du bon positionnement des équipements de protectio n individuelles ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « s’assurent par un con- trôle croisé du bon positionnement des équipements de protectio n individuelles »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q14",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "La vérification des EPI avant engagement doit porter notamment sur leurs jonctions.",
+      "explication": "Vrai. Le texte indique : « en portant une attention particulière sur les jonctions entre les équipements. ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « en portant une attention particulière sur les jonctions entre les équipements. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-q15",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "La protection contre les fumées devient inutile pendant le déblai et le dégarnissage.",
+      "explication": "Faux. Le texte indique : « Le port d’une protection respiratoire, cutanée et oculaire adaptée est obligatoire au-delà de la phase d’attaque ».",
+      "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « Le port d’une protection respiratoire, cutanée et oculaire adaptée est obligatoire au-delà de la phase d’attaque »",
+      "type": "vrai-faux",
+      "reponse": false
     }
   ]
 }

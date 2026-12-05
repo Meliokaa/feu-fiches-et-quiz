@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Flame, Timer } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { rafalePoints } from "@/lib/games/scoring";
 import { GameEnd, GameStart } from "./GameEnd";
 
-export interface RapidRound { prompt: ReactNode; options: string[]; answer: number; explication?: string }
+export interface RapidRound { prompt: ReactNode; options: string[]; answer: number; explication?: string; dragLabel?: string }
 
 // Countdown, rapid-fire answers with a streak bonus. Used by Vrai/Faux, Raccord, Plaques, Triage.
 export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game: string; duree: number; rules: string; nextRound: () => RapidRound; columns?: 1 | 2 }) {
@@ -53,10 +54,10 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
         <span className="flex items-center justify-center gap-1 rounded-lg border bg-card py-2 tabular-nums" aria-label="Série"><Flame className="h-4 w-4 text-primary" aria-hidden />×{streak}</span>
       </div>
       <div className="h-1.5 overflow-hidden rounded bg-muted"><div className="h-full bg-primary transition-[width]" style={{ width: `${(left / duree) * 100}%` }} /></div>
-      <div className="min-h-40 rounded-xl border bg-card p-5 text-center text-lg font-bold">{round?.prompt}</div>
+      <div className="min-h-40 rounded-lg border bg-card p-5 text-center text-lg font-bold" draggable={!!round?.dragLabel} onDragStart={(e) => { if (round?.dragLabel) e.dataTransfer.setData("text/plain", round.dragLabel); }}>{round?.prompt}</div>
       <div className={`grid gap-2 ${columns === 2 ? "grid-cols-2" : "grid-cols-1"}`}>
         {round?.options.map((o, i) => (
-          <button key={o + i} onClick={() => pick(i)} className="min-h-14 rounded-lg border bg-card px-3 py-3 text-sm font-semibold active:bg-muted">{o}</button>
+          <Button variant="outline" key={o + i} onClick={() => pick(i)} onDragOver={(e) => { if (round.dragLabel) e.preventDefault(); }} onDrop={(e) => { e.preventDefault(); if (round.dragLabel && e.dataTransfer.getData("text/plain") === round.dragLabel) pick(i); }} className="h-auto min-h-14 whitespace-normal rounded-lg bg-card px-3 py-3 text-sm font-semibold active:bg-muted">{o}</Button>
         ))}
       </div>
       {flash && <p role="status" className={`rounded-lg px-3 py-2 text-sm font-semibold ${flash.ok ? "bg-accent text-accent-foreground" : "bg-destructive/10 text-destructive"}`}>{flash.ok ? "Correct " : "Raté. "}{flash.text}</p>}

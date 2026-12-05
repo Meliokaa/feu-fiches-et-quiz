@@ -1,0 +1,156 @@
+{
+  "document": "gdo-incendies-de-structures-2018-v2",
+  "exemple": false,
+  "questions": [
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q01",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "facile",
+      "enonce": "Un incendie est un feu dont le développement n’est maîtrisé ni dans l’espace ni dans le temps.",
+      "explication": "Vrai. Le texte indique : « L’incendie est un feu dont le de veloppement n’est pas maitrise dans l’espace et dans le temps. ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 20 — « L’incendie est un feu dont le de veloppement n’est pas maitrise dans l’espace et dans le temps. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q02",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "L’échauffement d’une matière combustible solide peut produire des gaz inflammables par pyrolyse.",
+      "explication": "Vrai. Le texte indique : « peut se de composer en e mettant des gaz inflammables ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 20 — « peut se de composer en e mettant des gaz inflammables »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q03",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "facile",
+      "enonce": "La conduction transfère la chaleur de proche en proche dans le matériau.",
+      "explication": "Vrai. Le texte indique : « transfert de chaleur de proche en proche dans le mate riau ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 21 — « transfert de chaleur de proche en proche dans le mate riau »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q04",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "La convection nécessite un fluide en mouvement.",
+      "explication": "Vrai. Le texte indique : « par l’interme diaire d’un fluide en mouvement ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 21 — « par l’interme diaire d’un fluide en mouvement »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q05",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Le rayonnement exige un contact matériel entre la source chaude et la cible.",
+      "explication": "Faux. Le texte indique : « Il ne ne cessite pas de contact mate riel ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 21 — « Il ne ne cessite pas de contact mate riel »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q06",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Les gaz de combustion peuvent contenir des gaz combustibles imbrûlés.",
+      "explication": "Vrai. Le texte indique : « Ces gaz de combustion contiennent souvent des gaz combustibles imbrule s. ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 22 — « Ces gaz de combustion contiennent souvent des gaz combustibles imbrule s. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q07",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Dans un local dont l’apport d’air est insuffisamment renouvelé, le feu peut s’étouffer par manque de comburant.",
+      "explication": "Vrai. Le texte indique : « le feu s’e touffe par manque de comburant. ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 22 — « le feu s’e touffe par manque de comburant. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q08",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "L’évolution d’un feu en croissance dépend notamment des conditions de ventilation.",
+      "explication": "Vrai. Le texte indique : « Conditions de ventilation ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 23 — « Conditions de ventilation »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q09",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Un feu sous-ventilé est un feu limité par la ventilation.",
+      "explication": "Vrai. Le texte indique : « Feu sous ventilé ou feu limité par la ventilation (FLV) ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 23 — « Feu sous ventilé ou feu limité par la ventilation (FLV) »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q10",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "difficile",
+      "enonce": "Le maintien du confinement d’un feu sous-ventilé peut conduire à une quasi auto-extinction.",
+      "explication": "Vrai. Le texte indique : « Le maintien du confinement qui pourra conduire a une quasi auto-extinction ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 23 — « Le maintien du confinement qui pourra conduire a une quasi auto-extinction »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q11",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "difficile",
+      "enonce": "Un flashover correspond au passage brutal d’un feu localisé à l’embrasement généralisé d’un volume ventilé.",
+      "explication": "Vrai. Le texte indique : « passage brutal d’un feu localise a l’embrasement ge ne ralise ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 24 — « passage brutal d’un feu localise a l’embrasement ge ne ralise »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q12",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "difficile",
+      "enonce": "Un backdraft peut se produire après une période de sous-ventilation du feu.",
+      "explication": "Vrai. Le texte indique : « un feu a e te sous-ventile pendant un certain temps. ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 24 — « un feu a e te sous-ventile pendant un certain temps. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q13",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Restreindre l’alimentation en air peut stabiliser un incendie dans l’attente des moyens d’extinction.",
+      "explication": "Vrai. Le texte indique : « stabiliser une situation en attendant la mise en œuvre des moyens d’extinction ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 32 — « stabiliser une situation en attendant la mise en œuvre des moyens d’extinction »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q14",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "Refroidir les fumées augmente leur transfert de chaleur.",
+      "explication": "Faux. Le texte indique : « Le refroidissement des fume es permet de re duire le transfert de chaleur ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 33 — « Le refroidissement des fume es permet de re duire le transfert de chaleur »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-q15",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "modere",
+      "enonce": "En se vaporisant, l’eau projetée par les secours absorbe l’énergie des fumées.",
+      "explication": "Vrai. Le texte indique : « en se vaporisant, absorbe l’e nergie des fume es ».",
+      "source": "GDO incendies de structures 2018 V2 — p. PDF 33 — « en se vaporisant, absorbe l’e nergie des fume es »",
+      "type": "vrai-faux",
+      "reponse": true
+    }
+  ]
+}

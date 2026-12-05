@@ -8,3 +8,9 @@
 - [x] Bibliothèque remplie avec les 35 PDF Cloudflare (bucket pdf-firefight)
 - [ ] Activer l accès public r2.dev du bucket (attend l utilisateur : la clé API est en lecture seule)
 - [ ] Rédiger les fiches texte des documents (attend le contenu de l utilisateur)
+
+## Révision demandée
+- [ ] Réviser et enrichir les questions précises, difficulté terrain, bouton Je ne sais pas.
+- [ ] Bilan SSUAP : classer des actions dans les bilans avec contenu sourcé.
+- [ ] Compléter les jeux restants seulement si les PDF fournissent les données fiables.
+- [ ] Corriger le suivi du coéquipier pendant le portage et vérifier les échanges jusqu'à la sortie.

@@ -41,3 +41,7 @@ use the editor.
 - Games: rules in plain TS under src/lib/<game>/ (no React/canvas), rendering and UI in src/components/games/; content in public/data/games/*.json validated by zod (testable, editable without code).
 - Leaderboards are local top-10 per game via src/lib/scores.ts (static site, no shared server).
 - Quick games (vrai-faux, bilan-suap, plaques-danger, etablissement-express, raccord-mystere, triage) share src/lib/games/ (content.ts schemas, scoring.ts rules, registry.ts list) and two engines in src/components/games/shared/ (RapidGame = countdown + streak bonus, OrderGame = build a sequence by tap/drag); one route /jeux/$jeu (less duplication; progression keeps its own route).
+- Bilan actions use context-specific categories validated against the content JSON, through the shared rapid engine with optional drag-and-drop; this allows many sourced rounds without pretending surveillance and transmission are strictly sequential.
+- The progression teammate has a separate simulation position updated on every successful move, including carrying; the fixed outbound guide trail must not determine teammate movement.
+- Material photographs use asset pointers and absolute asset-serving URLs in editable game JSON so external static hosting resolves the same verified PDF crops.
+- The triage game uses only categories and branches attested in the supplied document, including a secondary-triage outcome; do not infer an undocumented UA/UR mapping.

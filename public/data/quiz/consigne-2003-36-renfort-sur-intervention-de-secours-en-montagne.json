@@ -1,123 +1,206 @@
 {
   "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q01",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
-      "niveau": "facile",
-      "enonce": "Qui arrête le Plan de Secours en Montagne ?",
-      "explication": "Le document indique que l’organisation relève du Plan de Secours en Montagne arrêté par le préfet.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Opérations de secours en montagne",
-      "type": "qcm-unique",
-      "choix": [
-        "Le préfet",
-        "Le maire",
-        "Le CODIS",
-        "Le COG"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Sans déclenchement du PSS montagne, qui doit accepter la participation des SP à un renfort ?",
+      "explication": "La consigne indique : « Toute participation ne peut être acceptée que par l'OSG. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 1 — « Toute participation ne peut être acceptée que par l'OSG. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "OSG",
+        "officier supérieur de garde",
+        "officier superieur de garde"
+      ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q02",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
-      "niveau": "facile",
-      "enonce": "En l’absence de déclenchement du PSS, de qui relève la participation au renfort ?",
-      "explication": "En l’absence du PSS, l’intervention relève du maire; toute participation doit être acceptée par l’OSG.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du maire",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "Sans PSS montagne, qui confirme au CODIS l’absence de déclenchement du plan ?",
+      "explication": "La consigne indique : « Ce dernier confirmera l'absence de PSS. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 1 — « Ce dernier confirmera l'absence de PSS. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "SIDPC",
+        "fonctionnaire de permanence du SIDPC"
+      ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q03",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
       "niveau": "modere",
-      "enonce": "Qui peut accepter une participation lorsque l’intervention relève du maire ?",
-      "explication": "La consigne réserve l’acceptation à l’OSG.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du maire",
+      "enonce": "Sans PSS montagne, qui assure l’encadrement du dispositif de renfort SP ?",
+      "explication": "La consigne indique : « L'Officier de Garde Territorial assurera l'en cadrement du dispositif ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 1 — « L'Officier de Garde Territorial assurera l'en cadrement du dispositif »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "OSG",
-        "Officier supérieur de garde"
+        "officier de garde territorial"
       ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q04",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
       "niveau": "modere",
-      "enonce": "Qui confirme au CODIS l’absence de PSS ?",
-      "explication": "Le CODIS prévient le fonctionnaire de permanence du SIDPC, qui confirme l’absence de PSS.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du maire",
-      "type": "qcm-unique",
-      "choix": [
-        "Le SIDPC",
-        "Le COG",
-        "Le maire",
-        "Le Centre 15"
-      ],
-      "reponse": 0
+      "enonce": "Quel plan organise les opérations de secours en montagne dans la consigne 2003-36 ?",
+      "explication": "La consigne indique : « L'organisation de ces opérations relève du Plan de Secours en Montagne arrêté par le Préfet ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 1 — « L'organisation de ces opérations relève du Plan de Secours en Montagne arrêté par le Préfet »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "plan de secours en montagne"
+      ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q05",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
-      "niveau": "difficile",
-      "enonce": "Quelles tâches de coordination sont attribuées au CTA dans ce cas ?",
-      "explication": "Le CTA prévient le COG, le Centre 15 et, le cas échéant, la SIC.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du maire",
-      "type": "qcm-multiple",
-      "choix": [
-        "Prévenir le COG",
-        "Prévenir le Centre 15",
-        "Prévenir la SIC le cas échéant",
-        "Autoriser seul l’engagement"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "niveau": "modere",
+      "enonce": "Avec déclenchement du PSS montagne, de quelle autorité relève la participation au renfort ?",
+      "explication": "La consigne indique : « du ressort du Préfet en cas de déclenchement du PSS Montagne ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 1 — « du ressort du Préfet en cas de déclenchement du PSS Montagne »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "préfet",
+        "prefet",
+        "le préfet",
+        "le prefet"
       ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q06",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
-      "niveau": "modere",
-      "enonce": "Lorsqu’un PSS est déclenché, qui peut demander une participation selon le premier cas décrit ?",
-      "explication": "La demande peut émaner du PGHM, de la CRS Alpes ou du Corps préfectoral.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du préfet",
-      "type": "qcm-multiple",
-      "choix": [
-        "PGHM",
-        "CRS Alpes",
-        "Corps préfectoral",
-        "Un particulier"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "niveau": "difficile",
+      "enonce": "Sous PSS, une demande de renfort émane du PGHM : quel service le CODIS informe-t-il ?",
+      "explication": "La consigne indique : « Le CODIS informe le fonctionnaire de permanence du SIDPC ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « Le CODIS informe le fonctionnaire de permanence du SIDPC »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "SIDPC"
       ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q07",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
       "niveau": "difficile",
-      "enonce": "Qui peut autoriser une dérogation aux procédures internes ?",
-      "explication": "La consigne précise que seul l’Officier Supérieur de Garde peut autoriser cette dérogation.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Intervention relevant du préfet",
+      "enonce": "Sous PSS, qui seul peut autoriser une dérogation aux procédures internes du SDIS ?",
+      "explication": "La consigne indique : « Seul l'Officier Supérieur de Garde peut autoriser de déroger aux procédures internes ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « Seul l'Officier Supérieur de Garde peut autoriser de déroger aux procédures internes »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "Officier Supérieur de Garde",
-        "OSG"
+        "OSG",
+        "officier supérieur de garde",
+        "officier superieur de garde"
       ]
     },
     {
       "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q08",
       "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
-      "niveau": "facile",
-      "enonce": "Une personne disparue sans localisation probable relève-t-elle, selon le texte, d’une opération de recherche des sapeurs-pompiers ?",
-      "explication": "Le texte qualifie cette situation de problème de police et indique que les sapeurs-pompiers ne sont pas concernés.",
-      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne, Opérations de recherche en montagne",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "difficile",
+      "enonce": "Sous PSS, une mairie demande des moyens SP : quelle autorité doit préalablement autoriser leur engagement ?",
+      "explication": "La consigne indique : « au Sous-Préfet de permanence ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « au Sous-Préfet de permanence »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sous-préfet de permanence",
+        "sous-prefet de permanence"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q09",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Une recherche en montagne concerne des personnes dans un secteur délimité : à quel type d’opération est-elle assimilée ?",
+      "explication": "La consigne indique : « est à considérer comme une opération de secours. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « est à considérer comme une opération de secours. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "opération de secours",
+        "operation de secours",
+        "secours"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q10",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Une personne est disparue sans aucun endroit probable identifié : de quel domaine relève la situation ?",
+      "explication": "La consigne indique : « il s’agit d’un problème de police. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « il s’agit d’un problème de police. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "police",
+        "problème de police",
+        "probleme de police"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q11",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Avant d’organiser la recherche, quelle action les SP effectuent-ils partout en Savoie pour vérifier les indices ?",
+      "explication": "La consigne indique : « les sapeurs pompiers procèdent à une reconnaissance ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « les sapeurs pompiers procèdent à une reconnaissance »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "reconnaissance",
+        "une reconnaissance"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q12",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quel indice matériel de disparition la consigne donne-t-elle comme exemple à vérifier sur un parking ?",
+      "explication": "La consigne indique : « présence d’une voiture sur un parking par exemple ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 2 — « présence d’une voiture sur un parking par exemple »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "voiture",
+        "présence d’une voiture",
+        "présence d'une voiture",
+        "presence d’une voiture"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q13",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une recherche en zone police/gendarmerie, à quel centre la demande est-elle transmise ?",
+      "explication": "La consigne indique : « la demande doit être transmise au COG ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 3 — « la demande doit être transmise au COG »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "COG"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q14",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "En zone police/gendarmerie, quel centre assure le suivi opérationnel de la recherche ?",
+      "explication": "La consigne indique : « Le CODIS assure, quant à lui, le suivi opérationnel de l’intervention. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 3 — « Le CODIS assure, quant à lui, le suivi opérationnel de l’intervention. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CODIS"
+      ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-q15",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quelle formalité est obligatoire pour un renfort SP lors d’une recherche en zone police/gendarmerie ?",
+      "explication": "La consigne indique : « une réquisition est alors obligatoire. ».",
+      "source": "Consigne 2003-36 – Renfort sur intervention de secours en montagne — p. PDF 3 — « une réquisition est alors obligatoire. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "réquisition",
+        "requisition",
+        "une réquisition",
+        "une requisition"
+      ]
     }
   ]
 }

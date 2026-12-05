@@ -1,105 +1,156 @@
 {
   "document": "gdo-operations-presence-electricite",
+  "exemple": false,
   "questions": [
     {
       "id": "gdo-operations-presence-electricite-q01",
       "document": "gdo-operations-presence-electricite",
       "niveau": "facile",
-      "enonce": "Quel est le sujet opérationnel central de ce guide ?",
-      "explication": "La préface identifie l’électricité comme le sujet du GDO et évoque les innovations énergétiques et les nouvelles solutions de service.",
-      "source": "GDO présence d’électricité",
-      "type": "qcm-unique",
-      "choix": [
-        "La prise en compte du risque électrique",
-        "La lutte contre les feux de forêt",
-        "La conduite des secours en montagne",
-        "La gestion des matières infectieuses"
-      ],
-      "reponse": 0
+      "enonce": "L’humidité de la peau favorise la conduction du courant.",
+      "explication": "Vrai. Le texte indique : « l’eau favorise la conduction du courant ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 55 — « l’eau favorise la conduction du courant »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q02",
       "document": "gdo-operations-presence-electricite",
-      "niveau": "facile",
-      "enonce": "Pourquoi faut-il identifier la présence d’installations électriques avant d’agir ?",
-      "explication": "Le guide est consacré à la sécurité et aux conduites opérationnelles en présence d’électricité.",
-      "source": "GDO présence d’électricité",
+      "niveau": "modere",
+      "enonce": "Une surface de contact plus importante augmente l’impédance corporelle.",
+      "explication": "Faux. Le texte indique : « plus elle est importante, plus l’impédance corporelle est faible ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 55 — « plus elle est importante, plus l’impédance corporelle est faible »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": false
     },
     {
       "id": "gdo-operations-presence-electricite-q03",
       "document": "gdo-operations-presence-electricite",
       "niveau": "modere",
-      "enonce": "Le guide traite-t-il à la fois de l’électricité statique, de la foudre et de l’électricité dynamique ?",
-      "explication": "Le chapitre « L’électricité » comporte des sections consacrées à l’électricité statique, à la foudre et à l’électricité dynamique.",
-      "source": "GDO présence d’électricité",
+      "enonce": "Un contact électrique prolongé diminue la résistance de la peau au courant.",
+      "explication": "Vrai. Le texte indique : « un contact prolongé diminue la résistance au courant de la peau ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 55 — « un contact prolongé diminue la résistance au courant de la peau »",
       "type": "vrai-faux",
-      "reponse": false
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q04",
       "document": "gdo-operations-presence-electricite",
       "niveau": "modere",
-      "enonce": "Quelle source de production électrique fait l’objet d’une section détaillée ?",
-      "explication": "La table des matières consacre une section aux installations photovoltaïques, à leur fonctionnement, leur signalisation et leurs types.",
-      "source": "GDO présence d’électricité",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "photovoltaïque",
-        "installations photovoltaïques",
-        "photovoltaisme"
-      ]
+      "enonce": "Le passage du courant dans le corps suppose au moins deux points à des potentiels différents.",
+      "explication": "Vrai. Le texte indique : « deux points au moins doivent être à des potentiels différents ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 56 — « deux points au moins doivent être à des potentiels différents »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q05",
       "document": "gdo-operations-presence-electricite",
-      "niveau": "difficile",
-      "enonce": "Le guide aborde-t-il les systèmes de stockage électrochimique ?",
-      "explication": "La table des matières comprend une partie consacrée aux systèmes de stockage de l’énergie et aux systèmes de stockage électrochimique.",
-      "source": "GDO présence d’électricité",
+      "niveau": "modere",
+      "enonce": "Toucher une carcasse métallique accidentellement sous tension tout en étant relié à la terre est un contact indirect.",
+      "explication": "Vrai. Le texte indique : « avec une masse métallique portée accidentellement sous tension. ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 57 — « avec une masse métallique portée accidentellement sous tension. »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q06",
       "document": "gdo-operations-presence-electricite",
-      "niveau": "facile",
-      "enonce": "Quel type d’installation de production décentralisée est abordé dans le guide ?",
-      "explication": "La table des matières recense les installations photovoltaïques comme l’une des installations de production abordées.",
-      "source": "GDO présence d’électricité",
-      "type": "qcm-unique",
-      "choix": [
-        "Installations photovoltaïques",
-        "Éoliennes offshore uniquement",
-        "Centrales nucléaires uniquement",
-        "Réseaux ferroviaires uniquement"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Toucher une partie active susceptible d’être sous tension en service normal correspond à un contact direct.",
+      "explication": "Vrai. Le texte indique : « une partie susceptible de se trouver sous tension en service normal. ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 57 — « une partie susceptible de se trouver sous tension en service normal. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-presence-electricite-q07",
       "document": "gdo-operations-presence-electricite",
       "niveau": "modere",
-      "enonce": "Le guide comprend-il une partie sur le réseau de transport de l’électricité ?",
-      "explication": "La table des matières comprend une section intitulée « Le réseau de transport de l’électricité ». ",
-      "source": "GDO présence d’électricité",
+      "enonce": "Un amorçage électrique exige de toucher la ligne.",
+      "explication": "Faux. Le texte indique : « sans même la toucher ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 57 — « sans même la toucher »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": false
     },
     {
       "id": "gdo-operations-presence-electricite-q08",
       "document": "gdo-operations-presence-electricite",
       "niveau": "difficile",
-      "enonce": "Quel est l’objectif des mesures de sécurité face au risque électrique ?",
-      "explication": "La préface présente ce guide comme une référence adaptable aux situations rencontrées en opération afin de sécuriser les actions des intervenants.",
-      "source": "GDO présence d’électricité",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "protéger les intervenants",
-        "protection des intervenants",
-        "sécurité des intervenants"
-      ]
+      "enonce": "En présence d’un isolant endommagé, la distance de sécurité indiquée est de 5 mètres.",
+      "explication": "Vrai. Le texte indique : « En présence d’un isolant endommagé la distance de sécurité est de 5 mètres. ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 57 — « En présence d’un isolant endommagé la distance de sécurité est de 5 mètres. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q09",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Un arc électrique peut s’accompagner d’une onde de choc.",
+      "explication": "Vrai. Le texte indique : « Le phénomène s’accompagne d’une onde de choc ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 58 — « Le phénomène s’accompagne d’une onde de choc »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q10",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "La tension de pas est une différence de tension entre les deux pieds près d’un point d’entrée du courant à la terre.",
+      "explication": "Vrai. Le texte indique : « La « tension de pas » est la différence de tension entre les pieds ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 8 — « La « tension de pas »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q11",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "facile",
+      "enonce": "Dans une zone à risque de tension de pas, il est recommandé de faire de grandes enjambées.",
+      "explication": "Faux. Le texte indique : « se déplacer en faisant des petits pas ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 58 — « se déplacer en faisant des petits pas »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q12",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Sortir d’un véhicule sous tension en touchant simultanément le véhicule et la terre présente un danger.",
+      "explication": "Vrai. Le texte indique : « ne pas être en contact simultané véhicule/terre ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 59 — « ne pas être en contact simultané véhicule/terre »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q13",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "Le principe de protection en présence d’une source électrique alimentée repose sur l’isolement.",
+      "explication": "Vrai. Le texte indique : « repose sur l’isolement ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 68 — « repose sur l’isolement »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q14",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "modere",
+      "enonce": "L’isolement doit concerner uniquement la séparation entre le sapeur-pompier et la source, pas le sol.",
+      "explication": "Faux. Le texte indique : « entre le sapeur-pompier et le sol. ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 68 — « entre le sapeur-pompier et le sol. »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-operations-presence-electricite-q15",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "facile",
+      "enonce": "Avant l’engagement d’une équipe pour l’extinction, la mise hors tension et sa confirmation sont une priorité du COS.",
+      "explication": "Vrai. Le texte indique : « la mise hors tension par aill eurs et sa confirmation est la priorité du COS ».",
+      "source": "GDO Operations Presence Electricite — p. PDF 68 — « la mise hors tension par aill eurs et sa confirmation est la priorité du COS »",
+      "type": "vrai-faux",
+      "reponse": true
     }
   ]
 }

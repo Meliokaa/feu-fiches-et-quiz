@@ -1,124 +1,174 @@
 {
   "document": "rdp-sauvetages-et-mises-en-securite",
+  "exemple": false,
   "questions": [
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q01",
       "document": "rdp-sauvetages-et-mises-en-securite",
-      "niveau": "facile",
-      "enonce": "Qui donne priorité aux opérations de sauvetage et de mise en sécurité ?",
-      "explication": "Le commandant des opérations de secours en fait une priorité.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "commandant des opérations de secours",
-        "COS"
+      "niveau": "modere",
+      "enonce": "Si le trajet d’évacuation expose le public à un risque trop important, quelle option le COS peut-il retenir ?",
+      "explication": "Le document précise : « le COS peut retenir le confinement plutôt que l’évacuation ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 10 — « le COS peut retenir le confinement plutôt que l’évacuation »",
+      "type": "qcm-unique",
+      "reponse": 1,
+      "choix": [
+        "Une évacuation sans accompagnement",
+        "Le confinement",
+        "L’emploi systématique de l’échelle à crochets",
+        "La suppression du balisage"
       ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q02",
       "document": "rdp-sauvetages-et-mises-en-securite",
       "niveau": "modere",
-      "enonce": "Quels moyens sont couverts par ce référentiel ?",
-      "explication": "Échelles à mains, moyens élévateurs aériens et LSPCC.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "qcm-multiple",
-      "choix": [
-        "Échelles à mains",
-        "Moyens élévateurs aériens",
-        "Lot de sauvetage et de protection contre les chutes",
-        "Engins agricoles"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "enonce": "Sur quelle analyse doit s’appuyer la décision d’un sauvetage ?",
+      "explication": "Le document précise : « Cette prise de décision doit s’appuyer sur l’analyse bénéfices/risques ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 10 — « Cette prise de décision doit s’appuyer sur l’analyse bénéfices/risques »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "bénéfices/risques",
+        "analyse bénéfices risques",
+        "bénéfices risques",
+        "benefices risques"
       ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q03",
       "document": "rdp-sauvetages-et-mises-en-securite",
-      "niveau": "difficile",
-      "enonce": "À quoi servent connaissance et entraînement selon le préambule ?",
-      "explication": "À maîtriser les techniques, garder la lucidité et mener les opérations en sécurité.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "qcm-unique",
-      "choix": [
-        "Maîtriser les techniques et agir en sécurité",
-        "Remplacer la formation",
-        "Éviter l’évaluation",
-        "Supprimer la préparation"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Quelle lettre désigne l’accès principal choisi par le COS dans l’identification des façades ?",
+      "explication": "Le document précise : « La façade A est l’accès principal désigné par le COS ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 12 — « La façade A est l’accès principal désigné par le COS »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "A",
+        "façade A",
+        "facade A"
+      ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q04",
       "document": "rdp-sauvetages-et-mises-en-securite",
       "niveau": "facile",
-      "enonce": "Vrai ou faux : le référentiel peut évoluer selon les retours d’expérience et la doctrine.",
-      "explication": "Le préambule prévoit des mises à jour selon retours d’expérience et évolutions.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Dans quel sens les façades B, C, D sont-elles identifiées à partir de A ?",
+      "explication": "Le document précise : « dans le sens des aiguilles d’une montre ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 12 — « dans le sens des aiguilles d’une montre »",
+      "type": "qcm-unique",
+      "reponse": 2,
+      "choix": [
+        "Du nord au sud",
+        "Dans le sens inverse des aiguilles d’une montre",
+        "Dans le sens des aiguilles d’une montre",
+        "Selon la hauteur des façades"
+      ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q05",
       "document": "rdp-sauvetages-et-mises-en-securite",
-      "niveau": "modere",
-      "enonce": "À qui le référentiel est-il destiné ?",
-      "explication": "Aux personnels impliqués dans les interventions et aux formateurs.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "qcm-multiple",
-      "choix": [
-        "Personnels impliqués dans les interventions",
-        "Formateurs",
-        "Uniquement aux exploitants",
-        "Uniquement au public"
-      ],
-      "reponses": [
-        0,
-        1
-      ]
+      "niveau": "facile",
+      "enonce": "L’engagement des binômes se fait depuis une zone saine.",
+      "explication": "Le document précise : « L’engagement des binômes se fera toujours depuis une zone saine ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « L’engagement des binômes se fera toujours depuis une zone saine »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q06",
       "document": "rdp-sauvetages-et-mises-en-securite",
-      "niveau": "difficile",
-      "enonce": "Quelle notion figure dans la partie accompagnement et dégagement ?",
-      "explication": "Les techniques de dégagement d’urgence.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Qui le binôme doit-il informer de son engagement ?",
+      "explication": "Le document précise : « Le binôme doit informer le chef d’agrès de son engagement ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « Le binôme doit informer le chef d’agrès de son engagement »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "dégagement d’urgence",
-        "techniques de dégagement d’urgence"
+        "le chef d’agrès",
+        "le chef d'agres",
+        "chef d’agrès",
+        "chef d'agrès",
+        "chef d'agres"
       ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q07",
       "document": "rdp-sauvetages-et-mises-en-securite",
-      "niveau": "facile",
-      "enonce": "Vrai ou faux : le document affirme que toutes les situations opérationnelles sont identiques.",
-      "explication": "Il dit au contraire que chaque situation présente des particularités.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "modere",
+      "enonce": "Sous quelle autorité est placé le binôme de sécurité ?",
+      "explication": "Le document précise : « Il est placé sous l’autorité du contrôleur ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « Il est placé sous l’autorité du contrôleur »",
+      "type": "qcm-unique",
+      "reponse": 0,
+      "choix": [
+        "Le contrôleur",
+        "La victime",
+        "Le conducteur uniquement",
+        "Le maire"
+      ]
     },
     {
       "id": "rdp-sauvetages-et-mises-en-securite-q08",
       "document": "rdp-sauvetages-et-mises-en-securite",
       "niveau": "modere",
-      "enonce": "Quels matériels spécifiques sont abordés au chapitre 1 ?",
-      "explication": "Le coussin de sauvetage et la civière bariatrique.",
-      "source": "rdp-sauvetages-et-mises-en-securite",
-      "type": "qcm-multiple",
+      "enonce": "Le signal deux tons en continu remplace obligatoirement tout message radio d’évacuation.",
+      "explication": "Le document précise : « par voie radio en priorité et en complément par tous autres dispositifs ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « par voie radio en priorité et en complément par tous autres dispositifs »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q09",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Par quelles voies la mise en sécurité doit-elle s’effectuer prioritairement ?",
+      "explication": "Le document précise : « La mise en sécurité doit s’effectuer prioritairement par les communications existantes ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 14 — « La mise en sécurité doit s’effectuer prioritairement par les communications existantes »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "les communications existantes",
+        "communications existantes",
+        "par les communications existantes"
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q10",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Si les communications existantes sont impraticables, quel moyen faut-il privilégier pour les mises en sécurité ?",
+      "explication": "Le document précise : « l’emploi des moyens élévateurs aériens est à privilégier ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 14 — « l’emploi des moyens élévateurs aériens est à privilégier »",
+      "type": "qcm-unique",
+      "reponse": 3,
       "choix": [
-        "Coussin de sauvetage",
-        "Civière bariatrique",
-        "Lance canon",
-        "Détecteur de gaz"
-      ],
-      "reponses": [
-        0,
-        1
+        "Un saut sur une bâche",
+        "Un déplacement sans protection",
+        "Le confinement systématique sans analyse",
+        "Les moyens élévateurs aériens"
+      ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q11",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Lors de la manipulation d’une victime en fauteuil dans la cage d’escalier, il faut verrouiller les roues.",
+      "explication": "Le document précise : « Il est important de verrouiller les roues du fauteuil lors de la manipulation de la victime dans la cage d’escalier ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 15 — « Il est important de verrouiller les roues du fauteuil lors de la manipulation de la victime dans la cage d’escalier »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-q12",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Pour transporter une victime sur une chaise d’ameublement, où ses jambes doivent-elles rester ?",
+      "explication": "Le document précise : « Les jambes de la victime doivent rester entre les pieds de la chaise ».",
+      "source": "RDP Sauvetages et Mises en Sécurité — p. PDF 17 — « Les jambes de la victime doivent rester entre les pieds de la chaise »",
+      "type": "qcm-unique",
+      "reponse": 1,
+      "choix": [
+        "Sur les épaules du secouriste",
+        "Entre les pieds de la chaise",
+        "Croisées derrière le dossier",
+        "À l’extérieur des pieds de la chaise"
       ]
     }
   ]

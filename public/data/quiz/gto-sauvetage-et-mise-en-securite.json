@@ -1,117 +1,167 @@
 {
   "document": "gto-sauvetage-et-mise-en-securite",
+  "exemple": false,
   "questions": [
     {
       "id": "gto-sauvetage-et-mise-en-securite-q01",
       "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "facile",
-      "enonce": "Quelle priorité le COS peut-il assigner aux opérations de sauvetage et de mise en sécurité ?",
-      "explication": "La préface précise que ces opérations sont la priorité du COS lors de nombreuses missions.",
-      "source": "GTO sauvetages et mises en sécurité",
+      "enonce": "L’échelle à crochets s’utilise en binôme mais se manipule seul.",
+      "explication": "Le document précise : « l’échelle à crochets s’utilise en binôme mais se manipule seul ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « l’échelle à crochets s’utilise en binôme mais se manipule seul »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q02",
       "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "facile",
-      "enonce": "Que présente principalement le guide ?",
-      "explication": "La préface évoque les matériels, les principes fondamentaux et les techniques à mettre en œuvre.",
-      "source": "GTO sauvetages et mises en sécurité",
-      "type": "qcm-multiple",
+      "niveau": "modere",
+      "enonce": "Comment l’échelle à crochets doit-elle être utilisée ?",
+      "explication": "Le document précise : « elle doit être utilisée suspendue par ses crochets ou en appui sur les pointes ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle doit être utilisée suspendue par ses crochets ou en appui sur les pointes »",
+      "type": "qcm-unique",
+      "reponse": 2,
       "choix": [
-        "Matériels utilisables",
-        "Principes fondamentaux",
-        "Techniques opérationnelles",
-        "Règles de fiscalité"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+        "À plat comme passerelle",
+        "En appui sur un seul montant",
+        "Suspendue par ses crochets ou en appui sur les pointes",
+        "Uniquement appuyée par ses échelons"
       ]
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q03",
       "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "modere",
-      "enonce": "Quelles qualités d’exécution sont requises ?",
-      "explication": "La préface souligne ces qualités dans l’exécution des gestes.",
-      "source": "GTO sauvetages et mises en sécurité",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "sang-froid, célérité et précision",
-        "sang-froid",
-        "célérité",
-        "précision"
-      ]
+      "enonce": "Il est inutile de tester l’échelle à crochets avant l’engagement.",
+      "explication": "Le document précise : « elle doit être testée avant l’engagement d’un sapeur-pompier ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle doit être testée avant l’engagement d’un sapeur-pompier »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q04",
       "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "modere",
-      "enonce": "Quel rythme d’entraînement le guide estime-t-il nécessaire ?",
-      "explication": "Le texte indique que les techniques nécessitent un entraînement rigoureux et régulier.",
-      "source": "GTO sauvetages et mises en sécurité",
+      "enonce": "Quelle charge humaine est prévue sur l’échelle à crochets ?",
+      "explication": "Le document précise : « elle supporte un sapeur-pompier, exceptionnellement accompagné d’une autre personne dans le cas d’un sauvetage ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle supporte un sapeur-pompier, exceptionnellement accompagné d’une autre personne dans le cas d’un sauvetage »",
       "type": "qcm-unique",
+      "reponse": 0,
       "choix": [
-        "Rigoureux et régulier",
-        "Uniquement avant chaque intervention",
-        "Facultatif",
-        "Une seule fois en formation initiale"
-      ],
-      "reponse": 0
+        "Un sapeur-pompier, exceptionnellement accompagné en sauvetage",
+        "Trois sauveteurs en permanence",
+        "Deux binômes sans restriction",
+        "Aucune personne en sauvetage"
+      ]
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q05",
       "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "difficile",
-      "enonce": "De quoi dépend la mise à jour annoncée du guide ?",
-      "explication": "La préface cite ces deux sources d’évolution du guide.",
-      "source": "GTO sauvetages et mises en sécurité",
-      "type": "qcm-multiple",
-      "choix": [
-        "Retours d’expérience",
-        "Résultats de recherche et développement",
-        "Évolution de la doctrine",
-        "Résultats sportifs"
-      ],
-      "reponses": [
-        0,
-        1
+      "niveau": "modere",
+      "enonce": "Une fois l’échelle à crochets posée à terre, vers quoi orienter ses crochets pour éviter les accidents ?",
+      "explication": "Le document précise : « les crochets de l’échelle sont posés contre le sol pour éviter les accidents ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 20 — « les crochets de l’échelle sont posés contre le sol pour éviter les accidents »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "le sol",
+        "sol",
+        "vers le sol",
+        "contre le sol"
       ]
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q06",
       "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "facile",
-      "enonce": "Le document traite-t-il à la fois du sauvetage et de la mise en sécurité ?",
-      "explication": "Ces deux actions constituent le sujet annoncé du GTO.",
-      "source": "GTO sauvetages et mises en sécurité",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Quel dispositif maintient l’échelle à coulisse développée ?",
+      "explication": "Le document précise : « un parachute qui maintien l’échelle développée ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « un parachute qui maintien l’échelle développée »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "le parachute",
+        "parachute",
+        "les parachutes",
+        "parachutes"
+      ]
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q07",
       "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "modere",
-      "enonce": "À qui le guide doit-il être porté à connaissance ?",
-      "explication": "La préface demande de porter ses éléments à la connaissance de ces personnels.",
-      "source": "GTO sauvetages et mises en sécurité",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "personnels impliqués",
-        "personnels concernés",
-        "gestion des interventions"
-      ]
+      "enonce": "Hors sauvetage, la précaution d’emploi de l’échelle à coulisse est d’une personne par plan.",
+      "explication": "Le document précise : « une personne par plan sauf dans le cas de sauvetage ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « une personne par plan sauf dans le cas de sauvetage »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gto-sauvetage-et-mise-en-securite-q08",
       "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Lors du déploiement ou du reploiement d’une échelle à coulisse, sur quelles pièces reposent les mains ?",
+      "explication": "Le document précise : « lors du déploiement ou du reploiement les mains reposent sur les montants ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « lors du déploiement ou du reploiement les mains reposent sur les montants »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "les montants",
+        "montants",
+        "sur les montants"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q09",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Sur quel type de plan les pieds de l’échelle à coulisse doivent-ils être placés dans la mesure du possible ?",
+      "explication": "Le document précise : « les pieds devront être dans la mesure du possible sur un plan horizontal stable ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « les pieds devront être dans la mesure du possible sur un plan horizontal stable »",
+      "type": "qcm-unique",
+      "reponse": 3,
+      "choix": [
+        "Un plan meuble et pentu",
+        "Un support mobile",
+        "Une marche non calée",
+        "Un plan horizontal stable"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q10",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Hors cas particulier de l’itinéraire de secours, à quelle fraction approximative de sa longueur développée éloigner le pied de l’échelle du mur ?",
+      "explication": "Le document précise : « le pied de l’échelle doit être éloigné du mur d’environ 1/3 de la longueur développée ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 22 — « le pied de l’échelle doit être éloigné du mur d’environ 1/3 de la longueur développée »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1/3",
+        "un tiers",
+        "tiers",
+        "environ un tiers"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q11",
+      "document": "gto-sauvetage-et-mise-en-securite",
       "niveau": "difficile",
-      "enonce": "Le guide présente-t-il uniquement du matériel, sans techniques ?",
-      "explication": "La préface annonce également des principes fondamentaux, des techniques et des conditions de sécurité.",
-      "source": "GTO sauvetages et mises en sécurité",
+      "enonce": "Pour une échelle placée en itinéraire de secours au 1er étage, quel piétage indique la note du GTO ?",
+      "explication": "Le document précise : « le piétage est de 4 grands pas depuis la façade pour le 1er étage ».",
+      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 22 — « le piétage est de 4 grands pas depuis la façade pour le 1er étage »",
+      "type": "qcm-unique",
+      "reponse": 1,
+      "choix": [
+        "Deux petits pas",
+        "Quatre grands pas depuis la façade",
+        "Un demi-pas",
+        "Dix grands pas"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-q12",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "modere",
+      "enonce": "Lors de la montée de l’échelle à coulisse grand modèle, on peut poser les deux pieds sur le même échelon.",
+      "explication": "Le document précise : « Ne jamais mettre les deux pieds sur le même échelon ».",
+      "source": "GTO Sauvetage Et Mise En Securite — Page PDF 23 — « Ne jamais mettre les deux pieds sur le même échelon »",
       "type": "vrai-faux",
       "reponse": false
     }

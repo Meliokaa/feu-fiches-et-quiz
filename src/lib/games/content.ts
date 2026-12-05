@@ -7,19 +7,30 @@ const ex = { exemple: z.boolean().default(false) };
 const duree = z.number().int().min(10).max(600).default(60);
 
 export const vraiFauxSchema = z.object({ ...ex, duree, affirmations: z.array(z.object({ texte: z.string().min(1), reponse: z.boolean(), explication: z.string().default("") })).min(1) });
-export const raccordSchema = z.object({ ...ex, duree, materiels: z.array(z.object({ id: z.string().min(1), nom: z.string().min(1), image: z.string().optional() })).min(4) });
+export const raccordSchema = z.object({ ...ex, duree, materiels: z.array(z.object({ id: z.string().min(1), nom: z.string().min(1), image: z.string().optional(), source: z.string().default("") })).min(4) });
 export const plaquesSchema = z.object({
   ...ex,
   duree,
   elements: z.array(z.object({ type: z.enum(["onu", "pictogramme"]), libelle: z.string().min(1), image: z.string().optional(), risque: z.string().min(1) })).min(2),
 });
-export const triageSchema = z.object({ ...ex, duree, victimes: z.array(z.object({ description: z.string().min(1), categorie: z.enum(["UA", "UR"]) })).min(1) });
-export const bilanSchema = z.object({ ...ex, manches: z.number().int().min(1).max(10).default(3), etapes: z.array(z.object({ id: z.string().min(1), lettre: z.string().min(1), label: z.string().min(1) })).min(2) });
+export const triageCategories = ["Blessé grave", "Blessé léger", "Indemne", "Décès suspecté", "Tri secondaire nécessaire"] as const;
+export const triageSchema = z.object({ ...ex, duree, victimes: z.array(z.object({ description: z.string().min(1), categorie: z.enum(triageCategories), source: z.string().min(1) })).min(1) });
+export const bilanSchema = z.object({
+  ...ex, duree,
+  categories: z.array(z.object({ id: z.string().min(1), label: z.string().min(1) })).min(2),
+  actions: z.array(z.object({ id: z.string().min(1), label: z.string().min(1), categorie: z.string().min(1), source: z.string().min(1) })).min(1),
+}).superRefine((data, ctx) => {
+  const ids = new Set(data.categories.map((c) => c.id));
+  if (ids.size !== data.categories.length) ctx.addIssue({ code: "custom", path: ["categories"], message: "identifiants de catégorie en double" });
+  data.actions.forEach((a, i) => {
+    if (!ids.has(a.categorie)) ctx.addIssue({ code: "custom", path: ["actions", i, "categorie"], message: `bilan inconnu « ${a.categorie} »` });
+  });
+});
 export const etablissementSchema = z
   .object({
     ...ex,
     pieces: z.array(z.object({ id: z.string().min(1), label: z.string().min(1) })).min(2),
-    etablissements: z.array(z.object({ nom: z.string().min(1), type: z.enum(["LDT", "LDV"]), sequence: z.array(z.string().min(1)).min(2) })).min(1),
+    etablissements: z.array(z.object({ nom: z.string().min(1), type: z.enum(["LDT", "LDV"]), sequence: z.array(z.string().min(1)).min(2), source: z.string().default("") })).min(1),
   })
   .superRefine((c, ctx) => {
     const ids = new Set(c.pieces.map((p) => p.id));

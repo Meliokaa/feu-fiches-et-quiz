@@ -1,127 +1,74 @@
 {
   "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+  "exemple": false,
   "questions": [
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q01",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "facile",
-      "enonce": "Quels facteurs météorologiques sont traités dans les caractéristiques ?",
-      "explication": "Température, humidité relative de l’air et vent.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "qcm-multiple",
-      "choix": [
-        "Température",
-        "Humidité relative",
-        "Vent",
-        "Pression sanguine"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
-      ]
+      "niveau": "modere",
+      "enonce": "Une couche importante d’humus ou de litière rend l’extinction plus difficile.",
+      "explication": "Vrai. Le texte indique : « Plus l’épaisseur d’humus ou de litières est importa nte plus l’extinction sera difficile ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « Plus l’épaisseur d’humus ou de litières est importa nte plus l’extinction sera difficile »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q02",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
       "niveau": "modere",
-      "enonce": "Quels types de feu sont distingués ?",
-      "explication": "Feux de sols, feux de surface et feux de cimes.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "qcm-multiple",
-      "choix": [
-        "Feux de sols",
-        "Feux de surface",
-        "Feux de cimes",
-        "Feux de cheminée"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
-      ]
+      "enonce": "Face à une forte épaisseur d’humus, les agents mouillants-moussants et le matériel de forestage sont à privilégier.",
+      "explication": "Vrai. Le texte indique : « l’utilisation d’agents mouillants-moussants (dit tensio-actifs) et le matériel de forestage seront à privilégier. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « l’utilisation d’agents mouillants-moussants (dit tensio-actifs) et le matériel de forestage seront à privilégier. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q03",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "difficile",
-      "enonce": "Quels modes de propagation sont présentés ?",
-      "explication": "Conduction, rayonnement, convection et sautes de feu.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "qcm-multiple",
-      "choix": [
-        "Conduction",
-        "Rayonnement",
-        "Convection",
-        "Sautes de feu",
-        "Évaporation"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "niveau": "modere",
+      "enonce": "L’inflammabilité décrit l’aptitude d’un végétal à s’enflammer sous l’effet d’un échauffement.",
+      "explication": "Vrai. Le texte indique : « L'inflammabilité est la propriété qu'a un végétal ou une partie de végétal à s'enflammer ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « L'inflammabilité est la propriété qu'a un végétal ou une partie de végétal à s'enflammer »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q04",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "facile",
-      "enonce": "Vrai ou faux : la lecture du feu inclut vue, ouïe et odorat.",
-      "explication": "Ces trois sens sont des sous-sections de la lecture du feu.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "La combustibilité doit être appréciée sur la formation végétale dans sa globalité.",
+      "explication": "Vrai. Le texte indique : « c’est la combustibilité de la formation végétale dans sa globalité ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 30 — « c’est la combustibilité de la formation végétale dans sa globalité »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q05",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "modere",
-      "enonce": "Quels milieux sont nommés dans la partie environnement ?",
-      "explication": "Massifs forestiers, espaces cultivés, déprise agricole et interfaces péri-urbaines ou bâties.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "qcm-multiple",
-      "choix": [
-        "Massifs forestiers",
-        "Espaces cultivés",
-        "Espaces en déprise agricole",
-        "Interfaces péri-urbaines ou bâties",
-        "Milieux marins"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "niveau": "facile",
+      "enonce": "Le relief influence l’axe et la vitesse de propagation du feu.",
+      "explication": "Vrai. Le texte indique : « Le relief influence grandement l’axe et la vitesse de propagation du sinistre. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 31 — « Le relief influence grandement l’axe et la vitesse de propagation du sinistre. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q06",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "difficile",
-      "enonce": "Quels risques figurent dans le chapitre 2 ?",
-      "explication": "Risques liés à l’environnement et risques pour les personnes.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "qcm-multiple",
-      "choix": [
-        "Risques liés à l’environnement",
-        "Risques pour les personnes",
-        "Risques liés à l’activité",
-        "Risques nucléaires seulement"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
-      ]
+      "niveau": "modere",
+      "enonce": "En pente ascendante, le feu tend à ralentir.",
+      "explication": "Faux. Le texte indique : « En pente ascendante, il y a dès lors accélération ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 31 — « En pente ascendante, il y a dès lors accélération »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q07",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "niveau": "facile",
-      "enonce": "Vrai ou faux : le guide comprend une partie sur la sécurité individuelle et collective des équipages.",
-      "explication": "Les sections traitent de la sécurité collective et individuelle.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Sous l’influence de l’incendie et du relief, le vent local peut différer du vent synoptique.",
+      "explication": "Vrai. Le texte indique : « Le vent local, sous influence de l’incendie, peut présenter un ou plusieurs axes différents du vent synoptique. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 32 — « Le vent local, sous influence de l’incendie, peut présenter un ou plusieurs axes différents du vent synoptique. »",
       "type": "vrai-faux",
       "reponse": true
     },
@@ -129,14 +76,81 @@
       "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q08",
       "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
       "niveau": "modere",
-      "enonce": "Quel indice figure parmi les indices de danger ?",
-      "explication": "L’indice forêt météo.",
-      "source": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "indice forêt météo",
-        "IFM"
-      ]
+      "enonce": "Les versants nord portent généralement une végétation moins sèche que les versants sud.",
+      "explication": "Vrai. Le texte indique : « les expositions Nord sont soumises en journée à un rayonnement solaire plus faible et portent une végétation généralement moins sèche. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 33 — « les expositions Nord sont soumises en journée à un rayonnement solaire plus faible et portent une végétation généralement moins sèche. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q09",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Les crêtes et les couloirs dans l’axe du vent peuvent être des situations topographiques de danger.",
+      "explication": "Vrai. Le texte indique : « crêtes, versants au vent, couloirs dans l’axe du vent ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 34 — « crêtes, versants au vent, couloirs dans l’axe du vent »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q10",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Les cols peuvent constituer des points névralgiques ouvrant le cône de propagation.",
+      "explication": "Vrai. Le texte indique : « à l’origine d’une ouverture du cône de propagation, comme les cols ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 34 — « à l’origine d’une ouverture du cône de propagation, comme les cols »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q11",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "La température fournie par une antenne météorologique est une mesure sous abri.",
+      "explication": "Vrai. Le texte indique : « la température correspond à une mesure sous abri. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « la température correspond à une mesure sous abri. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q12",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Une température supérieure à 35 °C est un facteur aggravant pour l’éclosion et la propagation.",
+      "explication": "Vrai. Le texte indique : « Les températures supérieures à 35°C sont un facteur aggravant. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « Les températures supérieures à 35°C sont un facteur aggravant. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q13",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "facile",
+      "enonce": "Au-delà de 30 °C, le risque de déshydratation du personnel au sol diminue.",
+      "explication": "Faux. Le texte indique : « le risque de déshydratation s’accroissent considérablement. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « le risque de déshydratation s’accroissent considérablement. »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q14",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Une humidité relative inférieure à 30 % aggrave fortement l’éclosion et la propagation.",
+      "explication": "Vrai. Le texte indique : « En dessous de 30 %, l’éclosion et la propagation du feu sont très fortement aggravées. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 36 — « En dessous de 30 %, l’éclosion et la propagation du feu sont très fortement aggravées. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-fdf-1e-edition-2021-bdfe-dgscgc-q15",
+      "document": "gdo-fdf-1e-edition-2021-bdfe-dgscgc",
+      "niveau": "modere",
+      "enonce": "Les variations d’hygrométrie sont facilement perceptibles sans instrument.",
+      "explication": "Faux. Le texte indique : « la variation du degré d’hygrométrie est peu perceptible sans outil de mesure. ».",
+      "source": "GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 36 — « la variation du degré d’hygrométrie est peu perceptible sans outil de mesure. »",
+      "type": "vrai-faux",
+      "reponse": false
     }
   ]
 }

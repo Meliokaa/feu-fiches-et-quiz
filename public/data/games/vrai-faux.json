@@ -3,324 +3,554 @@
   "duree": 60,
   "affirmations": [
     {
-      "texte": "Le message d’ambiance à l’arrivée est-il obligatoire ?",
+      "texte": "Aider au déshabillage d’un collègue peut exposer indirectement aux polluants des fumées.",
       "reponse": true,
-      "explication": "La consigne indique qu’il faut obligatoirement passer un message d’ambiance. (Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines))"
+      "explication": "Vrai. Le texte indique : « lorsque le sapeur-pompier aide au déshabillage ou range du matériel souillé. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 18 — « lorsque le sapeur-pompier aide au déshabillage ou range du matériel souillé. »"
     },
     {
-      "texte": "Quelle consigne de sécurité faut-il transmettre aux personnes bloquées ?",
+      "texte": "Manger avec des mains polluées par les suies peut constituer une exposition directe.",
       "reponse": true,
-      "explication": "Il faut leur indiquer de rester au fond de la cabine et de ne sortir que sur ordre des sapeurs-pompiers. (Consigne 2012-14 – Technique operationnelle pour intervenir sur les ascenseurs bloques)"
+      "explication": "Vrai. Le texte indique : « de manger de la nourriture polluée par ses mains ou des gants pleins de suie. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 18 — « de manger de la nourriture polluée par ses mains ou des gants pleins de suie. »"
     },
     {
-      "texte": "Quelle priorité le COS peut-il assigner aux opérations de sauvetage et de mise en sécurité ?",
+      "texte": "Les phénomènes d’absorption et d’adsorption peuvent coexister lors de l’exposition d’un agent équipé.",
       "reponse": true,
-      "explication": "La préface précise que ces opérations sont la priorité du COS lors de nombreuses missions. (GTO Sauvetage Et Mise En Securite)"
+      "explication": "Vrai. Le texte indique : « Les deux phénomènes d’absorption et d’adsorption coexistent ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 19 — « Les deux phénomènes d’absorption et d’adsorption coexistent »"
     },
     {
-      "texte": "En règle générale, les moyens terrestres sont engagés vers la victime isolée à Chambéry.",
-      "reponse": true,
-      "explication": "La consigne précise qu’en règle générale des moyens terrestres sont engagés et se dirigent vers la victime. (Consigne 2004-06 – Intervention montagne)"
-    },
-    {
-      "texte": "Les fiches médicales de l’avant sont utilisées.",
-      "reponse": true,
-      "explication": "La consigne l’indique lors de la conduite à tenir en situation multi-victimes. (Consigne 2016-11 – Prise en charge de victimes en situation multi victimes)"
-    },
-    {
-      "texte": "L’EPIM peut contribuer au brancardage et au sondage.",
-      "reponse": true,
-      "explication": "Ces deux missions figurent dans la liste des prestations EPIM. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
-    },
-    {
-      "texte": "Le référentiel aborde-t-il l’auto-sauvetage ?",
-      "reponse": true,
-      "explication": "La table des matières mentionne les éléments favorisant la réussite d’un auto-sauvetage. (RDP Sauvegarde opérationnelle)"
-    },
-    {
-      "texte": "Quel dispositif est abordé pour le binôme en difficulté ?",
-      "reponse": true,
-      "explication": "La table des matières comporte une section sur les situations susceptibles de mettre en jeu la sécurité du binôme. (RDP Sauvegarde opérationnelle)"
-    },
-    {
-      "texte": "Pour une victime isolée en Maurienne ou Tarentaise, l’appel est transféré par conférence aux secours en montagne de permanence.",
-      "reponse": true,
-      "explication": "La consigne décrit ce transfert et demande à l’opérateur de renseigner ARTEMIS. (Consigne 2004-06 – Intervention montagne)"
-    },
-    {
-      "texte": "L’engagement des moyens spécialisés dispense-t-il de la coordination opérationnelle ?",
+      "texte": "La désorption est nécessairement immédiate.",
       "reponse": false,
-      "explication": "La mise en œuvre spécialisée demeure intégrée à l’organisation opérationnelle. (GDO IMPM V2)"
+      "explication": "Faux. Le texte indique : « immédiateme nt ou à plus long terme ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 19 — « immédiateme nt ou à plus long terme »"
     },
     {
-      "texte": "Le document recommande-t-il de procéder à la neutralisation sans coordination avec les forces de l’ordre ?",
+      "texte": "Les toxiques des fumées ne peuvent pénétrer que par inhalation.",
       "reponse": false,
-      "explication": "Le mode opératoire est à déterminer avec les forces de l’ordre. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+      "explication": "Faux. Le texte indique : « l’inhalation ; • l’ingestion ; • les voies percutanée ; • la voie oculaire. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « l’inhalation ; • l’ingestion ; • les voies percutanée ; • la voie oculaire. »"
     },
     {
-      "texte": "Quand le CESAR ou le CESAM est lui-même requérant, quand le numéro est-il communiqué ?",
+      "texte": "Plus les particules sont fines, plus elles peuvent pénétrer profondément dans l’appareil pulmonaire.",
       "reponse": true,
-      "explication": "Le numéro est communiqué immédiatement ou, à défaut, avant la fin de l’opération. (Consigne 2005-07 – Engagement de moyens sur reseau autoroutier)"
+      "explication": "Vrai. Le texte indique : « Plus les particules sont fines, plus elles pénètrent profondément dans l’appareil pulmonaire. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « Plus les particules sont fines, plus elles pénètrent profondément dans l’appareil pulmonaire. »"
     },
     {
-      "texte": "Vrai ou faux : la lecture du feu inclut vue, ouïe et odorat.",
+      "texte": "L’hydratation et la restauration peuvent être des occasions d’ingestion de particules.",
       "reponse": true,
-      "explication": "Ces trois sens sont des sous-sections de la lecture du feu. (GDO FDF 1e edition 2021 BDFE DGSCGC)"
+      "explication": "Vrai. Le texte indique : « Ces particules peuvent aussi entrer dans l’organism e par ingestion lors des phases de repos ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 20 — « Ces particules peuvent aussi entrer dans l’organism e par ingestion lors des phases de repos »"
     },
     {
-      "texte": "Vrai ou faux : seule la confirmation de coupure par un agent sur place garantit l’absence de tension.",
+      "texte": "L’étanchéité du masque ARI peut être affectée par une barbe ou des branches de lunettes.",
       "reponse": true,
-      "explication": "Le texte précise que seule la consignation garantit l’absence de tension; attendre la confirmation sur place. (Consigne 2021-01 – RISQUE ELECTRIQUE)"
+      "explication": "Vrai. Le texte indique : « l’étanchéité du masque n’est pas affectée par une barbe, des favoris ou des branches de lunettes. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 32 — « l’étanchéité du masque n’est pas affectée par une barbe, des favoris ou des branches de lunettes. »"
     },
     {
-      "texte": "Vrai ou faux : l’EPI feux est obligatoire pour l’ensemble des sapeurs-pompiers.",
+      "texte": "Pour les formateurs réguliers sur feux réels, un suivi médical renforcé annuel est proposé.",
       "reponse": true,
-      "explication": "La consigne l’indique explicitement. (Consigne 2021-01 – RISQUE ELECTRIQUE)"
+      "explication": "Vrai. Le texte indique : « un suivi médical renforcé avec une périodicité annuelle ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 33 — « un suivi médical renforcé avec une périodicité annuelle »"
     },
     {
-      "texte": "Le système présente-t-il un risque de déclenchement pendant la reconnaissance ?",
+      "texte": "Une odeur persistante de fumée dans un engin doit inciter à le nettoyer.",
       "reponse": true,
-      "explication": "Le document avertit qu’un accident peut entraîner une percussion accidentelle lors des reconnaissances ou des gestes de premiers secours. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+      "explication": "Vrai. Le texte indique : « la persistance d’une odeur de fumée dans les locaux ou dans les engins doit inciter à réaliser une action de nettoyage. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 34 — « la persistance d’une odeur de fumée dans les locaux ou dans les engins doit inciter à réaliser une action de nettoyage. »"
     },
     {
-      "texte": "Le guide organise notamment son contenu en principes généraux, bilans et conduites à tenir.",
+      "texte": "Le principe ALARA est transposable à la limitation de l’exposition aux fumées d’incendie.",
       "reponse": true,
-      "explication": "La structure annoncée comporte ces chapitres. (GO SSUAP)"
+      "explication": "Vrai. Le texte indique : « est parfaitement transposable lors des opérations de lutte contre les incendies. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 35 — « est parfaitement transposable lors des opérations de lutte contre les incendies. »"
     },
     {
-      "texte": "Vrai ou faux : la formation des personnels aux techniques et matériels fait partie de la réponse au risque tunnel.",
-      "reponse": true,
-      "explication": "Le préambule mentionne la formation des personnels. (Consigne 2014-17 – Tunnels routiers et ouvrages assimiles)"
-    },
-    {
-      "texte": "Vrai ou faux : le référentiel peut évoluer selon les retours d’expérience et la doctrine.",
-      "reponse": true,
-      "explication": "Le préambule prévoit des mises à jour selon retours d’expérience et évolutions. (RDP Sauvetages et Mises en Sécurité)"
-    },
-    {
-      "texte": "Le risque concerne-t-il tous les aéronefs sans distinction ?",
+      "texte": "Limiter l’exposition aux fumées ne concerne que le chef de site.",
       "reponse": false,
-      "explication": "Le texte parle de certains ULM équipés de ce dispositif, et non de tous les aéronefs. (Consigne 2011-07 – Accident ULM risque pyrotechnique)"
+      "explication": "Faux. Le texte indique : « Tous les COS, du chef d’agrès aux chefs de site ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 35 — « Tous les COS, du chef d’agrès aux chefs de site »"
     },
     {
-      "texte": "Le thème du document porte-t-il sur des milieux viciés ?",
+      "texte": "Avant l’engagement en zone exposée, un contrôle croisé doit vérifier le positionnement des EPI.",
       "reponse": true,
-      "explication": "C’est précisément le thème explicité par le titre du document. (GTO Engagement Milieux Vicies)"
+      "explication": "Vrai. Le texte indique : « s’assurent par un con- trôle croisé du bon positionnement des équipements de protectio n individuelles ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « s’assurent par un con- trôle croisé du bon positionnement des équipements de protectio n individuelles »"
     },
     {
-      "texte": "Le guide comprend-il une partie sur le réseau de transport de l’électricité ?",
+      "texte": "La vérification des EPI avant engagement doit porter notamment sur leurs jonctions.",
       "reponse": true,
-      "explication": "La table des matières comprend une section intitulée « Le réseau de transport de l’électricité ».  (GDO Operations Presence Electricite)"
+      "explication": "Vrai. Le texte indique : « en portant une attention particulière sur les jonctions entre les équipements. ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « en portant une attention particulière sur les jonctions entre les équipements. »"
     },
     {
-      "texte": "Que mesure un explosimètre ?",
+      "texte": "La protection contre les fumées devient inutile pendant le déblai et le dégarnissage.",
       "reponse": false,
-      "explication": "Le document explique qu’il ne mesure pas directement une concentration, mais un pourcentage par rapport à la LIE. (Consigne 2014-06 – PGR)"
+      "explication": "Faux. Le texte indique : « Le port d’une protection respiratoire, cutanée et oculaire adaptée est obligatoire au-delà de la phase d’attaque ». — GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « Le port d’une protection respiratoire, cutanée et oculaire adaptée est obligatoire au-delà de la phase d’attaque »"
     },
     {
-      "texte": "Le guide aborde-t-il les systèmes de stockage électrochimique ?",
+      "texte": "L’humidité de la peau favorise la conduction du courant.",
       "reponse": true,
-      "explication": "La table des matières comprend une partie consacrée aux systèmes de stockage de l’énergie et aux systèmes de stockage électrochimique. (GDO Operations Presence Electricite)"
+      "explication": "Vrai. Le texte indique : « l’eau favorise la conduction du courant ». — GDO Operations Presence Electricite — p. PDF 55 — « l’eau favorise la conduction du courant »"
     },
     {
-      "texte": "Le référentiel affirme que chaque situation opérationnelle présente des particularités.",
-      "reponse": true,
-      "explication": "Le texte rappelle que le terrain commande et que chaque situation a ses particularités. (RDP Engagement en milieu vicié)"
-    },
-    {
-      "texte": "Les facteurs psychologiques du porteur sont abordés dans le document.",
-      "reponse": true,
-      "explication": "Ils font partie des contraintes relatives au porteur. (RDP Engagement en milieu vicié)"
-    },
-    {
-      "texte": "Les moyens doivent-ils être adaptés au milieu et à la mission ?",
-      "reponse": true,
-      "explication": "Le cadre IMPM implique une adaptation des moyens aux contraintes du terrain et de la mission. (GDO IMPM V2)"
-    },
-    {
-      "texte": "Vrai ou faux : chaque intervention doit inclure une levée de doute sur la présence d’engrais ou de produits phytosanitaires.",
-      "reponse": true,
-      "explication": "Le document demande une levée de doute systématique. (Consigne 2019-003 – Intervention en milieu agricole)"
-    },
-    {
-      "texte": "Le guide est-il organisé en fonction de domaines d’activité et d’environnements opérationnels ?",
-      "reponse": true,
-      "explication": "Le résumé indique que les parties sont consacrées aux domaines d’activité ou environnements nécessitant des techniques opérationnelles. (GTO Etablissement Techniques Extinction)"
-    },
-    {
-      "texte": "L’alerte immédiate des services de secours d’urgence est présentée comme indispensable.",
-      "reponse": true,
-      "explication": "Le guide indique que l’alerte immédiate est indispensable à la prise en charge. (GO SSUAP)"
-    },
-    {
-      "texte": "Sous quelle condition l’intervention des secours peut-elle se dérouler ?",
-      "reponse": true,
-      "explication": "La consigne conditionne le déroulement de l’intervention à la sécurité de tous les acteurs. (Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines))"
-    },
-    {
-      "texte": "Le document est-il un guide consacré au secours en montagne ?",
+      "texte": "Une surface de contact plus importante augmente l’impédance corporelle.",
       "reponse": false,
-      "explication": "Son intitulé porte sur l’engagement en milieux viciés. (GTO Engagement Milieux Vicies)"
+      "explication": "Faux. Le texte indique : « plus elle est importante, plus l’impédance corporelle est faible ». — GDO Operations Presence Electricite — p. PDF 55 — « plus elle est importante, plus l’impédance corporelle est faible »"
     },
     {
-      "texte": "Une alerte précoce, correcte et bien renseignée permet de gagner du temps.",
+      "texte": "Un contact électrique prolongé diminue la résistance de la peau au courant.",
       "reponse": true,
-      "explication": "Le guide indique qu’elle permet de gagner un temps précieux. (GO SSUAP)"
+      "explication": "Vrai. Le texte indique : « un contact prolongé diminue la résistance au courant de la peau ». — GDO Operations Presence Electricite — p. PDF 55 — « un contact prolongé diminue la résistance au courant de la peau »"
     },
     {
-      "texte": "Faut-il tenir compte de l’accessibilité et des caractéristiques du terrain ?",
+      "texte": "Le passage du courant dans le corps suppose au moins deux points à des potentiels différents.",
       "reponse": true,
-      "explication": "Les contraintes du milieu sont déterminantes pour définir l’engagement et les moyens adaptés. (GDO IMPM V2)"
+      "explication": "Vrai. Le texte indique : « deux points au moins doivent être à des potentiels différents ». — GDO Operations Presence Electricite — p. PDF 56 — « deux points au moins doivent être à des potentiels différents »"
     },
     {
-      "texte": "Le guide est-il destiné à aider les primo-intervenants à comprendre l’environnement routier ?",
+      "texte": "Toucher une carcasse métallique accidentellement sous tension tout en étant relié à la terre est un contact indirect.",
       "reponse": true,
-      "explication": "La préface indique qu’il présente le milieu routier et ses risques pour une meilleure compréhension par les premiers intervenants. (GDO OPERATIONS MILIEU ROUTIER 2025)"
+      "explication": "Vrai. Le texte indique : « avec une masse métallique portée accidentellement sous tension. ». — GDO Operations Presence Electricite — p. PDF 57 — « avec une masse métallique portée accidentellement sous tension. »"
     },
     {
-      "texte": "Le GTO est-il une consigne sur la facturation des interventions autoroutières ?",
+      "texte": "Toucher une partie active susceptible d’être sous tension en service normal correspond à un contact direct.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « une partie susceptible de se trouver sous tension en service normal. ». — GDO Operations Presence Electricite — p. PDF 57 — « une partie susceptible de se trouver sous tension en service normal. »"
+    },
+    {
+      "texte": "Un amorçage électrique exige de toucher la ligne.",
       "reponse": false,
-      "explication": "Le titre identifie le sujet comme l’engagement en milieux viciés. (GTO Engagement Milieux Vicies)"
+      "explication": "Faux. Le texte indique : « sans même la toucher ». — GDO Operations Presence Electricite — p. PDF 57 — « sans même la toucher »"
     },
     {
-      "texte": "La surveillance doit notamment rechercher une reprise d’hémorragie.",
+      "texte": "En présence d’un isolant endommagé, la distance de sécurité indiquée est de 5 mètres.",
       "reponse": true,
-      "explication": "La surveillance est répétée en particulier pour dépister une reprise d’hémorragie. (Consigne 2016-11 – Prise en charge de victimes en situation multi victimes)"
+      "explication": "Vrai. Le texte indique : « En présence d’un isolant endommagé la distance de sécurité est de 5 mètres. ». — GDO Operations Presence Electricite — p. PDF 57 — « En présence d’un isolant endommagé la distance de sécurité est de 5 mètres. »"
     },
     {
-      "texte": "Le document comporte-t-il une section « 3 règles de base » ?",
+      "texte": "Un arc électrique peut s’accompagner d’une onde de choc.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Le phénomène s’accompagne d’une onde de choc ». — GDO Operations Presence Electricite — p. PDF 58 — « Le phénomène s’accompagne d’une onde de choc »"
+    },
+    {
+      "texte": "La tension de pas est une différence de tension entre les deux pieds près d’un point d’entrée du courant à la terre.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « La « tension de pas » est la différence de tension entre les pieds ». — GDO Operations Presence Electricite — p. PDF 8 — « La « tension de pas »"
+    },
+    {
+      "texte": "Dans une zone à risque de tension de pas, il est recommandé de faire de grandes enjambées.",
       "reponse": false,
-      "explication": "La table des matières indique une section « Généralités » comportant « 3 règles de base ». (RDP Sauvegarde opérationnelle)"
+      "explication": "Faux. Le texte indique : « se déplacer en faisant des petits pas ». — GDO Operations Presence Electricite — p. PDF 58 — « se déplacer en faisant des petits pas »"
     },
     {
-      "texte": "Pourquoi faut-il identifier la présence d’installations électriques avant d’agir ?",
+      "texte": "Sortir d’un véhicule sous tension en touchant simultanément le véhicule et la terre présente un danger.",
       "reponse": true,
-      "explication": "Le guide est consacré à la sécurité et aux conduites opérationnelles en présence d’électricité. (GDO Operations Presence Electricite)"
+      "explication": "Vrai. Le texte indique : « ne pas être en contact simultané véhicule/terre ». — GDO Operations Presence Electricite — p. PDF 59 — « ne pas être en contact simultané véhicule/terre »"
     },
     {
-      "texte": "Vrai ou faux : bâcher les modules constitue un moyen effectif de sécurisation.",
+      "texte": "Le principe de protection en présence d’une source électrique alimentée repose sur l’isolement.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « repose sur l’isolement ». — GDO Operations Presence Electricite — p. PDF 68 — « repose sur l’isolement »"
+    },
+    {
+      "texte": "L’isolement doit concerner uniquement la séparation entre le sapeur-pompier et la source, pas le sol.",
       "reponse": false,
-      "explication": "La consigne précise que bâchage, mousse ou neige ne sont pas des moyens de sécurisation effectifs. (Consigne 2014-04 – Inter sur panneaux photovoltaiques)"
+      "explication": "Faux. Le texte indique : « entre le sapeur-pompier et le sol. ». — GDO Operations Presence Electricite — p. PDF 68 — « entre le sapeur-pompier et le sol. »"
     },
     {
-      "texte": "Vrai ou faux : le document affirme que toutes les situations opérationnelles sont identiques.",
+      "texte": "Avant l’engagement d’une équipe pour l’extinction, la mise hors tension et sa confirmation sont une priorité du COS.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « la mise hors tension par aill eurs et sa confirmation est la priorité du COS ». — GDO Operations Presence Electricite — p. PDF 68 — « la mise hors tension par aill eurs et sa confirmation est la priorité du COS »"
+    },
+    {
+      "texte": "Une couche importante d’humus ou de litière rend l’extinction plus difficile.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Plus l’épaisseur d’humus ou de litières est importa nte plus l’extinction sera difficile ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « Plus l’épaisseur d’humus ou de litières est importa nte plus l’extinction sera difficile »"
+    },
+    {
+      "texte": "Face à une forte épaisseur d’humus, les agents mouillants-moussants et le matériel de forestage sont à privilégier.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « l’utilisation d’agents mouillants-moussants (dit tensio-actifs) et le matériel de forestage seront à privilégier. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « l’utilisation d’agents mouillants-moussants (dit tensio-actifs) et le matériel de forestage seront à privilégier. »"
+    },
+    {
+      "texte": "L’inflammabilité décrit l’aptitude d’un végétal à s’enflammer sous l’effet d’un échauffement.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « L'inflammabilité est la propriété qu'a un végétal ou une partie de végétal à s'enflammer ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 29 — « L'inflammabilité est la propriété qu'a un végétal ou une partie de végétal à s'enflammer »"
+    },
+    {
+      "texte": "La combustibilité doit être appréciée sur la formation végétale dans sa globalité.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « c’est la combustibilité de la formation végétale dans sa globalité ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 30 — « c’est la combustibilité de la formation végétale dans sa globalité »"
+    },
+    {
+      "texte": "Le relief influence l’axe et la vitesse de propagation du feu.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Le relief influence grandement l’axe et la vitesse de propagation du sinistre. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 31 — « Le relief influence grandement l’axe et la vitesse de propagation du sinistre. »"
+    },
+    {
+      "texte": "En pente ascendante, le feu tend à ralentir.",
       "reponse": false,
-      "explication": "Il dit au contraire que chaque situation présente des particularités. (RDP Sauvetages et Mises en Sécurité)"
+      "explication": "Faux. Le texte indique : « En pente ascendante, il y a dès lors accélération ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 31 — « En pente ascendante, il y a dès lors accélération »"
     },
     {
-      "texte": "Le document traite-t-il à la fois du sauvetage et de la mise en sécurité ?",
+      "texte": "Sous l’influence de l’incendie et du relief, le vent local peut différer du vent synoptique.",
       "reponse": true,
-      "explication": "Ces deux actions constituent le sujet annoncé du GTO. (GTO Sauvetage Et Mise En Securite)"
+      "explication": "Vrai. Le texte indique : « Le vent local, sous influence de l’incendie, peut présenter un ou plusieurs axes différents du vent synoptique. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 32 — « Le vent local, sous influence de l’incendie, peut présenter un ou plusieurs axes différents du vent synoptique. »"
     },
     {
-      "texte": "En l’absence de déclenchement du PSS, de qui relève la participation au renfort ?",
+      "texte": "Les versants nord portent généralement une végétation moins sèche que les versants sud.",
       "reponse": true,
-      "explication": "En l’absence du PSS, l’intervention relève du maire; toute participation doit être acceptée par l’OSG. (Consigne 2003-36 – Renfort sur intervention de secours en montagne)"
+      "explication": "Vrai. Le texte indique : « les expositions Nord sont soumises en journée à un rayonnement solaire plus faible et portent une végétation généralement moins sèche. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 33 — « les expositions Nord sont soumises en journée à un rayonnement solaire plus faible et portent une végétation généralement moins sèche. »"
     },
     {
-      "texte": "Le guide traite-t-il à la fois de l’électricité statique, de la foudre et de l’électricité dynamique ?",
+      "texte": "Les crêtes et les couloirs dans l’axe du vent peuvent être des situations topographiques de danger.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « crêtes, versants au vent, couloirs dans l’axe du vent ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 34 — « crêtes, versants au vent, couloirs dans l’axe du vent »"
+    },
+    {
+      "texte": "Les cols peuvent constituer des points névralgiques ouvrant le cône de propagation.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « à l’origine d’une ouverture du cône de propagation, comme les cols ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 34 — « à l’origine d’une ouverture du cône de propagation, comme les cols »"
+    },
+    {
+      "texte": "La température fournie par une antenne météorologique est une mesure sous abri.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « la température correspond à une mesure sous abri. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « la température correspond à une mesure sous abri. »"
+    },
+    {
+      "texte": "Une température supérieure à 35 °C est un facteur aggravant pour l’éclosion et la propagation.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Les températures supérieures à 35°C sont un facteur aggravant. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « Les températures supérieures à 35°C sont un facteur aggravant. »"
+    },
+    {
+      "texte": "Au-delà de 30 °C, le risque de déshydratation du personnel au sol diminue.",
       "reponse": false,
-      "explication": "Le chapitre « L’électricité » comporte des sections consacrées à l’électricité statique, à la foudre et à l’électricité dynamique. (GDO Operations Presence Electricite)"
+      "explication": "Faux. Le texte indique : « le risque de déshydratation s’accroissent considérablement. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 35 — « le risque de déshydratation s’accroissent considérablement. »"
     },
     {
-      "texte": "Le guide distingue le cas des feux de forêts et d’espaces naturels.",
+      "texte": "Une humidité relative inférieure à 30 % aggrave fortement l’éclosion et la propagation.",
       "reponse": true,
-      "explication": "Une sous-partie spécifique traite de ce cas. (GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC)"
+      "explication": "Vrai. Le texte indique : « En dessous de 30 %, l’éclosion et la propagation du feu sont très fortement aggravées. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 36 — « En dessous de 30 %, l’éclosion et la propagation du feu sont très fortement aggravées. »"
     },
     {
-      "texte": "Les techniques présentées sont-elles indépendantes de l’environnement opérationnel ?",
+      "texte": "Les variations d’hygrométrie sont facilement perceptibles sans instrument.",
       "reponse": false,
-      "explication": "Le classement du guide tient compte des domaines d’activité ou environnements opérationnels. (GTO Etablissement Techniques Extinction)"
+      "explication": "Faux. Le texte indique : « la variation du degré d’hygrométrie est peu perceptible sans outil de mesure. ». — GDO FDF 1e edition 2021 BDFE DGSCGC — p. PDF 36 — « la variation du degré d’hygrométrie est peu perceptible sans outil de mesure. »"
     },
     {
-      "texte": "Une personne disparue sans localisation probable relève-t-elle, selon le texte, d’une opération de recherche des sapeurs-pompiers ?",
+      "texte": "Sur le domaine routier, les EPI haute-visibilité complètent les autres EPI.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « le port d’EPI haute-visibilité en complément des autres EPI ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « le port d’EPI haute-visibilité en complément des autres EPI »"
+    },
+    {
+      "texte": "Avant de descendre de l’engin, il faut vérifier que la circulation le permet.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Avant de descendre de l'engin, il convient de s'assurer que la circulation le permette ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « Avant de descendre de l'engin, il convient de s'assurer que la circulation le permette »"
+    },
+    {
+      "texte": "Il faut privilégier, lorsque c’est possible, une sortie du véhicule du côté opposé à la circulation.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « sortir du véhicule du côté opposé à la circulation. ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « sortir du véhicule du côté opposé à la circulation. »"
+    },
+    {
+      "texte": "Avant désincarcération, les équipements tels que les airbags et les renforts doivent être identifiés et localisés.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « en identifiant et en localisant ces équipements, avant toute opération de désincarcération ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 15 — « en identifiant et en localisant ces équipements, avant toute opération de désincarcération »"
+    },
+    {
+      "texte": "Le zonage routier peut être défini sans tenir compte de la visibilité.",
       "reponse": false,
-      "explication": "Le texte qualifie cette situation de problème de police et indique que les sapeurs-pompiers ne sont pas concernés. (Consigne 2003-36 – Renfort sur intervention de secours en montagne)"
+      "explication": "Faux. Le texte indique : « de la visibilité liée aux facteurs géométriques de la route ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 113 — « de la visibilité liée aux facteurs géométriques de la route »"
     },
     {
-      "texte": "Le document est un référentiel départemental pédagogique propre au SDIS 73.",
+      "texte": "La signalisation temporaire d’urgence du SIS doit être remplacée rapidement par celle du concessionnaire ou du gestionnaire.",
       "reponse": true,
-      "explication": "Le préambule présente explicitement le document comme un référentiel du SDIS 73. (RDP Engagement en milieu vicié)"
+      "explication": "Vrai. Le texte indique : « doit être remplacée, dans son intégralité et dans les plus brefs délais ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « doit être remplacée, dans son intégralité et dans les plus brefs délais »"
     },
     {
-      "texte": "L’appui logistique du GHMSP figure parmi les missions EPIM.",
+      "texte": "La zone d’approche sert à avertir les usagers qu’ils arrivent sur une zone dangereuse.",
       "reponse": true,
-      "explication": "La liste des missions EPIM comprend l’appui logistique du GHMSP. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
+      "explication": "Vrai. Le texte indique : « Son objectif est d'avertir les usagers de la route qu'ils arrivent sur une zone de danger ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « Son objectif est d'avertir les usagers de la route qu'ils arrivent sur une zone de danger »"
     },
     {
-      "texte": "Vrai ou faux : les panneaux thermiques produisent de l’électricité.",
+      "texte": "La zone tampon se situe entre la zone d’approche et la zone de travail.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « située après la zone d'approche et en amont de la zone de travail ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « située après la zone d'approche et en amont de la zone de travail »"
+    },
+    {
+      "texte": "La zone de stationnement se situe après la zone de travail.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Située après la zone de travail ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 115 — « Située après la zone de travail »"
+    },
+    {
+      "texte": "Le retrait de la signalisation se fait dans le même sens que sa pose.",
       "reponse": false,
-      "explication": "Le document indique qu’ils produisent de l’eau chaude et ne présentent pas de risque électrique. (Consigne 2014-04 – Inter sur panneaux photovoltaiques)"
+      "explication": "Faux. Le texte indique : « Le retrait du matériel de signalisation se fait dans le sens inverse de sa pose ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 116 — « Le retrait du matériel de signalisation se fait dans le sens inverse de sa pose »"
     },
     {
-      "texte": "Vrai ou faux : les eaux d’extinction peuvent poser un risque de pollution.",
+      "texte": "Un véhicule susceptible de glisser ou de basculer doit faire l’objet d’un arrimage.",
       "reponse": true,
-      "explication": "Le document demande de prendre en compte le risque de pollution par les eaux d’extinction. (Consigne 2019-003 – Intervention en milieu agricole)"
+      "explication": "Vrai. Le texte indique : « celui-ci devra obligatoirement faire l’objet d’un arrimage. ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « celui-ci devra obligatoirement faire l’objet d’un arrimage. »"
     },
     {
-      "texte": "La sécurité des secouristes, de la victime et des témoins constitue un premier maillon de la prise en charge.",
-      "reponse": true,
-      "explication": "Le guide affirme que cette sécurité constitue le premier maillon. (GO SSUAP)"
-    },
-    {
-      "texte": "Vrai ou faux : le guide comprend une partie sur la sécurité individuelle et collective des équipages.",
-      "reponse": true,
-      "explication": "Les sections traitent de la sécurité collective et individuelle. (GDO FDF 1e edition 2021 BDFE DGSCGC)"
-    },
-    {
-      "texte": "Le guide traite des mesures pendant l’opération et après l’opération.",
-      "reponse": true,
-      "explication": "Les chapitres 3 et 4 portent respectivement sur ces phases. (GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC)"
-    },
-    {
-      "texte": "Le document prévoit-il l’identification des façades ?",
+      "texte": "Un lampadaire est un point fixe d’arrimage recommandé.",
       "reponse": false,
-      "explication": "La table des matières énumère l’identification des façades parmi les éléments du référentiel. (RDP Sauvegarde opérationnelle)"
+      "explication": "Faux. Le texte indique : « Les lampadaires sont à proscrire car ils présentent une faible résistance ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « Les lampadaires sont à proscrire car ils présentent une faible résistance »"
     },
     {
-      "texte": "Une intervention en milieu périlleux nécessite-t-elle une prise en compte particulière du risque ?",
+      "texte": "Un engin utilisé comme point fixe d’arrimage doit être calé.",
       "reponse": true,
-      "explication": "Le domaine du guide suppose l’analyse des dangers et l’adaptation de l’engagement. (GDO IMPM V2)"
+      "explication": "Vrai. Le texte indique : « à condition que ces derniers soient calés. ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « à condition que ces derniers soient calés. »"
     },
     {
-      "texte": "Que doit systématiquement demander le CTA lors d’un engagement sur AREA ?",
+      "texte": "La stabilisation du véhicule doit être surveillée pendant toute l’intervention.",
       "reponse": true,
-      "explication": "L’opérateur doit demander à l’opérateur du CESAR le numéro d’événement relatif à l’intervention. (Consigne 2005-07 – Engagement de moyens sur reseau autoroutier)"
+      "explication": "Vrai. Le texte indique : « Elle est complétée et surveillée tout au long de l’intervention. ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « Elle est complétée et surveillée tout au long de l’intervention. »"
     },
     {
-      "texte": "Pour quelle raison la probabilité d’explosion augmente-t-elle si la fuite persiste ?",
+      "texte": "Le dégarnissage aide à repérer les zones de découpe et les dangers, notamment les câbles HT.",
       "reponse": true,
-      "explication": "Le document indique explicitement que la probabilité d’explosion augmente avec le temps si la fuite persiste. (Consigne 2014-06 – PGR)"
+      "explication": "Vrai. Le texte indique : « les zones de danger (câble HT, générateurs de gaz). ». — GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 119 — « les zones de danger (câble HT, générateurs de gaz). »"
     },
     {
-      "texte": "Les sapeurs-pompiers non spécialisés peuvent effectuer une remontée de victime selon la consigne.",
+      "texte": "Un incendie est un feu dont le développement n’est maîtrisé ni dans l’espace ni dans le temps.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « L’incendie est un feu dont le de veloppement n’est pas maitrise dans l’espace et dans le temps. ». — GDO incendies de structures 2018 V2 — p. PDF 20 — « L’incendie est un feu dont le de veloppement n’est pas maitrise dans l’espace et dans le temps. »"
+    },
+    {
+      "texte": "L’échauffement d’une matière combustible solide peut produire des gaz inflammables par pyrolyse.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « peut se de composer en e mettant des gaz inflammables ». — GDO incendies de structures 2018 V2 — p. PDF 20 — « peut se de composer en e mettant des gaz inflammables »"
+    },
+    {
+      "texte": "La conduction transfère la chaleur de proche en proche dans le matériau.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « transfert de chaleur de proche en proche dans le mate riau ». — GDO incendies de structures 2018 V2 — p. PDF 21 — « transfert de chaleur de proche en proche dans le mate riau »"
+    },
+    {
+      "texte": "La convection nécessite un fluide en mouvement.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « par l’interme diaire d’un fluide en mouvement ». — GDO incendies de structures 2018 V2 — p. PDF 21 — « par l’interme diaire d’un fluide en mouvement »"
+    },
+    {
+      "texte": "Le rayonnement exige un contact matériel entre la source chaude et la cible.",
       "reponse": false,
-      "explication": "Pour les non-spécialisés, la prestation exclut la remontée de victime. (Consigne 2004-48 – Engagement des SP secteurs montagne)"
+      "explication": "Faux. Le texte indique : « Il ne ne cessite pas de contact mate riel ». — GDO incendies de structures 2018 V2 — p. PDF 21 — « Il ne ne cessite pas de contact mate riel »"
     },
     {
-      "texte": "Le titre donne-t-il une valeur chiffrée ou un seuil de toxicité ?",
-      "reponse": false,
-      "explication": "Le titre du document ne mentionne aucun seuil chiffré. (GTO Engagement Milieux Vicies)"
-    },
-    {
-      "texte": "Les fiches portent-elles sur des techniques opérationnelles ?",
+      "texte": "Les gaz de combustion peuvent contenir des gaz combustibles imbrûlés.",
       "reponse": true,
-      "explication": "Le résumé décrit les fiches comme consacrées aux techniques opérationnelles. (GTO Etablissement Techniques Extinction)"
+      "explication": "Vrai. Le texte indique : « Ces gaz de combustion contiennent souvent des gaz combustibles imbrule s. ». — GDO incendies de structures 2018 V2 — p. PDF 22 — « Ces gaz de combustion contiennent souvent des gaz combustibles imbrule s. »"
     },
     {
-      "texte": "Le guide présente-t-il uniquement du matériel, sans techniques ?",
-      "reponse": false,
-      "explication": "La préface annonce également des principes fondamentaux, des techniques et des conditions de sécurité. (GTO Sauvetage Et Mise En Securite)"
-    },
-    {
-      "texte": "Le guide couvre-t-il uniquement les accidents de circulation ?",
-      "reponse": false,
-      "explication": "La préface comprend aussi la lutte contre un incendie ou tout autre sinistre en environnement routier. (GDO OPERATIONS MILIEU ROUTIER 2025)"
-    },
-    {
-      "texte": "Vrai ou faux : les spécificités de chaque ouvrage figurent dans les plans ETARE et les PIS.",
+      "texte": "Dans un local dont l’apport d’air est insuffisamment renouvelé, le feu peut s’étouffer par manque de comburant.",
       "reponse": true,
-      "explication": "Le guide précise que les spécificités sont déclinées dans les plans ETARE et PIS. (Consigne 2014-17 – Tunnels routiers et ouvrages assimiles)"
+      "explication": "Vrai. Le texte indique : « le feu s’e touffe par manque de comburant. ». — GDO incendies de structures 2018 V2 — p. PDF 22 — « le feu s’e touffe par manque de comburant. »"
+    },
+    {
+      "texte": "L’évolution d’un feu en croissance dépend notamment des conditions de ventilation.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Conditions de ventilation ». — GDO incendies de structures 2018 V2 — p. PDF 23 — « Conditions de ventilation »"
+    },
+    {
+      "texte": "Un feu sous-ventilé est un feu limité par la ventilation.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Feu sous ventilé ou feu limité par la ventilation (FLV) ». — GDO incendies de structures 2018 V2 — p. PDF 23 — « Feu sous ventilé ou feu limité par la ventilation (FLV) »"
+    },
+    {
+      "texte": "Le maintien du confinement d’un feu sous-ventilé peut conduire à une quasi auto-extinction.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Le maintien du confinement qui pourra conduire a une quasi auto-extinction ». — GDO incendies de structures 2018 V2 — p. PDF 23 — « Le maintien du confinement qui pourra conduire a une quasi auto-extinction »"
+    },
+    {
+      "texte": "Un flashover correspond au passage brutal d’un feu localisé à l’embrasement généralisé d’un volume ventilé.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « passage brutal d’un feu localise a l’embrasement ge ne ralise ». — GDO incendies de structures 2018 V2 — p. PDF 24 — « passage brutal d’un feu localise a l’embrasement ge ne ralise »"
+    },
+    {
+      "texte": "Un backdraft peut se produire après une période de sous-ventilation du feu.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « un feu a e te sous-ventile pendant un certain temps. ». — GDO incendies de structures 2018 V2 — p. PDF 24 — « un feu a e te sous-ventile pendant un certain temps. »"
+    },
+    {
+      "texte": "Restreindre l’alimentation en air peut stabiliser un incendie dans l’attente des moyens d’extinction.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « stabiliser une situation en attendant la mise en œuvre des moyens d’extinction ». — GDO incendies de structures 2018 V2 — p. PDF 32 — « stabiliser une situation en attendant la mise en œuvre des moyens d’extinction »"
+    },
+    {
+      "texte": "Refroidir les fumées augmente leur transfert de chaleur.",
+      "reponse": false,
+      "explication": "Faux. Le texte indique : « Le refroidissement des fume es permet de re duire le transfert de chaleur ». — GDO incendies de structures 2018 V2 — p. PDF 33 — « Le refroidissement des fume es permet de re duire le transfert de chaleur »"
+    },
+    {
+      "texte": "En se vaporisant, l’eau projetée par les secours absorbe l’énergie des fumées.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « en se vaporisant, absorbe l’e nergie des fume es ». — GDO incendies de structures 2018 V2 — p. PDF 33 — « en se vaporisant, absorbe l’e nergie des fume es »"
+    },
+    {
+      "texte": "La conduite à tenir devant une hémorragie externe prévoit de se protéger les mains avec des gants à usage unique.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Se protéger les mains par des gants à usage unique. ». — GO SSUAP — p. PDF 132 — « Se protéger les mains par des gants à usage unique. »"
+    },
+    {
+      "texte": "Si une compression manuelle est efficace, un pansement compressif peut prendre le relais.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « si elle est efficace mettre en place un pansement compressif ». — GO SSUAP — p. PDF 132 — « si elle est efficace mettre en place un pansement compressif »"
+    },
+    {
+      "texte": "Si la compression est impossible ou inefficace, un garrot peut être utilisé sur une zone garrotable.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « soit un garrot (Fiche V-C-7) si la zone est garrotable ». — GO SSUAP — p. PDF 132 — « soit un garrot (Fiche V-C-7) si la zone est garrotable »"
+    },
+    {
+      "texte": "Pour une zone non garrotable, le guide prévoit une gaze imbibée de substance hémostatique si la compression est inefficace ou impossible.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. ». — GO SSUAP — p. PDF 132 — « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. »"
+    },
+    {
+      "texte": "L’hypothermie améliore l’état d’une victime présentant une hémorragie externe.",
+      "reponse": false,
+      "explication": "Faux. Le texte indique : « l’hypothermie aggrave l’état de la victime ». — GO SSUAP — p. PDF 132 — « l’hypothermie aggrave l’état de la victime »"
+    },
+    {
+      "texte": "Après l’arrêt d’une hémorragie, il faut surveiller une éventuelle reprise du saignement.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « l’arrêt du saignement et l’absence de reprise ». — GO SSUAP — p. PDF 132 — « l’arrêt du saignement et l’absence de reprise »"
+    },
+    {
+      "texte": "Une victime inconsciente, respirant normalement et sans suspicion de traumatisme, doit être placée en PLS.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes ». — GO SSUAP — p. PDF 140 — « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes »"
+    },
+    {
+      "texte": "Chez une victime inconsciente respirant normalement avec suspicion de traumatisme, la stabilisation de la tête doit être poursuivie.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Poursuivre la stabilisation de la tête de la victime ». — GO SSUAP — p. PDF 140 — « Poursuivre la stabilisation de la tête de la victime »"
+    },
+    {
+      "texte": "Une victime inconsciente respirant normalement avec suspicion de traumatisme peut être mise en PLS à deux sur demande médicale ou en cas de vomissements.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. ». — GO SSUAP — p. PDF 140 — « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. »"
+    },
+    {
+      "texte": "Une victime inconsciente qui respire normalement n’a plus besoin de surveillance après sa mise en PLS.",
+      "reponse": false,
+      "explication": "Faux. Le texte indique : « surveiller particulièrement sa ventilation et son état de conscience. ». — GO SSUAP — p. PDF 140 — « surveiller particulièrement sa ventilation et son état de conscience. »"
+    },
+    {
+      "texte": "À deux secouristes ou plus avec matériel, la RCP de l’adulte alterne 30 compressions et 2 insufflations.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « 30 compressions pour 2 insufflations ». — GO SSUAP — p. PDF 145 — « 30 compressions pour 2 insufflations »"
+    },
+    {
+      "texte": "En arrêt cardiaque, l’absence de gants doit retarder la RCP.",
+      "reponse": false,
+      "explication": "Faux. Le texte indique : « ne doit en aucun cas retarder ou empêcher une RCP. ». — GO SSUAP — p. PDF 145 — « ne doit en aucun cas retarder ou empêcher une RCP. »"
+    },
+    {
+      "texte": "Lors de l’utilisation du DAE, il faut suivre les indications de l’appareil.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Mettre en œuvre le DAE et suivre les indications de l’appareil ». — GO SSUAP — p. PDF 145 — « Mettre en œuvre le DAE et suivre les indications de l’appareil »"
+    },
+    {
+      "texte": "Lors d’une compression prolongée d’un membre, un traitement médical est nécessaire avant la levée de la compression.",
+      "reponse": true,
+      "explication": "Vrai. Le texte indique : « Un traitement médical est nécessaire avant la levée de la compression. ». — GO SSUAP — p. PDF 305 — « Un traitement médical est nécessaire avant la levée de la compression. »"
+    },
+    {
+      "texte": "Une bouteille ARI nominale 300 bars mesurée à 260 bars satisfait au critère de pression minimale avant engagement.",
+      "reponse": false,
+      "explication": "Le document précise : « La pression avant engagement ne doit pas être inférieure à la pression nominale de la bouteille moins 10% ». — RDP Engagement en milieu vicié — p. PDF 33 — « La pression avant engagement ne doit pas être inférieure à la pression nominale de la bouteille moins 10% »"
+    },
+    {
+      "texte": "Le contrôle croisé est facultatif si le porteur est expérimenté.",
+      "reponse": false,
+      "explication": "Le document précise : « Il est obligatoire et nécessaire avant tout engagement ». — RDP Engagement en milieu vicié — p. PDF 31 — « Il est obligatoire et nécessaire avant tout engagement »"
+    },
+    {
+      "texte": "Un sapeur-pompier peut s’engager seul si sa mission est courte.",
+      "reponse": false,
+      "explication": "Le document précise : « Un Sapeur-Pompier ne doit jamais s’engager seul ». — RDP Engagement en milieu vicié — p. PDF 25 — « Un Sapeur-Pompier ne doit jamais s’engager seul »"
+    },
+    {
+      "texte": "La réserve d’air ne doit couvrir que l’aller et la mission, sans anticiper le retour.",
+      "reponse": false,
+      "explication": "Le document précise : « Il anticipe aussi son temps de retour ». — RDP Engagement en milieu vicié — p. PDF 33 — « Il anticipe aussi son temps de retour »"
+    },
+    {
+      "texte": "Le travail en binôme autorise une séparation volontaire pendant la reconnaissance.",
+      "reponse": false,
+      "explication": "Le document précise : « Les personnels engagés doivent travailler en binôme indissociable ». — GTO Engagement Milieux Vicies — Page PDF 23 — « Les personnels engagés doivent travailler en binôme indissociable »"
+    },
+    {
+      "texte": "L’autonomie surveillée en progression doit couvrir l’aller, la mission et le retour.",
+      "reponse": true,
+      "explication": "Le document précise : « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme ». — GTO Engagement Milieux Vicies — Page PDF 24 — « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme »"
+    },
+    {
+      "texte": "Après évacuation générale, les contrôleurs font un point exhaustif des binômes engagés et sortis.",
+      "reponse": true,
+      "explication": "Le document précise : « Les contrôleurs font un point exhaustif de situation concernant les binômes engagés et sortis ». — RDP Sauvegarde opérationnelle — p. PDF 9 — « Les contrôleurs font un point exhaustif de situation concernant les binômes engagés et sortis »"
+    },
+    {
+      "texte": "Après un incident, la stratégie choisie ne doit plus être réévaluée.",
+      "reponse": false,
+      "explication": "Le document précise : « doit réévaluer régulièrement la situation et sa stratégie ». — RDP Sauvegarde opérationnelle — p. PDF 11 — « doit réévaluer régulièrement la situation et sa stratégie »"
+    },
+    {
+      "texte": "Le retrait du dossard ARI pour franchir un obstacle est une technique de premier choix.",
+      "reponse": false,
+      "explication": "Le document précise : « Cette technique ne doit être mise en œuvre qu’en dernier recours ». — RDP Sauvegarde opérationnelle — p. PDF 15 — « Cette technique ne doit être mise en œuvre qu’en dernier recours »"
+    },
+    {
+      "texte": "L’engagement des binômes se fait depuis une zone saine.",
+      "reponse": true,
+      "explication": "Le document précise : « L’engagement des binômes se fera toujours depuis une zone saine ». — RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « L’engagement des binômes se fera toujours depuis une zone saine »"
+    },
+    {
+      "texte": "Le signal deux tons en continu remplace obligatoirement tout message radio d’évacuation.",
+      "reponse": false,
+      "explication": "Le document précise : « par voie radio en priorité et en complément par tous autres dispositifs ». — RDP Sauvetages et Mises en Sécurité — p. PDF 13 — « par voie radio en priorité et en complément par tous autres dispositifs »"
+    },
+    {
+      "texte": "Lors de la manipulation d’une victime en fauteuil dans la cage d’escalier, il faut verrouiller les roues.",
+      "reponse": true,
+      "explication": "Le document précise : « Il est important de verrouiller les roues du fauteuil lors de la manipulation de la victime dans la cage d’escalier ». — RDP Sauvetages et Mises en Sécurité — p. PDF 15 — « Il est important de verrouiller les roues du fauteuil lors de la manipulation de la victime dans la cage d’escalier »"
+    },
+    {
+      "texte": "L’échelle à crochets s’utilise en binôme mais se manipule seul.",
+      "reponse": true,
+      "explication": "Le document précise : « l’échelle à crochets s’utilise en binôme mais se manipule seul ». — GTO Sauvetage Et Mise En Securite — p. PDF 18 — « l’échelle à crochets s’utilise en binôme mais se manipule seul »"
+    },
+    {
+      "texte": "Il est inutile de tester l’échelle à crochets avant l’engagement.",
+      "reponse": false,
+      "explication": "Le document précise : « elle doit être testée avant l’engagement d’un sapeur-pompier ». — GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle doit être testée avant l’engagement d’un sapeur-pompier »"
+    },
+    {
+      "texte": "Hors sauvetage, la précaution d’emploi de l’échelle à coulisse est d’une personne par plan.",
+      "reponse": true,
+      "explication": "Le document précise : « une personne par plan sauf dans le cas de sauvetage ». — GTO Sauvetage Et Mise En Securite — p. PDF 21 — « une personne par plan sauf dans le cas de sauvetage »"
+    },
+    {
+      "texte": "Lors de la montée de l’échelle à coulisse grand modèle, on peut poser les deux pieds sur le même échelon.",
+      "reponse": false,
+      "explication": "Le document précise : « Ne jamais mettre les deux pieds sur le même échelon ». — GTO Sauvetage Et Mise En Securite — Page PDF 23 — « Ne jamais mettre les deux pieds sur le même échelon »"
+    },
+    {
+      "texte": "Les volumes de référence DECI présentés sont indicatifs et ajustés dans chaque département.",
+      "reponse": true,
+      "explication": "Le document précise : « Les valeurs de ces volumes ou de ces débits sont indicatives, elles sont ajustées dans chaque département ». — GTO Etablissement Techniques Extinction — p. PDF 15 — « Les valeurs de ces volumes ou de ces débits sont indicatives, elles sont ajustées dans chaque département »"
+    },
+    {
+      "texte": "Durant le déblai et la surveillance des foyers résiduels, une interruption momentanée d’alimentation des engins peut être admise.",
+      "reponse": true,
+      "explication": "Le document précise : « L’interruption momentanée de l’alimentation en eau des engins peut être admise durant ces phases ». — GTO Etablissement Techniques Extinction — p. PDF 15 — « L’interruption momentanée de l’alimentation en eau des engins peut être admise durant ces phases »"
+    },
+    {
+      "texte": "Une aire d’aspiration doit être équipée d’un dispositif fixe de calage des engins.",
+      "reponse": true,
+      "explication": "Le document précise : « être équipée d’un dispositif fixe de calage des engins ». — GTO Etablissement Techniques Extinction — p. PDF 33 — « être équipée d’un dispositif fixe de calage des engins »"
+    },
+    {
+      "texte": "Les puisards d’aspiration déjà installés et encore utilisables sont interdits d’emploi par ce guide.",
+      "reponse": false,
+      "explication": "Le document précise : « les puisards déjà installés et encore utilisables, peuvent être utilisés ». — GTO Etablissement Techniques Extinction — p. PDF 38 — « les puisards déjà installés et encore utilisables, peuvent être utilisés »"
+    },
+    {
+      "texte": "Dans les premiers temps d’un incendie, alimenter immédiatement un engin ayant une réserve suffisante est toujours une obligation absolue.",
+      "reponse": false,
+      "explication": "Le document précise : « l’alimentation de l’engin, s’il dispose d’une réserve d’eau suffisante [...] n’est donc plus une obligation absolue ». — GTO Etablissement Techniques Extinction — p. PDF 67 — « l’alimentation de l’engin, s’il dispose d’une réserve d’eau suffisante [...] n’est donc plus une obligation absolue »"
     }
   ]
 }

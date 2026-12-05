@@ -67,9 +67,10 @@ export const isSolid = (m: GameMap, x: number, y: number) => cellAt(m, x, y) !==
 function bfs(cells: Uint8Array, w: number, h: number, start: Pt): Int32Array {
   const dist = new Int32Array(w * h).fill(-1);
   const q: number[] = [start.y * w + start.x];
-  dist[q[0]!] = 0;
+   dist[start.y * w + start.x] = 0;
   for (let i = 0; i < q.length; i++) {
-    const c = q[i]!;
+    const c = q[i];
+    if (c === undefined) continue;
     const cx = c % w, cy = (c - cx) / w;
     for (const d of DIRS) {
       const nx = cx + d.x, ny = cy + d.y;
@@ -177,6 +178,7 @@ export interface Sim {
   carrying: boolean; moveCd: number; time: number; talkCd: number; talks: number;
   contact: boolean; contactLost: number; bumps: number;
   trail: Pt[]; recon: Recon | null;
+  teammate: Pt;
   status: "playing" | "won" | "lost"; reason: string; retreat: boolean;
 }
 export interface Input { dir: number | null }
@@ -186,13 +188,14 @@ export function createSim(map: GameMap, hand: Hand): Sim {
     map, x: map.exit.x, y: map.exit.y, dir: 0, hand,
     stress: 10, air: 100, carrying: false, moveCd: 0, time: 0, talkCd: 0, talks: 0,
     contact: true, contactLost: 0, bumps: 0,
-    trail: [{ ...map.exit }], recon: null, status: "playing", reason: "", retreat: false,
+    trail: [{ ...map.exit }], teammate: { ...map.exit }, recon: null, status: "playing", reason: "", retreat: false,
   };
 }
 
 export function hasContact(s: Sim): boolean {
-  const side = DIRS[(s.dir + (s.hand === "gauche" ? 3 : 1)) % 4]!;
-  const f = DIRS[s.dir]!;
+  const side = DIRS[(s.dir + (s.hand === "gauche" ? 3 : 1)) % 4];
+  const f = DIRS[s.dir];
+  if (!side || !f) return false;
   const sx = s.x + side.x, sy = s.y + side.y;
   return isSolid(s.map, sx, sy) || isSolid(s.map, sx + f.x, sy + f.y) || isSolid(s.map, sx - f.x, sy - f.y);
 }
@@ -236,12 +239,14 @@ export function step(s: Sim, input: Input, rawDt: number) {
   const moving = input.dir !== null && !s.recon;
   if (moving && s.moveCd <= 0 && input.dir !== null) {
     s.dir = input.dir;
-    const d = DIRS[input.dir]!;
+    const d = DIRS[input.dir];
+    if (!d) return;
     const nx = s.x + d.x, ny = s.y + d.y;
     let cd = TUNING.WALK_STEP;
     if (s.carrying) cd *= TUNING.CARRY_STEP_MULT;
     if (s.stress > TUNING.PANIC_LEVEL) cd *= TUNING.PANIC_STEP_MULT;
     if (!isSolid(s.map, nx, ny)) {
+      s.teammate = { x: s.x, y: s.y };
       s.x = nx; s.y = ny;
       const last = s.trail[s.trail.length - 1];
       if (!s.carrying && (!last || last.x !== nx || last.y !== ny)) s.trail.push({ x: nx, y: ny });

@@ -1,111 +1,164 @@
 {
   "document": "rdp-engagement-en-milieu-vicie",
+  "exemple": false,
   "questions": [
     {
       "id": "rdp-engagement-en-milieu-vicie-q01",
       "document": "rdp-engagement-en-milieu-vicie",
       "niveau": "facile",
-      "enonce": "Le document est un référentiel départemental pédagogique propre au SDIS 73.",
-      "explication": "Le préambule présente explicitement le document comme un référentiel du SDIS 73.",
-      "source": "Préambule",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Au SDIS 73, quelle est la pression de service des bouteilles composites ARI de 6,8 litres ?",
+      "explication": "Le document précise : « 6.8 litres à 300 bars, bouteille composite ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 20 — « 6.8 litres à 300 bars, bouteille composite »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "300 bars",
+        "300 bar",
+        "300"
+      ]
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q02",
       "document": "rdp-engagement-en-milieu-vicie",
-      "niveau": "facile",
-      "enonce": "Le référentiel affirme que chaque situation opérationnelle présente des particularités.",
-      "explication": "Le texte rappelle que le terrain commande et que chaque situation a ses particularités.",
-      "source": "Préambule",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "Avant engagement, pour une bouteille ARI de pression nominale 300 bars, quelle pression minimale impose le RDP (nominale moins 10 %) ?",
+      "explication": "Le document précise : « pour une bouteille 300 bar, pression minimale de 270 bar ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « pour une bouteille 300 bar, pression minimale de 270 bar »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "270 bars",
+        "270 bar",
+        "270"
+      ]
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q03",
       "document": "rdp-engagement-en-milieu-vicie",
       "niveau": "modere",
-      "enonce": "Quel appareil est développé par le sigle ARICO ?",
-      "explication": "Le sommaire développe ARICO comme appareil respiratoire isolant à circuit ouvert.",
-      "source": "Chapitre 1, matériels",
-      "type": "qcm-unique",
-      "choix": [
-        "Appareil respiratoire isolant à circuit ouvert",
-        "Appareil respiratoire isolant à circuit fermé",
-        "Appareil respiratoire individuel de contrôle opérationnel",
-        "Appareil de régulation isolant"
-      ],
-      "reponse": 0
+      "enonce": "Une bouteille ARI nominale 300 bars mesurée à 260 bars satisfait au critère de pression minimale avant engagement.",
+      "explication": "Le document précise : « La pression avant engagement ne doit pas être inférieure à la pression nominale de la bouteille moins 10% ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « La pression avant engagement ne doit pas être inférieure à la pression nominale de la bouteille moins 10% »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q04",
       "document": "rdp-engagement-en-milieu-vicie",
-      "niveau": "modere",
-      "enonce": "Quel équipement est traité comme matériel complémentaire ?",
-      "explication": "La ligne de vie figure parmi les matériels complémentaires.",
-      "source": "Chapitre 1, matériels complémentaires",
-      "type": "qcm-unique",
-      "choix": [
-        "La ligne de vie",
-        "Le garrot tourniquet",
-        "Le détecteur de CO uniquement",
-        "Le brancard cuillère"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Le contrôle croisé est facultatif si le porteur est expérimenté.",
+      "explication": "Le document précise : « Il est obligatoire et nécessaire avant tout engagement ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 31 — « Il est obligatoire et nécessaire avant tout engagement »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q05",
       "document": "rdp-engagement-en-milieu-vicie",
-      "niveau": "facile",
-      "enonce": "Parmi ces choix, lequel est explicitement traité comme contrainte liée à l’ARI ?",
-      "explication": "Le chapitre recense les contraintes liées à la réserve d’air.",
-      "source": "Chapitre 1, contraintes ARI",
+      "niveau": "modere",
+      "enonce": "Outre la pression suffisante et le contrôle croisé satisfaisant, quelle condition minimale reste à remplir avant engagement ?",
+      "explication": "Le document précise : « Le binôme est enregistré ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « Le binôme est enregistré »",
       "type": "qcm-unique",
+      "reponse": 2,
       "choix": [
-        "La réserve d’air",
-        "La météo maritime",
-        "Le trafic routier",
-        "Le triage médical"
-      ],
-      "reponse": 0
+        "Attendre le déclenchement du sifflet",
+        "Retirer la liaison personnelle",
+        "Faire enregistrer le binôme",
+        "Fermer la bouteille"
+      ]
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q06",
       "document": "rdp-engagement-en-milieu-vicie",
       "niveau": "modere",
-      "enonce": "Les facteurs psychologiques du porteur sont abordés dans le document.",
-      "explication": "Ils font partie des contraintes relatives au porteur.",
-      "source": "Chapitre 1, contraintes relatives au porteur",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Combien de porteurs au maximum un contrôleur supervise-t-il, binôme de sécurité compris ?",
+      "explication": "Le document précise : « 10 porteurs, soit 4 binômes et le binôme de sécurité ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 26 — « 10 porteurs, soit 4 binômes et le binôme de sécurité »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "10",
+        "10 porteurs",
+        "dix"
+      ]
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q07",
       "document": "rdp-engagement-en-milieu-vicie",
       "niveau": "facile",
-      "enonce": "Quel équipement respiratoire à circuit fermé est désigné par le sigle ARICF ?",
-      "explication": "Le sommaire développe ARICF en toutes lettres.",
-      "source": "Chapitre 1, matériels",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "appareil respiratoire isolant à circuit fermé"
-      ]
+      "enonce": "Un sapeur-pompier peut s’engager seul si sa mission est courte.",
+      "explication": "Le document précise : « Un Sapeur-Pompier ne doit jamais s’engager seul ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 25 — « Un Sapeur-Pompier ne doit jamais s’engager seul »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "rdp-engagement-en-milieu-vicie-q08",
       "document": "rdp-engagement-en-milieu-vicie",
-      "niveau": "difficile",
-      "enonce": "Quel principe encadre l’usage opérationnel rappelé au préambule ?",
-      "explication": "Le préambule énonce « Seul le terrain commande ».",
-      "source": "Préambule",
+      "niveau": "facile",
+      "enonce": "Après ouverture des bouteilles, dans quel air le binôme doit-il capeler ?",
+      "explication": "Le document précise : « le binôme d’exploration doit capeler à l’air frais ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 25 — « le binôme d’exploration doit capeler à l’air frais »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "air frais",
+        "à l’air frais",
+        "a l'air frais"
+      ]
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q09",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "Un membre du binôme n’est plus en mesure d’accomplir la mission. Quelle conduite tenir ?",
+      "explication": "Le document précise : « le binôme doit impérativement se replier ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 26 — « le binôme doit impérativement se replier »",
       "type": "qcm-unique",
+      "reponse": 1,
       "choix": [
-        "Le terrain commande",
-        "Le matériel commande toujours",
-        "La procédure est identique quelles que soient les circonstances",
-        "Seul le formateur décide"
-      ],
-      "reponse": 0
+        "Le chef continue seul",
+        "Le binôme entier se replie",
+        "Seul le porteur en difficulté sort",
+        "Attendre la fin de charge"
+      ]
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q10",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "La réserve d’air ne doit couvrir que l’aller et la mission, sans anticiper le retour.",
+      "explication": "Le document précise : « Il anticipe aussi son temps de retour ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « Il anticipe aussi son temps de retour »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q11",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "En dessous de quelle pression le RDP décrit-il le déclenchement du sifflet de fin de charge ?",
+      "explication": "Le document précise : « Lorsque la pression dans la bouteille d’ARI descend en dessous de 55 bars ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « Lorsque la pression dans la bouteille d’ARI descend en dessous de 55 bars »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "55 bars",
+        "55 bar",
+        "55"
+      ]
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-q12",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "modere",
+      "enonce": "Le sifflet de fin de charge se déclenche et le manomètre s’éclaire en rouge : que fait le binôme ?",
+      "explication": "Le document précise : « retour systématique et immédiat du binôme au point de pénétration ».",
+      "source": "RDP Engagement en milieu vicié — p. PDF 33 — « retour systématique et immédiat du binôme au point de pénétration »",
+      "type": "qcm-unique",
+      "reponse": 3,
+      "choix": [
+        "Il termine la mission",
+        "Un seul porteur sort",
+        "Il attend sur place sans rendre compte",
+        "Il retourne immédiatement au point de pénétration"
+      ]
     }
   ]
 }

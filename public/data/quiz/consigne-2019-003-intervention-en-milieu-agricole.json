@@ -1,154 +1,217 @@
 {
   "document": "consigne-2019-003-intervention-en-milieu-agricole",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q01",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "facile",
-      "enonce": "Quels produits nécessitent une vigilance particulière en exploitation agricole ?",
-      "explication": "La consigne cite les engrais et les produits phytosanitaires.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "qcm-multiple",
-      "choix": [
-        "Engrais",
-        "Produits phytosanitaires",
-        "Produits cryogéniques",
-        "Matières radioactives"
-      ],
-      "reponses": [
-        0,
-        1
+      "enonce": "Lors de chaque intervention agricole, quelles deux catégories de produits doivent faire l’objet d’une levée de doute systématique ?",
+      "explication": "La consigne indique : « les engrais et les produits phytosanitaires ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 1 — « les engrais et les produits phytosanitaires »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "engrais et produits phytosanitaires",
+        "produits phytosanitaires et engrais"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q02",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "modere",
-      "enonce": "Quel est le risque majorant associé aux engrais selon le document ?",
-      "explication": "Le risque d’explosion du nitrate d’ammonium.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
+      "enonce": "Quel composé d’engrais est associé au risque majorant d’explosion dans la consigne ?",
+      "explication": "La consigne indique : « risque d’explosion du nitrate d’ammonium ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 1 — « risque d’explosion du nitrate d’ammonium »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "explosion du nitrate d’ammonium",
-        "explosion nitrate ammonium"
+        "nitrate d’ammonium",
+        "nitrate d'ammonium"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q03",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
-      "niveau": "facile",
-      "enonce": "Vrai ou faux : chaque intervention doit inclure une levée de doute sur la présence d’engrais ou de produits phytosanitaires.",
-      "explication": "Le document demande une levée de doute systématique.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "En action défensive sur engrais, hors urgence de sauvetage, peut-on pénétrer dans le volume ?",
+      "explication": "La consigne indique : « Pas de pénétration dans le volume sauf urgence ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « Pas de pénétration dans le volume sauf urgence »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 1
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q04",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
-      "niveau": "difficile",
-      "enonce": "Quel périmètre réflexe est indiqué pour le public en action défensive ?",
-      "explication": "Le document indique 100 m pour le public.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "En action défensive sur engrais, quel périmètre réflexe est prévu pour le public ?",
+      "explication": "La consigne indique : « 100m (public) ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « 100m (public) »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
         "100 m",
-        "100 mètres"
+        "100 mètres",
+        "100 metres"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q05",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
-      "niveau": "difficile",
-      "enonce": "Quel périmètre réflexe est indiqué pour les intervenants en action défensive ?",
-      "explication": "Le document indique 50 m pour les intervenants.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "En action défensive sur engrais, quel périmètre réflexe est prévu pour les intervenants ?",
+      "explication": "La consigne indique : « 50m (intervenant) ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « 50m (intervenant) »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
         "50 m",
-        "50 mètres"
+        "50 mètres",
+        "50 metres"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q06",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "modere",
-      "enonce": "Quelle est la conduite lorsque le risque d’explosion est présent ?",
-      "explication": "La conduite est une action défensive.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "qcm-unique",
-      "choix": [
-        "Action défensive",
-        "Action offensive",
-        "Pénétration systématique",
-        "Ventilation sans périmètre"
-      ],
-      "reponse": 0
+      "enonce": "En action défensive sur engrais, l’attaque massive à l’eau se fait-elle avec des moyens fixes ou mobiles ?",
+      "explication": "La consigne indique : « Attaque massive à l’eau avec des moyens fixes ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « Attaque massive à l’eau avec des moyens fixes »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "fixes",
+        "moyens fixes"
+      ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q07",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
-      "niveau": "difficile",
-      "enonce": "Quel débit d’arrosage indique la consigne pour le stockage lors de l’action offensive ?",
-      "explication": "La consigne mentionne 1 000 L/min pour 6 tonnes.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "Quel est l’objectif de l’action offensive à l’eau sur un stock d’engrais ?",
+      "explication": "La consigne indique : « solubiliser le stock d’engrais ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « solubiliser le stock d’engrais »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "1000 L/min/6 tonnes",
-        "1000 L / min / 6 tonnes"
+        "solubiliser le stock",
+        "solubiliser les engrais"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q08",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "modere",
-      "enonce": "Quels types de produits phytosanitaires distingue le document ?",
-      "explication": "Il distingue insecticides/acaricides, fongicides, herbicides et anti-nuisibles.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "qcm-multiple",
-      "choix": [
-        "Insecticides et acaricides",
-        "Fongicides",
-        "Herbicides",
-        "Anti-nuisibles",
-        "Détergents"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
+      "enonce": "Quel débit d’arrosage est donné pour six tonnes d’engrais en action offensive ?",
+      "explication": "La consigne indique : « 1000 L / min / 6 tonnes ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « 1000 L / min / 6 tonnes »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1000 L/min",
+        "1000 litres par minute"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q09",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "modere",
-      "enonce": "Quelles protections sont requises en présence de produits phytosanitaires ?",
-      "explication": "Le document mentionne EPI, protection respiratoire et périmètre de sécurité.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "qcm-multiple",
-      "choix": [
-        "EPI",
-        "Protection respiratoire",
-        "Périmètre de sécurité",
-        "Aucune protection si le produit est solide"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "enonce": "Quel spécialiste propose au COS un zonage adapté aux risques liés aux engrais ?",
+      "explication": "La consigne indique : « Le rôle du RCH3 ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « Le rôle du RCH3 »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "RCH3"
       ]
     },
     {
       "id": "consigne-2019-003-intervention-en-milieu-agricole-q10",
       "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "À quelle famille de produits chimiques appartiennent les phytosanitaires ?",
+      "explication": "La consigne indique : « de la famille des pesticides ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « de la famille des pesticides »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "pesticides"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q11",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "Quel périmètre de sécurité est requis avant d’envisager l’extinction en présence de phytosanitaires ?",
+      "explication": "La consigne indique : « périmètre de sécurité de 100m ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « périmètre de sécurité de 100m »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "100 m",
+        "100 mètres",
+        "100 metres"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q12",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "En présence de phytosanitaires, quelle protection complète les EPI avant extinction ?",
+      "explication": "La consigne indique : « d’une protection respiratoire ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « d’une protection respiratoire »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "protection respiratoire"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q13",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "modere",
+      "enonce": "Outre la toxicité, quel risque environnemental des eaux d’extinction faut-il anticiper sur un feu de phytosanitaires ?",
+      "explication": "La consigne indique : « Le risque de pollution par les eaux d’extinction ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « Le risque de pollution par les eaux d’extinction »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "pollution"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q14",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
       "niveau": "facile",
-      "enonce": "Vrai ou faux : les eaux d’extinction peuvent poser un risque de pollution.",
-      "explication": "Le document demande de prendre en compte le risque de pollution par les eaux d’extinction.",
-      "source": "consigne-2019-003-intervention-en-milieu-agricole",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "À quelle procédure gaz les règles d’intervention en installation de méthanisation sont-elles assimilées ?",
+      "explication": "La consigne indique : « une procédure gaz renf orcée ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 3 — « une procédure gaz renf orcée »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "PGR",
+        "procédure gaz renforcée",
+        "procedure gaz renforcee"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q15",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "facile",
+      "enonce": "Pour un feu de silo bois ou céréales, quelle distance définit la zone d’exclusion en fonction de sa hauteur ?",
+      "explication": "La consigne indique : « 1,5 x la hauteur du silo ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 3 — « 1,5 x la hauteur du silo »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1,5 fois la hauteur",
+        "1.5 fois la hauteur",
+        "1,5 x la hauteur du silo"
+      ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-q16",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "facile",
+      "enonce": "Quel appui spécialisé est à rechercher dans tous les cas en installation de méthanisation ?",
+      "explication": "La consigne indique : « l’appui d’une CMIC et/ou d’un RCH3 sera à rechercher ».",
+      "source": "Consigne 2019-003 – Intervention en milieu agricole — p. PDF 2 — « l’appui d’une CMIC et/ou d’un RCH3 sera à rechercher »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CMIC et/ou RCH3",
+        "CMIC",
+        "RCH3"
+      ]
     }
   ]
 }

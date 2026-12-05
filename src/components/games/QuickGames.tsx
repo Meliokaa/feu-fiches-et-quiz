@@ -2,8 +2,9 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import { useRef } from "react";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
 import { assetUrl } from "@/lib/content";
-import { gameQuery, type QuickGameId } from "@/lib/games/content";
+import { gameQuery, triageCategories, type QuickGameId } from "@/lib/games/content";
 import { buildOptions, shuffle } from "@/lib/games/scoring";
+import { bilanCategoryIndex } from "@/lib/games/bilan";
 import { MediaBox } from "./shared/GameEnd";
 import { OrderGame } from "./shared/OrderGame";
 import { RapidGame, type RapidRound } from "./shared/RapidGame";
@@ -13,7 +14,12 @@ const img = (p?: string) => (p ? (/^https?:/.test(p) ? p : assetUrl(p)) : undefi
 // Cycles through a shuffled deck so items don't repeat until all were seen.
 function useDeck<T>(items: readonly T[]) {
   const deck = useRef<T[]>([]);
-  return () => { if (deck.current.length === 0) deck.current = shuffle(items); return deck.current.pop()!; };
+  return () => {
+    if (deck.current.length === 0) deck.current = shuffle(items);
+    const item = deck.current.pop();
+    if (item === undefined) throw new Error("Le contenu du jeu est vide.");
+    return item;
+  };
 }
 
 function VraiFaux() {
@@ -26,7 +32,7 @@ function Raccord() {
   const { data } = useSuspenseQuery(gameQuery("raccord-mystere"));
   const draw = useDeck(data.materiels);
   const noms = data.materiels.map((m) => m.nom);
-  return <Wrap exemple={data.exemple}><RapidGame game="raccord-mystere" duree={data.duree} columns={1} rules="Une photo s'affiche : identifiez le matériel le plus vite possible. Bonus de série pour les bonnes réponses d'affilée." nextRound={() => { const m = draw(); return { prompt: <MediaBox image={img(m.image)} fallback={`Photo à ajouter (${m.id})`} />, ...buildOptions(m.nom, noms) }; }} /></Wrap>;
+  return <Wrap exemple={data.exemple}><RapidGame game="raccord-mystere" duree={data.duree} columns={1} rules="Photos extraites du GTO Établissements et techniques d’extinction : identifiez le matériel ou le montage photographié. Bonus de série pour les bonnes réponses d’affilée." nextRound={() => { const m = draw(); return { prompt: <MediaBox image={img(m.image)} fallback={`Photo à ajouter (${m.id})`} />, ...buildOptions(m.nom, noms), explication: m.source }; }} /></Wrap>;
 }
 
 function Plaques() {
@@ -45,17 +51,21 @@ function Plaques() {
 function Triage() {
   const { data } = useSuspenseQuery(gameQuery("triage"));
   const draw = useDeck(data.victimes);
-  return <Wrap exemple={data.exemple}><RapidGame game="triage" duree={data.duree} rules="Afflux de victimes : classez chacune en UA (urgence absolue) ou UR (urgence relative) avant la fin du chrono. Bonus de série pour les bonnes réponses d'affilée." nextRound={() => { const v = draw(); return { prompt: v.description, options: ["UA", "UR"], answer: v.categorie === "UA" ? 0 : 1 }; }} /></Wrap>;
+  return <Wrap exemple={data.exemple}><RapidGame game="triage" duree={data.duree} columns={1} rules="Tri secouriste en SMV selon l’annexe 1 de la consigne 2016-11 : blessé grave, blessé léger, indemne ou décès suspecté. Une victime marchante nécessite un tri secondaire. Cas pédagogiques dérivés du logigramme historique, sans inventer de constantes." nextRound={() => { const v = draw(); return { prompt: v.description, options: [...triageCategories], answer: triageCategories.indexOf(v.categorie), explication: v.source }; }} /></Wrap>;
 }
 
 function Bilan() {
   const { data } = useSuspenseQuery(gameQuery("bilan-suap"));
-  return <Wrap exemple={data.exemple}><OrderGame game="bilan-suap" rules={`${data.manches} manches : remettez les étapes du bilan dans l'ordre le plus vite possible, en les touchant ou en les glissant dans la zone. Chaque erreur coûte des points.`} makeRounds={() => Array.from({ length: data.manches }, () => ({ titre: "Bilan (GO SSUAP)", reuse: false, target: data.etapes.map((e) => e.id), palette: shuffle(data.etapes.map((e) => ({ id: e.id, label: `${e.lettre} – ${e.label}` }))) }))} /></Wrap>;
+  const draw = useDeck(data.actions);
+  return <Wrap exemple={data.exemple}><RapidGame game="bilan-suap" duree={data.duree} columns={1} rules={`${data.duree} secondes : classez chaque action dans le bilan correspondant en touchant sa catégorie ou en y glissant l'action. La surveillance et la transmission peuvent intervenir dès l'urgence vitale.`} nextRound={() => {
+    const action = draw();
+    return { prompt: action.label, dragLabel: action.id, options: data.categories.map((c) => c.label), answer: bilanCategoryIndex(data, action), explication: action.source };
+  }} /></Wrap>;
 }
 
 function Etablissement() {
   const { data } = useSuspenseQuery(gameQuery("etablissement-express"));
-  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules="Construisez chaque établissement dans l'ordre, de l'engin jusqu'à la lance, en glissant les pièces dans la zone (ou en les touchant). Contre la montre : chaque erreur coûte des points." makeRounds={() => shuffle(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, reuse: true, target: e.sequence, palette: shuffle(data.pieces) }))} /></Wrap>;
+  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules="Reconstituez le chemin hydraulique, de la prise d’eau à la lance, selon le montage annoncé. Ce n’est pas l’ordre des gestes de déploiement. Chaque erreur coûte des points." makeRounds={() => shuffle(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, source: e.source, reuse: true, target: e.sequence, palette: shuffle(data.pieces) }))} /></Wrap>;
 }
 
 function Wrap({ exemple, children }: { exemple: boolean; children: React.ReactNode }) {

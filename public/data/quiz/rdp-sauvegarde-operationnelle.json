@@ -1,103 +1,173 @@
 {
   "document": "rdp-sauvegarde-operationnelle",
+  "exemple": false,
   "questions": [
     {
       "id": "rdp-sauvegarde-operationnelle-q01",
       "document": "rdp-sauvegarde-operationnelle",
       "niveau": "facile",
-      "enonce": "Quel est le sujet de ce référentiel ?",
-      "explication": "Le titre et la table des matières identifient le sujet comme la sauvegarde opérationnelle.",
-      "source": "RDP sauvegarde opérationnelle",
+      "enonce": "Quel message radio exact annonce une évacuation générale ?",
+      "explication": "Le document précise : « Évacuation, évacuation, évacuation ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 9 — « Évacuation, évacuation, évacuation »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "sauvegarde opérationnelle",
-        "sauvegarde operationnelle"
+        "évacuation évacuation évacuation",
+        "evacuation evacuation evacuation",
+        "Évacuation, évacuation, évacuation"
       ]
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q02",
       "document": "rdp-sauvegarde-operationnelle",
       "niveau": "facile",
-      "enonce": "Quel dispositif est abordé pour le binôme en difficulté ?",
-      "explication": "La table des matières comporte une section sur les situations susceptibles de mettre en jeu la sécurité du binôme.",
-      "source": "RDP sauvegarde opérationnelle",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Qui peut transmettre l’ordre d’évacuation générale ?",
+      "explication": "Le document précise : « par n’importe quel intervenant ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 9 — « par n’importe quel intervenant »",
+      "type": "qcm-unique",
+      "reponse": 2,
+      "choix": [
+        "Seulement le COS",
+        "Seulement le CODIS",
+        "N’importe quel intervenant",
+        "Seulement le contrôleur"
+      ]
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q03",
       "document": "rdp-sauvegarde-operationnelle",
       "niveau": "modere",
-      "enonce": "Le document prévoit-il l’identification des façades ?",
-      "explication": "La table des matières énumère l’identification des façades parmi les éléments du référentiel.",
-      "source": "RDP sauvegarde opérationnelle",
-      "type": "vrai-faux",
-      "reponse": false
+      "enonce": "Quel est le moyen prioritaire de transmission de l’évacuation générale ?",
+      "explication": "Le document précise : « par message radio en priorité ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 9 — « par message radio en priorité »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "radio",
+        "la radio",
+        "message radio",
+        "par radio"
+      ]
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q04",
       "document": "rdp-sauvegarde-operationnelle",
-      "niveau": "modere",
-      "enonce": "Quels itinéraires le référentiel identifie-t-il explicitement ?",
-      "explication": "La table des matières distingue l’itinéraire de repli et l’itinéraire de secours.",
-      "source": "RDP sauvegarde opérationnelle",
-      "type": "qcm-unique",
-      "choix": [
-        "Itinéraire de repli et itinéraire de secours",
-        "Itinéraire d’entrée et itinéraire logistique",
-        "Itinéraire aérien et itinéraire fluvial",
-        "Itinéraire médical et itinéraire de commandement"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Après évacuation générale, quel point rejoindre si aucun regroupement n’a été défini ?",
+      "explication": "Le document précise : « par défaut, leur engin ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 9 — « par défaut, leur engin »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "son engin",
+        "leur engin",
+        "l’engin",
+        "l'engin"
+      ]
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q05",
       "document": "rdp-sauvegarde-operationnelle",
-      "niveau": "difficile",
-      "enonce": "Le référentiel aborde-t-il l’auto-sauvetage ?",
-      "explication": "La table des matières mentionne les éléments favorisant la réussite d’un auto-sauvetage.",
-      "source": "RDP sauvegarde opérationnelle",
+      "niveau": "modere",
+      "enonce": "Après évacuation générale, les contrôleurs font un point exhaustif des binômes engagés et sortis.",
+      "explication": "Le document précise : « Les contrôleurs font un point exhaustif de situation concernant les binômes engagés et sortis ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 9 — « Les contrôleurs font un point exhaustif de situation concernant les binômes engagés et sortis »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q06",
       "document": "rdp-sauvegarde-operationnelle",
-      "niveau": "facile",
-      "enonce": "Quelles étapes figurent dans la table des matières après l’évaluation ?",
-      "explication": "La table des matières enchaîne les rubriques « anticipation », « évaluation » et « dégagement ».",
-      "source": "RDP sauvegarde opérationnelle",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "dégagement",
-        "degagement"
-      ]
+      "niveau": "modere",
+      "enonce": "Après un incident, la stratégie choisie ne doit plus être réévaluée.",
+      "explication": "Le document précise : « doit réévaluer régulièrement la situation et sa stratégie ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 11 — « doit réévaluer régulièrement la situation et sa stratégie »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q07",
       "document": "rdp-sauvegarde-operationnelle",
       "niveau": "modere",
-      "enonce": "Le document traite-t-il de l’évacuation générale ?",
-      "explication": "La table des matières comprend une rubrique consacrée à l’évacuation générale.",
-      "source": "RDP sauvegarde opérationnelle",
+      "enonce": "Avant de franchir un obstacle, quel risque faut-il notamment évaluer au-delà de celui-ci ?",
+      "explication": "Le document précise : « La stabilité de la structure après l’obstacle (trou, plancher instable, etc.) ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 11 — « La stabilité de la structure après l’obstacle (trou, plancher instable, etc.) »",
       "type": "qcm-unique",
+      "reponse": 0,
       "choix": [
-        "L’évolution de la situation",
-        "La couleur des engins",
-        "L’ordre alphabétique des missions",
-        "La date de parution du référentiel"
-      ],
-      "reponse": 0
+        "Un trou ou un plancher instable",
+        "Uniquement la couleur des murs",
+        "Uniquement la météo extérieure",
+        "Le modèle de fourgon"
+      ]
     },
     {
       "id": "rdp-sauvegarde-operationnelle-q08",
       "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "modere",
+      "enonce": "Pour se dégager de fils ou câbles selon la technique décrite, sur quel flanc s’allonger pour préserver le robinet ?",
+      "explication": "Le document précise : « S’allonger sur le flanc gauche (pour préserver le robinet) ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 13 — « S’allonger sur le flanc gauche (pour préserver le robinet) »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "gauche",
+        "flanc gauche",
+        "le flanc gauche"
+      ]
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q09",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "modere",
+      "enonce": "Quel bras est placé au-dessus de la tête pour dégager fils et câbles ?",
+      "explication": "Le document précise : « Placer son bras droit au-dessus de la tête pour dégager les fils et câbles ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 13 — « Placer son bras droit au-dessus de la tête pour dégager les fils et câbles »",
+      "type": "qcm-unique",
+      "reponse": 1,
+      "choix": [
+        "Le bras gauche",
+        "Le bras droit",
+        "Aucun bras",
+        "Les deux bras derrière le dos"
+      ]
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q10",
+      "document": "rdp-sauvegarde-operationnelle",
       "niveau": "difficile",
-      "enonce": "Le document comporte-t-il une section « 3 règles de base » ?",
-      "explication": "La table des matières indique une section « Généralités » comportant « 3 règles de base ».",
-      "source": "RDP sauvegarde opérationnelle",
+      "enonce": "Le retrait du dossard ARI pour franchir un obstacle est une technique de premier choix.",
+      "explication": "Le document précise : « Cette technique ne doit être mise en œuvre qu’en dernier recours ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 15 — « Cette technique ne doit être mise en œuvre qu’en dernier recours »",
       "type": "vrai-faux",
       "reponse": false
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q11",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Lors du retrait du dossard ARI en dernier recours, quel élément respiratoire reste sur le masque ?",
+      "explication": "Le document précise : « Retirer le dossard en conservant la SAD sur le masque ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 15 — « Retirer le dossard en conservant la SAD sur le masque »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "SAD",
+        "la SAD",
+        "soupape à la demande",
+        "la soupape à la demande"
+      ]
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-q12",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Pendant le franchissement avec retrait du dossard, quel contact maintenir ?",
+      "explication": "Le document précise : « Passer l’obstacle, en maintenant toujours une main sur l’ARI ».",
+      "source": "RDP Sauvegarde opérationnelle — p. PDF 15 — « Passer l’obstacle, en maintenant toujours une main sur l’ARI »",
+      "type": "qcm-unique",
+      "reponse": 3,
+      "choix": [
+        "Aucun contact avec l’ARI",
+        "Une main sur le casque uniquement",
+        "Les deux mains sur l’obstacle",
+        "Toujours une main sur l’ARI"
+      ]
     }
   ]
 }

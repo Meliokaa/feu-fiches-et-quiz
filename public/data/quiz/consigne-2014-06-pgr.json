@@ -1,111 +1,40 @@
 {
   "document": "consigne-2014-06-pgr",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2014-06-pgr-q01",
       "document": "consigne-2014-06-pgr",
-      "niveau": "facile",
-      "enonce": "Quel est l’objectif général de la PGR ?",
-      "explication": "La consigne vise notamment la maîtrise du risque, le maintien du dialogue et l’amélioration des procédures.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "qcm-unique",
-      "choix": [
-        "Garantir la maîtrise des risques et coordonner les acteurs",
-        "Remplacer les opérateurs de réseau",
-        "Éviter tout retour d’expérience",
-        "Supprimer l’intervention des forces de l’ordre"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Quelle procédure est désignée par le sigle PGR pour une fuite sur réseau de gaz naturel ?",
+      "explication": "La consigne indique : « La procédure gaz renforcée ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 2 — « La procédure gaz renforcée »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "procédure gaz renforcée",
+        "procedure gaz renforcee"
+      ]
     },
     {
       "id": "consigne-2014-06-pgr-q02",
       "document": "consigne-2014-06-pgr",
       "niveau": "facile",
-      "enonce": "Le gaz naturel est-il plus léger ou plus lourd que l’air ?",
-      "explication": "Le texte indique une densité égale à 0,6 et précise que le gaz naturel est plus léger que l’air.",
-      "source": "Consigne PGR – fuite de gaz",
+      "enonce": "Quelle procédure est désignée par le sigle PGC pour une fuite sur réseau de gaz naturel ?",
+      "explication": "La consigne indique : « La procédure gaz classique ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « La procédure gaz classique »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "plus léger",
-        "plus leger",
-        "léger",
-        "leger"
+        "procédure gaz classique",
+        "procedure gaz classique"
       ]
     },
     {
       "id": "consigne-2014-06-pgr-q03",
       "document": "consigne-2014-06-pgr",
-      "niveau": "modere",
-      "enonce": "Quel est le domaine d’explosibilité du gaz naturel dans l’air selon la consigne ?",
-      "explication": "La consigne donne une LIE de 5 % et une LSE de 15 %.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "qcm-unique",
-      "choix": [
-        "De 5 % à 15 %",
-        "De 0 % à 5 %",
-        "De 15 % à 20 %",
-        "De 20 % à 50 %"
-      ],
-      "reponse": 0
-    },
-    {
-      "id": "consigne-2014-06-pgr-q04",
-      "document": "consigne-2014-06-pgr",
-      "niveau": "modere",
-      "enonce": "Que mesure un explosimètre ?",
-      "explication": "Le document explique qu’il ne mesure pas directement une concentration, mais un pourcentage par rapport à la LIE.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "vrai-faux",
-      "reponse": false
-    },
-    {
-      "id": "consigne-2014-06-pgr-q05",
-      "document": "consigne-2014-06-pgr",
-      "niveau": "difficile",
-      "enonce": "Quelles sont les deux alarmes de l’explosimètre citées ?",
-      "explication": "Le texte mentionne deux alarmes, à 10 % et 30 % de la LIE.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "qcm-multiple",
-      "choix": [
-        "10 % de la LIE",
-        "20 % de la LIE",
-        "30 % de la LIE",
-        "50 % de la LIE"
-      ],
-      "reponses": [
-        0,
-        2
-      ]
-    },
-    {
-      "id": "consigne-2014-06-pgr-q06",
-      "document": "consigne-2014-06-pgr",
       "niveau": "facile",
-      "enonce": "Quelles catégories de scénario de fuite sont recensées ?",
-      "explication": "La section sur les scénarios énumère ces quatre configurations.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "qcm-multiple",
-      "choix": [
-        "Fuite fermée",
-        "Fuite ouverte",
-        "Fuite dans un bâtiment",
-        "Fuite enflammée",
-        "Fuite sous-marine"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "id": "consigne-2014-06-pgr-q07",
-      "document": "consigne-2014-06-pgr",
-      "niveau": "modere",
-      "enonce": "Quelle est la composition principale du gaz naturel indiquée ?",
-      "explication": "La consigne indique que le gaz naturel est majoritairement composé de méthane (CH4).",
-      "source": "Consigne PGR – fuite de gaz",
+      "enonce": "Quel gaz constitue majoritairement le gaz naturel distribué ?",
+      "explication": "La consigne indique : « majoritairement composé de méthane ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 3 — « majoritairement composé de méthane »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
         "méthane",
@@ -114,14 +43,163 @@
       ]
     },
     {
+      "id": "consigne-2014-06-pgr-q04",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Une fuite de gaz avec échappement à l’air libre est-elle appelée ouverte ou fermée ?",
+      "explication": "La consigne indique : « Fuite ouverte : fuite de gaz avec échappement à l’air libre ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « Fuite ouverte : fuite de gaz avec échappement à l’air libre »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "ouverte",
+        "fuite ouverte"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q05",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Si une fuite de gaz persiste, la probabilité d’explosion diminue-t-elle avec le temps ?",
+      "explication": "La consigne indique : « la probabilité d’une explosion augmente avec le temps ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « la probabilité d’une explosion augmente avec le temps »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-06-pgr-q06",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Quel effet de l’explosion de gaz provoque les lésions de blast en milieu clos ?",
+      "explication": "La consigne indique : « Effet de surpression ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « Effet de surpression »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "surpression",
+        "effet de surpression"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q07",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "Après une explosion, peut-il subsister des poches de gaz résiduel ?",
+      "explication": "La consigne indique : « Des poches de gaz résiduel peuvent persister ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « Des poches de gaz résiduel peuvent persister »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
+    },
+    {
       "id": "consigne-2014-06-pgr-q08",
       "document": "consigne-2014-06-pgr",
-      "niveau": "difficile",
-      "enonce": "Pour quelle raison la probabilité d’explosion augmente-t-elle si la fuite persiste ?",
-      "explication": "Le document indique explicitement que la probabilité d’explosion augmente avec le temps si la fuite persiste.",
-      "source": "Consigne PGR – fuite de gaz",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "facile",
+      "enonce": "Quelle procédure gaz représente la majorité des missions SP liées au gaz selon cette consigne ?",
+      "explication": "La consigne indique : « Ces interventions représentent la majorité des missions ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « Ces interventions représentent la majorité des missions »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "PGC",
+        "procédure gaz classique",
+        "procedure gaz classique"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q09",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "facile",
+      "enonce": "La PGC comprend-elle l’intervention de l’opérateur du réseau de gaz ?",
+      "explication": "La consigne indique : « L’intervention de l’opérateur du réseau de gaz ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 4 — « L’intervention de l’opérateur du réseau de gaz »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-06-pgr-q10",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Quel opérateur lance la coupure du réseau dès l’alerte dans le cadre de la PGR ?",
+      "explication": "La consigne indique : « La procédure de coupure du réseau par GRDF ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « La procédure de coupure du réseau par GRDF »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "GRDF"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q11",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Après chaque intervention déclarée PGR, qui remplit la fiche de retour d’expérience ?",
+      "explication": "La consigne indique : « le COS remplit et transmet ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « le COS remplit et transmet »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "COS"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q12",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "À quel groupement le COS transmet-il la fiche de retour d’expérience PGR ?",
+      "explication": "La consigne indique : « au GOPS ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « au GOPS »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "GOPS"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q13",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Une fuite fermée sur voie publique sans échappement à l’air libre relève-t-elle de la PGC ou de la PGR ?",
+      "explication": "La consigne indique : « Fuite fermée sur voie publique sans échappement à l’air libre ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « Fuite fermée sur voie publique sans échappement à l’air libre »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "PGR",
+        "procédure gaz renforcée",
+        "procedure gaz renforcee"
+      ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-q14",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Une fuite enflammée sur un coffret en façade déclenche-t-elle la PGR ?",
+      "explication": "La consigne indique : « Fuite de gaz enflammée sur coffret situé en façade ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « Fuite de gaz enflammée sur coffret situé en façade »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2014-06-pgr-q15",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "modere",
+      "enonce": "Quel type de réunion avec les opérateurs gaz est alimenté par les fiches de retour d’expérience PGR ?",
+      "explication": "La consigne indique : « le bilan annuel ».",
+      "source": "Consigne 2014-06 – PGR — p. PDF 5 — « le bilan annuel »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "bilan annuel",
+        "le bilan annuel"
+      ]
     }
   ]
 }

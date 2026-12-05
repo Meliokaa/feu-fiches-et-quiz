@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, CheckCircle2, Radio } from "lucide-react";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
+import { Button } from "@/components/ui/button";
 import { Leaderboard } from "@/components/games/Leaderboard";
 import type { ProgressionContent } from "@/lib/progression/content";
 import { computeScore, createSim, generateMap, startRecon, step, talk, victimHint, type Hand, type Sim } from "@/lib/progression/engine";
@@ -75,7 +76,8 @@ function Brief({ content, map, hand, setHand, onNext }: { content: ProgressionCo
     const c = ref.current; if (!c) return;
     const W = c.clientWidth, dpr = window.devicePixelRatio || 1;
     c.width = W * dpr; c.height = (W * map.h / map.w) * dpr;
-    const ctx = c.getContext("2d")!; ctx.scale(dpr, dpr); drawPlan(ctx, map, W);
+    const ctx = c.getContext("2d"); if (!ctx) return;
+    ctx.scale(dpr, dpr); drawPlan(ctx, map, W);
   }, [map]);
   return (
     <div className="space-y-4">
@@ -148,14 +150,15 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
   const endRef = useRef(onEnd); endRef.current = onEnd;
 
   useEffect(() => {
-    const c = canvas.current!; const ctx = c.getContext("2d")!;
+    const c = canvas.current; if (!c) return;
+    const ctx = c.getContext("2d"); if (!ctx) return;
     let raf = 0, last = performance.now(), lastHud = 0;
     const loop = (now: number) => {
       const dt = (now - last) / 1000; last = now;
       const s = sim.current;
       step(s, input.current, dt);
       const dpr = window.devicePixelRatio || 1, W = c.clientWidth, H = c.clientHeight;
-      if (c.width !== W * dpr) { c.width = W * dpr; c.height = H * dpr; }
+      if (c.width !== Math.round(W * dpr) || c.height !== Math.round(H * dpr)) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       drawScene(ctx, s, W, H, now / 1000);
       if (now - lastHud > 100) {
@@ -221,8 +224,8 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
           {pad(3, ArrowLeft, "Gauche")}{pad(2, ArrowDown, "Bas")}{pad(1, ArrowRight, "Droite")}
         </div>
         <div className="grid gap-2 text-sm font-semibold">
-          <button disabled={hud.talkCd > 0} onClick={() => talk(sim.current)} className="rounded-lg border py-2.5 disabled:opacity-50">Parler au coéquipier</button>
-          <button disabled={hud.recon} onClick={() => startRecon(sim.current)} className="rounded-lg border py-2.5 disabled:opacity-50">Reco en cercle</button>
+          <Button variant="outline" disabled={hud.talkCd > 0} onClick={() => talk(sim.current)} className="h-auto min-h-11 whitespace-normal py-2.5">{hud.talkCd > 0 ? `Échange dans ${Math.ceil(hud.talkCd)} s` : "Parler au coéquipier"}</Button>
+          <Button variant="outline" disabled={hud.recon} onClick={() => startRecon(sim.current)} className="h-auto min-h-11 whitespace-normal py-2.5">Reco en cercle</Button>
         </div>
       </div>
       <p className="hidden shrink-0 text-xs text-muted-foreground sm:block">Clavier : flèches ou ZQSD, T = parler, C = reco en cercle. Parler et la reco consomment de l'air ; la reco ajoute du stress. S'arrêter contre la paroi calme le stress ; chaque échange rassure un peu moins.</p>

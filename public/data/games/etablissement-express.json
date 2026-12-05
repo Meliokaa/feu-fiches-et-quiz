@@ -1,43 +1,103 @@
 {
-  "exemple": true,
+  "exemple": false,
   "pieces": [
     {
-      "id": "piece-a",
-      "label": "Pièce exemple A"
+      "id": "engin",
+      "label": "Engin-pompe"
     },
     {
-      "id": "piece-b",
-      "label": "Pièce exemple B"
+      "id": "semi-rigides",
+      "label": "Tuyaux semi-rigides Ø25/33 (LDT)"
     },
     {
-      "id": "piece-c",
-      "label": "Pièce exemple C"
+      "id": "lance-ldt",
+      "label": "Lance du dévidoir tournant"
     },
     {
-      "id": "piece-d",
-      "label": "Pièce exemple D"
+      "id": "ligne-70",
+      "label": "Ligne de tuyaux Ø70"
+    },
+    {
+      "id": "division-alimentation",
+      "label": "Division d’alimentation mixte 65-65/2×40"
+    },
+    {
+      "id": "souples-45",
+      "label": "Ligne de tuyaux souples Ø45"
+    },
+    {
+      "id": "lance-ldv",
+      "label": "LDV de la ligne d’attaque"
+    },
+    {
+      "id": "division-attaque",
+      "label": "Division d’attaque généralement 65/2×40"
+    },
+    {
+      "id": "colonne",
+      "label": "Colonne sèche ou humide"
+    },
+    {
+      "id": "ligne-70-prolongation",
+      "label": "Prolongation en tuyaux Ø70"
     }
   ],
   "etablissements": [
     {
-      "nom": "Établissement exemple 1 (à remplacer)",
-      "type": "LDV",
-      "sequence": [
-        "piece-a",
-        "piece-b",
-        "piece-d"
-      ]
-    },
-    {
-      "nom": "Établissement exemple 2 (à remplacer)",
+      "nom": "LDT sur engin",
       "type": "LDT",
       "sequence": [
-        "piece-a",
-        "piece-b",
-        "piece-c",
-        "piece-b",
-        "piece-d"
-      ]
+        "engin",
+        "semi-rigides",
+        "lance-ldt"
+      ],
+      "source": "GTO Établissements et techniques d’extinction, p. 51, 55, 56, 57 — ordre hydraulique du schéma."
+    },
+    {
+      "nom": "Ligne d’attaque directement sur engin",
+      "type": "LDV",
+      "sequence": [
+        "engin",
+        "souples-45",
+        "lance-ldv"
+      ],
+      "source": "GTO Établissements et techniques d’extinction, p. 50, 63, 65 — ordre hydraulique du schéma."
+    },
+    {
+      "nom": "Ligne d’attaque sur division d’alimentation",
+      "type": "LDV",
+      "sequence": [
+        "engin",
+        "ligne-70",
+        "division-alimentation",
+        "souples-45",
+        "lance-ldv"
+      ],
+      "source": "GTO Établissements et techniques d’extinction, p. 51, 61, 65 — ordre hydraulique du schéma."
+    },
+    {
+      "nom": "Ligne d’attaque sur division d’attaque",
+      "type": "LDV",
+      "sequence": [
+        "engin",
+        "ligne-70",
+        "division-alimentation",
+        "ligne-70-prolongation",
+        "division-attaque",
+        "souples-45",
+        "lance-ldv"
+      ],
+      "source": "GTO Établissements et techniques d’extinction, p. 51, 61, 66 — ordre hydraulique du schéma."
+    },
+    {
+      "nom": "Ligne d’attaque sur colonne",
+      "type": "LDV",
+      "sequence": [
+        "colonne",
+        "souples-45",
+        "lance-ldv"
+      ],
+      "source": "GTO Établissements et techniques d’extinction, p. 65, 66 — ordre hydraulique du schéma."
     }
   ]
 }

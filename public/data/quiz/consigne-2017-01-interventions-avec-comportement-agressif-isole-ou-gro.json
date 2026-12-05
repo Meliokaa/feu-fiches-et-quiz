@@ -1,123 +1,212 @@
 {
   "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q01",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
       "niveau": "facile",
-      "enonce": "Quel principe d’évaluation s’applique à chaque acteur ?",
-      "explication": "La consigne pose ce principe comme base afin d’anticiper ou d’adapter les moyens et mesures.",
-      "source": "Consigne comportement agressif – intervention",
+      "enonce": "Quel cadre déclare les niveaux 1 et 2 d’intervention en contexte agressif, en concertation avec les partenaires ?",
+      "explication": "La consigne indique : « déclarés par le chef de colonne CODIS ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 1 — « déclarés par le chef de colonne CODIS »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "évaluation permanente",
-        "evaluation permanente",
-        "évaluer en permanence"
+        "chef de colonne CODIS"
       ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q02",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
       "niveau": "facile",
-      "enonce": "Sous quelle condition l’intervention des secours peut-elle se dérouler ?",
-      "explication": "La consigne conditionne le déroulement de l’intervention à la sécurité de tous les acteurs.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Quel niveau dégradé correspond à des interventions multiples découlant de violences dans un même secteur ou plusieurs sites ?",
+      "explication": "La consigne indique : « Niveau 2 : Interventions multiples ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 1 — « Niveau 2 : Interventions multiples »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "niveau 2",
+        "2"
+      ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q03",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
-      "niveau": "modere",
-      "enonce": "Qu’est-il demandé aux moyens de niveau 1 avant leur engagement ?",
-      "explication": "C’est l’organisation prévue par le document pour le niveau 1.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "qcm-unique",
-      "choix": [
-        "Sous la protection et en coordination avec les forces de l’ordre",
-        "D’intervenir seuls avant les forces de l’ordre",
-        "D’éviter le point de regroupement",
-        "D’attendre systématiquement le niveau 2"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Quel niveau dégradé correspond à un contexte hostile pré-identifié avec signes d’agressivité ?",
+      "explication": "La consigne indique : « Niveau 1 : Interventions dans un contexte hostile ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 1 — « Niveau 1 : Interventions dans un contexte hostile »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "niveau 1",
+        "1"
+      ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q04",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
-      "niveau": "modere",
-      "enonce": "Que doit faire l’équipage pendant le transit ?",
-      "explication": "La consigne énumère ces actions pendant le transit.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "qcm-multiple",
-      "choix": [
-        "Rechercher des informations sur le contexte",
-        "Rejoindre le point de regroupement défini",
-        "S’engager dans une impasse",
-        "Se séparer pour reconnaître"
-      ],
-      "reponses": [
-        0,
-        1
+      "niveau": "facile",
+      "enonce": "Au niveau 1, sous la protection de quels services les moyens SDIS interviennent-ils ?",
+      "explication": "La consigne indique : « sous la protection et en coordination avec les forces d e l'ordre ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 2 — « sous la protection et en coordination avec les forces d e l'ordre »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "forces de l’ordre",
+        "forces de l'ordre",
+        "police et gendarmerie"
       ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q05",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
-      "niveau": "difficile",
-      "enonce": "Citez trois éléments de sécurité/positionnement recherchés à l’arrivée.",
-      "explication": "Le document demande de rechercher le meilleur positionnement au regard de ces critères.",
-      "source": "Consigne comportement agressif – intervention",
+      "niveau": "facile",
+      "enonce": "Quel lieu de regroupement doit être défini avant l’engagement au niveau 1 ?",
+      "explication": "La consigne indique : « Un Centre de Regroupement des Moyens sera défini ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 2 — « Un Centre de Regroupement des Moyens sera défini »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "accessibilité, éclairage, échappatoire",
-        "accessibilité",
-        "éclairage",
-        "échappatoire"
+        "CRM",
+        "centre de regroupement des moyens"
       ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q06",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
-      "niveau": "modere",
-      "enonce": "Le message d’ambiance à l’arrivée est-il obligatoire ?",
-      "explication": "La consigne indique qu’il faut obligatoirement passer un message d’ambiance.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "facile",
+      "enonce": "En transit vers une intervention hostile, le passage par le point de regroupement défini est-il obligatoire ?",
+      "explication": "La consigne indique : « se rendre obligatoirement au point de regroupement défini ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « se rendre obligatoirement au point de regroupement défini »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q07",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
-      "niveau": "difficile",
-      "enonce": "Quelle action relève du CTA-CODIS en cas de contexte sensible ?",
-      "explication": "La consigne attribue ces actions au CTA et précise la validation du chef de colonne CODIS pour les niveaux 1 ou 2.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "qcm-unique",
-      "choix": [
-        "Recouper avec le CIC/CORG et engager après validation",
-        "Engager automatiquement tous les moyens disponibles",
-        "Ne pas informer les autres acteurs",
-        "Laisser l’équipage choisir seul le niveau"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "À l’arrivée en contexte agressif, quel message est obligatoire ?",
+      "explication": "La consigne indique : « Passer obligatoirement un message d’ambiance ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « Passer obligatoirement un message d’ambiance »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "message d’ambiance",
+        "message d'ambiance"
+      ]
     },
     {
       "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q08",
       "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
       "niveau": "facile",
-      "enonce": "Quel comportement est demandé aux personnels ?",
-      "explication": "Le document demande un comportement calme et l’évitement de toute provocation.",
-      "source": "Consigne comportement agressif – intervention",
-      "type": "qcm-multiple",
+      "enonce": "Quel signal sonore est donné comme exemple de code de repli opérationnel ?",
+      "explication": "La consigne indique : « mise en route des 2-tons en continu ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « mise en route des 2-tons en continu »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "deux-tons en continu",
+        "2-tons en continu"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q09",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Avant toute action en contexte agressif, quelle analyse faut-il mener ?",
+      "explication": "La consigne indique : « Faire une analyse bénéfices/risques ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « Faire une analyse bénéfices/risques »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "bénéfices/risques",
+        "benefices/risques",
+        "analyse bénéfices risques",
+        "analyse benefices risques"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q10",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "L’engagement isolé d’un intervenant est-il autorisé pendant ces missions en contexte agressif ?",
+      "explication": "La consigne indique : « Bannir toute intervention ou engagement isolé ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « Bannir toute intervention ou engagement isolé »",
+      "type": "qcm-unique",
       "choix": [
-        "Conserver un comportement calme",
-        "Éviter toute provocation",
-        "S’isoler pour agir plus vite",
-        "Provoquer une réaction pour clarifier la situation"
+        "Oui",
+        "Non"
       ],
-      "reponses": [
-        0,
-        1
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q11",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Sur quelle liaison radio les échanges avec les autres services doivent-ils être réalisés ?",
+      "explication": "La consigne indique : « sur la DIR90 ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « sur la DIR90 »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "DIR90",
+        "DIR 90"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q12",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "En contexte agressif, qui gère les moyens SP sur le terrain ?",
+      "explication": "La consigne indique : « Chef de groupe : Gère les moyens sapeurs pompiers sur le terrain ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « Chef de groupe : Gère les moyens sapeurs pompiers sur le terrain »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef de groupe"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q13",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "modere",
+      "enonce": "En contexte agressif, qui assure l’interface avec les forces de l’ordre en salle de régulation ?",
+      "explication": "La consigne indique : « Chef de Colonne de renfort : Assure l’interface ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 3 — « Chef de Colonne de renfort : Assure l’interface »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef de colonne de renfort"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q14",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Quelle tenue est prévue quelle que soit la nature de l’intervention dans le cadre de cette consigne ?",
+      "explication": "La consigne indique : « revêti r leur tenue de feu ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 4 — « revêti r leur tenue de feu »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "tenue de feu"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q15",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Qui peut ordonner l’allègement de la tenue de feu après analyse des risques ?",
+      "explication": "La consigne indique : « allégée sur ordre du COS ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 4 — « allégée sur ordre du COS »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "COS"
+      ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-q16",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "facile",
+      "enonce": "Après une intervention en contexte agressif, quel soutien doit être contacté ?",
+      "explication": "La consigne indique : « Contact avec le soutien psychologique ».",
+      "source": "Consigne 2017-01 – Interventions avec comportement agressif isole ou groupe (Violences Urbaines) — p. PDF 4 — « Contact avec le soutien psychologique »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "soutien psychologique"
       ]
     }
   ]

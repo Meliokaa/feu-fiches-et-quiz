@@ -1,129 +1,156 @@
 {
   "document": "gdo-operations-milieu-routier-2025",
+  "exemple": false,
   "questions": [
     {
       "id": "gdo-operations-milieu-routier-2025-q01",
       "document": "gdo-operations-milieu-routier-2025",
       "niveau": "facile",
-      "enonce": "Quel est l’objet du guide ?",
-      "explication": "Le titre du document précise son champ : opérations de secours en milieu routier.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "opérations de secours en milieu routier",
-        "milieu routier"
-      ]
+      "enonce": "Sur le domaine routier, les EPI haute-visibilité complètent les autres EPI.",
+      "explication": "Vrai. Le texte indique : « le port d’EPI haute-visibilité en complément des autres EPI ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « le port d’EPI haute-visibilité en complément des autres EPI »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-milieu-routier-2025-q02",
       "document": "gdo-operations-milieu-routier-2025",
       "niveau": "facile",
-      "enonce": "Le guide est-il destiné à aider les primo-intervenants à comprendre l’environnement routier ?",
-      "explication": "La préface indique qu’il présente le milieu routier et ses risques pour une meilleure compréhension par les premiers intervenants.",
-      "source": "GDO opérations de secours en milieu routier 2025",
+      "enonce": "Avant de descendre de l’engin, il faut vérifier que la circulation le permet.",
+      "explication": "Vrai. Le texte indique : « Avant de descendre de l'engin, il convient de s'assurer que la circulation le permette ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « Avant de descendre de l'engin, il convient de s'assurer que la circulation le permette »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "gdo-operations-milieu-routier-2025-q03",
       "document": "gdo-operations-milieu-routier-2025",
-      "niveau": "modere",
-      "enonce": "Quels types d’événements routiers sont cités dans la préface ?",
-      "explication": "La préface cite ces situations et souligne leurs effets sur l’environnement.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "qcm-multiple",
-      "choix": [
-        "Accidents de circulation",
-        "Incendies",
-        "Autres sinistres",
-        "Interventions exclusivement médicales"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
-      ]
+      "niveau": "facile",
+      "enonce": "Il faut privilégier, lorsque c’est possible, une sortie du véhicule du côté opposé à la circulation.",
+      "explication": "Vrai. Le texte indique : « sortir du véhicule du côté opposé à la circulation. ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 112 — « sortir du véhicule du côté opposé à la circulation. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-milieu-routier-2025-q04",
       "document": "gdo-operations-milieu-routier-2025",
       "niveau": "modere",
-      "enonce": "Quelle caractéristique opérationnelle est mise en avant dans la préface ?",
-      "explication": "Le document demande de prendre en compte l’événement et ses effets sur l’environnement.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "qcm-unique",
-      "choix": [
-        "Considérer l’environnement global",
-        "Se limiter au véhicule accidenté",
-        "Ignorer les effets induits",
-        "Ne considérer que les victimes"
-      ],
-      "reponse": 0
+      "enonce": "Avant désincarcération, les équipements tels que les airbags et les renforts doivent être identifiés et localisés.",
+      "explication": "Vrai. Le texte indique : « en identifiant et en localisant ces équipements, avant toute opération de désincarcération ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 15 — « en identifiant et en localisant ces équipements, avant toute opération de désincarcération »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-milieu-routier-2025-q05",
       "document": "gdo-operations-milieu-routier-2025",
-      "niveau": "difficile",
-      "enonce": "Quels exemples de nouvelles énergies du véhicule sont explicitement nommés ?",
-      "explication": "La préface évoque les évolutions technologiques et le verdissement des flottes, notamment batteries lithium et hydrogène.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "qcm-multiple",
-      "choix": [
-        "Batterie lithium",
-        "Hydrogène",
-        "Charbon",
-        "Vapeur"
-      ],
-      "reponses": [
-        0,
-        1
-      ]
-    },
-    {
-      "id": "gdo-operations-milieu-routier-2025-q06",
-      "document": "gdo-operations-milieu-routier-2025",
       "niveau": "facile",
-      "enonce": "Le guide couvre-t-il uniquement les accidents de circulation ?",
-      "explication": "La préface comprend aussi la lutte contre un incendie ou tout autre sinistre en environnement routier.",
-      "source": "GDO opérations de secours en milieu routier 2025",
+      "enonce": "Le zonage routier peut être défini sans tenir compte de la visibilité.",
+      "explication": "Faux. Le texte indique : « de la visibilité liée aux facteurs géométriques de la route ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 113 — « de la visibilité liée aux facteurs géométriques de la route »",
       "type": "vrai-faux",
       "reponse": false
     },
     {
-      "id": "gdo-operations-milieu-routier-2025-q07",
+      "id": "gdo-operations-milieu-routier-2025-q06",
       "document": "gdo-operations-milieu-routier-2025",
       "niveau": "modere",
-      "enonce": "Quelles installations de recharge sont traitées dans la structure du guide ?",
-      "explication": "La table des matières recense les installations de recharge en ces quatre énergies.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "qcm-multiple",
-      "choix": [
-        "Électricité",
-        "Hydrogène",
-        "Gaz naturel",
-        "GNL",
-        "Bois"
-      ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "enonce": "La signalisation temporaire d’urgence du SIS doit être remplacée rapidement par celle du concessionnaire ou du gestionnaire.",
+      "explication": "Vrai. Le texte indique : « doit être remplacée, dans son intégralité et dans les plus brefs délais ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « doit être remplacée, dans son intégralité et dans les plus brefs délais »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q07",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "facile",
+      "enonce": "La zone d’approche sert à avertir les usagers qu’ils arrivent sur une zone dangereuse.",
+      "explication": "Vrai. Le texte indique : « Son objectif est d'avertir les usagers de la route qu'ils arrivent sur une zone de danger ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « Son objectif est d'avertir les usagers de la route qu'ils arrivent sur une zone de danger »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gdo-operations-milieu-routier-2025-q08",
       "document": "gdo-operations-milieu-routier-2025",
-      "niveau": "difficile",
-      "enonce": "Quelle édition et quelle année figurent sur la couverture ?",
-      "explication": "La couverture mentionne DSP/SDDRH/BDFE, juillet 2025 et 1ère édition.",
-      "source": "GDO opérations de secours en milieu routier 2025",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "première édition, juillet 2025",
-        "1ère édition juillet 2025",
-        "juillet 2025"
-      ]
+      "niveau": "modere",
+      "enonce": "La zone tampon se situe entre la zone d’approche et la zone de travail.",
+      "explication": "Vrai. Le texte indique : « située après la zone d'approche et en amont de la zone de travail ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 114 — « située après la zone d'approche et en amont de la zone de travail »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q09",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "La zone de stationnement se situe après la zone de travail.",
+      "explication": "Vrai. Le texte indique : « Située après la zone de travail ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 115 — « Située après la zone de travail »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q10",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "facile",
+      "enonce": "Le retrait de la signalisation se fait dans le même sens que sa pose.",
+      "explication": "Faux. Le texte indique : « Le retrait du matériel de signalisation se fait dans le sens inverse de sa pose ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 116 — « Le retrait du matériel de signalisation se fait dans le sens inverse de sa pose »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q11",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Un véhicule susceptible de glisser ou de basculer doit faire l’objet d’un arrimage.",
+      "explication": "Vrai. Le texte indique : « celui-ci devra obligatoirement faire l’objet d’un arrimage. ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « celui-ci devra obligatoirement faire l’objet d’un arrimage. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q12",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Un lampadaire est un point fixe d’arrimage recommandé.",
+      "explication": "Faux. Le texte indique : « Les lampadaires sont à proscrire car ils présentent une faible résistance ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « Les lampadaires sont à proscrire car ils présentent une faible résistance »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q13",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Un engin utilisé comme point fixe d’arrimage doit être calé.",
+      "explication": "Vrai. Le texte indique : « à condition que ces derniers soient calés. ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « à condition que ces derniers soient calés. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q14",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "La stabilisation du véhicule doit être surveillée pendant toute l’intervention.",
+      "explication": "Vrai. Le texte indique : « Elle est complétée et surveillée tout au long de l’intervention. ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 118 — « Elle est complétée et surveillée tout au long de l’intervention. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-q15",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "modere",
+      "enonce": "Le dégarnissage aide à repérer les zones de découpe et les dangers, notamment les câbles HT.",
+      "explication": "Vrai. Le texte indique : « les zones de danger (câble HT, générateurs de gaz). ».",
+      "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 119 — « les zones de danger (câble HT, générateurs de gaz). »",
+      "type": "vrai-faux",
+      "reponse": true
     }
   ]
 }

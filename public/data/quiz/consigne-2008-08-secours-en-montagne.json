@@ -1,0 +1,223 @@
+{
+  "document": "consigne-2008-08-secours-en-montagne",
+  "exemple": false,
+  "questions": [
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q01",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quel centre régule la médicalisation d’un secours en montagne ?",
+      "explication": "La consigne indique : « en régulation avec le centre 15 ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 1 — « en régulation avec le centre 15 »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "centre 15",
+        "SAMU"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q02",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quel est l’effectif minimal de l’EPIM selon la consigne 2008-8 ?",
+      "explication": "La consigne indique : « 1 binôme minimum ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 1 — « 1 binôme minimum »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "un binôme",
+        "un binome",
+        "1 binôme",
+        "1 binome",
+        "2 personnes",
+        "binôme",
+        "binome"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q03",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quel brancard figure dans l’équipement de l’EPIM ?",
+      "explication": "La consigne indique : « 1 perche Pyguillem ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 1 — « 1 perche Pyguillem »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "perche Pyguillem",
+        "Pyguillem"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q04",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Combien d’équipiers accompagnent le chef d’unité dans une équipe GMSP ?",
+      "explication": "La consigne indique : « 1 Chef Unité et 2 Equipiers ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 1 — « 1 Chef Unité et 2 Equipiers »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "2",
+        "deux"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q05",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une opération simple, quel véhicule sanitaire est déclenché ?",
+      "explication": "La consigne indique : « 1 VSAV ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « 1 VSAV »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "VSAV",
+        "1 VSAV"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q06",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une opération simple, quel véhicule de liaison hors route est déclenché ?",
+      "explication": "La consigne indique : « VLHR ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « VLHR »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "VLHR"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q07",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une opération simple, quel cadre de commandement est déclenché ?",
+      "explication": "La consigne indique : « Chef de Groupe ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « Chef de Groupe »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef de groupe"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q08",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quelle durée de marche non technique caractérise une victime proche d’une route dans une opération simple ?",
+      "explication": "La consigne indique : « 10 à 15 minutes ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « 10 à 15 minutes »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "10 à 15 minutes",
+        "10 a 15 minutes",
+        "10-15 min"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q09",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "En opération simple, si des techniques montagne deviennent nécessaires, via quel centre le COS demande-t-il le renfort spécialisé ?",
+      "explication": "La consigne indique : « le COS demandera via le CODIS ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « le COS demandera via le CODIS »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CODIS"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q10",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "En Tarentaise/Maurienne, comment transfère-t-on l’appel nécessitant des techniques montagne à la permanence PGHM/CRS ?",
+      "explication": "La consigne indique : « L’appel est transféré par conférence ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « L’appel est transféré par conférence »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "par conférence",
+        "par conference",
+        "conférence",
+        "conference"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q11",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "En Tarentaise/Maurienne, dans quel outil l’opérateur renseigne-t-il les moyens montagne engagés ?",
+      "explication": "La consigne indique : « renseignera les données sur ARTEMIS ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « renseignera les données sur ARTEMIS »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "ARTEMIS"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q12",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Avant un engagement GMSP en carence ou renfort PGHM/CRS, avec qui une conférence est-elle prévue ?",
+      "explication": "La consigne indique : « une conférence avec le référent GMSP ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « une conférence avec le référent GMSP »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "référent GMSP",
+        "referent GMSP"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q13",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Dans le secteur Chambéry/Aix, en cas d’inaccessibilité de la victime, quel vecteur recherche-t-on ?",
+      "explication": "La consigne indique : « le recours à un moyen héliporté sera recherché ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 2 — « le recours à un moyen héliporté sera recherché »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "hélicoptère",
+        "helicoptere",
+        "moyen héliporté",
+        "moyen heliporte"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q14",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une intervention canyon, sur quel questionnaire le chef de salle s’appuie-t-il ?",
+      "explication": "La consigne indique : « s’appuiera sur le questionnaire canyon ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 3 — « s’appuiera sur le questionnaire canyon »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "questionnaire canyon"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q15",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Pour une prise en charge héliportée dans l’arrondissement de Chambéry, quel aéroport est privilégié ?",
+      "explication": "La consigne indique : « l’aéroport de CHAMBERY/AIX sera privilégié ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 3 — « l’aéroport de CHAMBERY/AIX sera privilégié »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "Chambéry/Aix",
+        "Chambery/Aix",
+        "aéroport de Chambéry-Aix",
+        "aeroport de Chambery-Aix"
+      ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-q16",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "modere",
+      "enonce": "Quel service le CTA/CODIS doit-il informer lors de cette utilisation de l’aéroport Chambéry/Aix ?",
+      "explication": "La consigne indique : « Le CTA/CODIS devra informer la tour de contrôle. ».",
+      "source": "Consigne 2008-08 – Secours en montagne — p. PDF 3 — « Le CTA/CODIS devra informer la tour de contrôle. »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "tour de contrôle",
+        "tour de controle",
+        "la tour de contrôle",
+        "la tour de controle"
+      ]
+    }
+  ]
+}

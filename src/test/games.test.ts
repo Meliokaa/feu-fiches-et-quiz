@@ -3,8 +3,34 @@ import { readFileSync } from "node:fs";
 import { buildOptions, orderRoundScore, rafalePoints } from "@/lib/games/scoring";
 import { gameSchemas, parseGame, type QuickGameId } from "@/lib/games/content";
 import { TUNING, createSim, stressRate, talkRelief, generateMap, startRecon, talk } from "@/lib/progression/engine";
+import { bilanCategoryIndex } from "@/lib/games/bilan";
 
 describe("quick game scoring", () => {
+  it("source LDT uses semi-rigid hoses without an intermediate division", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    const ldt = data.etablissements.find((e) => e.type === "LDT");
+    expect(ldt?.sequence).toEqual(["engin", "semi-rigides", "lance-ldt"]);
+  });
+  it("direct LDV is a valid source variant without a division", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    expect(data.etablissements.some((e) => e.type === "LDV" && e.sequence.join(",") === "engin,souples-45,lance-ldv")).toBe(true);
+  });
+  it("walking alone requires secondary triage, not automatic indemne classification", () => {
+    const data = parseGame("triage", "triage.json", JSON.parse(readFileSync("public/data/games/triage.json", "utf8")));
+    expect(data.victimes[5]?.categorie).toBe("Tri secondaire nécessaire");
+    expect(data.victimes[3]?.categorie).toBe("Blessé léger");
+    expect(data.victimes[4]?.categorie).toBe("Décès suspecté");
+  });
+  const bilan = parseGame("bilan-suap", "bilan-suap.json", JSON.parse(readFileSync("public/data/games/bilan-suap.json", "utf8")));
+  it.each([["garrot", "uv"], ["securite", "circ"], ["antecedents", "comp"], ["saignement", "surv"], ["avis", "trans"]])("classifies %s in %s", (id, category) => {
+    const action = bilan.actions.find((a) => a.id === id);
+    expect(action).toBeDefined();
+    if (!action) throw new Error(`Action absente : ${id}`);
+    expect(bilan.categories[bilanCategoryIndex(bilan, action)]?.id).toBe(category);
+  });
+  it("rejects actions referring to a nonexistent bilan", () => {
+    expect(() => parseGame("bilan-suap", "bilan-suap.json", { ...bilan, actions: [{ id: "x", label: "x", source: "GO SSUAP III-B", categorie: "inconnu" }] })).toThrow("actions.0.categorie");
+  });
   it("streak bonus grows with consecutive answers, wrong answers score 0", () => {
     expect(rafalePoints(true, 0)).toBe(100);
     expect(rafalePoints(true, 3)).toBeGreaterThan(rafalePoints(true, 0));

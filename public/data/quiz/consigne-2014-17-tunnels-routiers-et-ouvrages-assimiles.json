@@ -1,123 +1,205 @@
 {
   "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q01",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "facile",
-      "enonce": "Quel est un objectif opérationnel du guide tunnel ?",
-      "explication": "Présenter une méthodologie adaptée aux différents types d’ouvrages.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "type": "qcm-unique",
-      "choix": [
-        "Présenter une méthodologie adaptée",
-        "Remplacer les plans ETARE",
-        "Supprimer les exercices",
-        "Décrire uniquement les véhicules"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Quel échelon est systématiquement engagé lors d’une alerte pour feu en tunnel ?",
+      "explication": "La consigne indique : « Le premier échelon sera engagé systématiquement ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 1 — « Le premier échelon sera engagé systématiquement »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "premier échelon",
+        "premier echelon",
+        "1er échelon",
+        "1er echelon"
+      ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q02",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
       "niveau": "modere",
-      "enonce": "Quels partenaires sont nommés pour une intervention en tunnel ?",
-      "explication": "Le préambule cite notamment exploitant, préfecture, gendarmerie et SAMU.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "type": "qcm-multiple",
+      "enonce": "Le CTA-CODIS peut-il déclencher simultanément les deux échelons pour un feu en tunnel ?",
+      "explication": "La consigne indique : « déclencher simultanément et immédiatement les 2 échelons ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 1 — « déclencher simultanément et immédiatement les 2 échelons »",
+      "type": "qcm-unique",
       "choix": [
-        "Exploitant",
-        "Préfecture",
-        "Gendarmerie",
-        "SAMU",
-        "Météo-France"
+        "Oui",
+        "Non"
       ],
-      "reponses": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "reponse": 0
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q03",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "difficile",
-      "enonce": "Quelle autorité est normalement DOS ?",
-      "explication": "Le maire, ou à défaut le préfet ou son représentant.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Quel document temporaire peut adapter l’engagement des moyens pendant le percement d’un tunnel ?",
+      "explication": "La consigne indique : « instruction opération nelle temporaire ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 1 — « instruction opération nelle temporaire »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "maire",
-        "préfet",
-        "le maire"
+        "instruction opérationnelle temporaire",
+        "instruction operationnelle temporaire",
+        "IOT"
       ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q04",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "facile",
-      "enonce": "Vrai ou faux : les spécificités de chaque ouvrage figurent dans les plans ETARE et les PIS.",
-      "explication": "Le guide précise que les spécificités sont déclinées dans les plans ETARE et PIS.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "modere",
+      "enonce": "Dans la classification du guide, le tunnel de l’Épine est-il bitube monodirectionnel ou monotube bidirectionnel ?",
+      "explication": "La consigne indique : « Tunnels bitubes monodirectionnels: (Epine ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « Tunnels bitubes monodirectionnels: (Epine »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "bitube monodirectionnel"
+      ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q05",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "modere",
-      "enonce": "Quelle moyenne annuelle de départs pour feu est rapportée ?",
-      "explication": "Le préambule indique 15 départs pour feu par an.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Dans la classification du guide, le Fréjus est-il monotube bidirectionnel ou monotube monodirectionnel ?",
+      "explication": "La consigne indique : « Tunnels monotube bidirectionnels : (Orelle, Fréjus ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « Tunnels monotube bidirectionnels : (Orelle, Fréjus »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "15",
-        "15 départs"
+        "monotube bidirectionnel"
       ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q06",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "difficile",
-      "enonce": "Dans quelle proportion les moyens hydrauliques sont-ils mis en œuvre ?",
-      "explication": "Le texte mentionne 27 % des cas.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Dans la classification du guide, Ponserand est-il monotube monodirectionnel ou bitube ?",
+      "explication": "La consigne indique : « Tunnels monotubes monodirectionnels : (Ponserand ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « Tunnels monotubes monodirectionnels : (Ponserand »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "27 %",
-        "27%"
+        "monotube monodirectionnel"
       ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q07",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "niveau": "facile",
-      "enonce": "Quelles configurations de tunnels sont mentionnées ?",
-      "explication": "Bi-tube monodirectionnel, mono-tube bidirectionnel et mono-tube monodirectionnel.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "type": "qcm-multiple",
-      "choix": [
-        "Bi-tube monodirectionnel",
-        "Mono-tube bidirectionnel",
-        "Mono-tube monodirectionnel",
-        "Tunnel vertical"
-      ],
-      "reponses": [
-        0,
-        1,
-        2
+      "niveau": "modere",
+      "enonce": "Quel PC exploitant supervise le tunnel du Fréjus ?",
+      "explication": "La consigne indique : « CCO Fréjus : Fréjus ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « CCO Fréjus : Fréjus »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CCO Fréjus",
+        "CCO Frejus",
+        "CCO"
       ]
     },
     {
       "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q08",
       "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quel PC exploitant supervise Orelle ?",
+      "explication": "La consigne indique : « PC CESAM : Orelle ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « PC CESAM : Orelle »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CESAM",
+        "PC CESAM"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q09",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quel PC exploitant supervise Dullin et l’Épine ?",
+      "explication": "La consigne indique : « PC CESAR : Dullin, L’Epine ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « PC CESAR : Dullin, L’Epine »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "CESAR",
+        "PC CESAR"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q10",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quel PC exploitant supervise Le Chat et Les Monts ?",
+      "explication": "La consigne indique : « PC OSIRIS : Le Chat, Les Monts ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « PC OSIRIS : Le Chat, Les Monts »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "OSIRIS",
+        "PC OSIRIS"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q11",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
       "niveau": "modere",
-      "enonce": "Vrai ou faux : la formation des personnels aux techniques et matériels fait partie de la réponse au risque tunnel.",
-      "explication": "Le préambule mentionne la formation des personnels.",
-      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Le tunnel des Téléphériques de Val d’Isère est-il supervisé par un PC de surveillance ?",
+      "explication": "La consigne indique : « n’est pas supervisé par un PC de Surveillance ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 5 — « n’est pas supervisé par un PC de Surveillance »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q12",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "facile",
+      "enonce": "Quel type d’ARI équipe chaque SP d’un FPT renforcé pour feu en ouvrage souterrain ?",
+      "explication": "La consigne indique : « un ARICO (9 litres 300 b) ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 6 — « un ARICO (9 litres 300 b) »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "ARICO",
+        "ARI à circuit ouvert",
+        "ARI a circuit ouvert"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q13",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Combien d’ARICO sont prévus au total dans le FPT renforcé décrit par le guide tunnels ?",
+      "explication": "La consigne indique : « soit au total 6 ARI CO ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 6 — « soit au total 6 ARI CO »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "6",
+        "six"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q14",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Combien d’ARICO sont prévus au total dans le VTU renforcé décrit par le guide tunnels ?",
+      "explication": "La consigne indique : « soit 3 ARI CO au total ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 6 — « soit 3 ARI CO au total »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "3",
+        "trois"
+      ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-q15",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "modere",
+      "enonce": "Quel appareil d’imagerie les chefs d’agrès FPT et VTU prennent-ils chacun au départ pour feu en tunnel ?",
+      "explication": "La consigne indique : « prennent chacun une caméra thermique au départ ».",
+      "source": "Consigne 2014-17 – Tunnels routiers et ouvrages assimiles — p. PDF 6 — « prennent chacun une caméra thermique au départ »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "caméra thermique",
+        "camera thermique"
+      ]
     }
   ]
 }

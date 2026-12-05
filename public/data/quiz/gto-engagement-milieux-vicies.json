@@ -1,78 +1,85 @@
 {
   "document": "gto-engagement-milieux-vicies",
+  "exemple": false,
   "questions": [
     {
       "id": "gto-engagement-milieux-vicies-q01",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "facile",
-      "enonce": "Quel sujet traite le GTO ?",
-      "explication": "Le titre désigne l’engagement en milieux viciés.",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
-      "type": "qcm-unique",
-      "choix": [
-        "L’engagement en milieux viciés",
-        "Les interventions autoroutières",
-        "Le secours en montagne",
-        "Les accidents ULM"
-      ],
-      "reponse": 0
+      "enonce": "Le travail en binôme autorise une séparation volontaire pendant la reconnaissance.",
+      "explication": "Le document précise : « Les personnels engagés doivent travailler en binôme indissociable ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « Les personnels engagés doivent travailler en binôme indissociable »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "gto-engagement-milieux-vicies-q02",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "facile",
-      "enonce": "Le document est-il un guide consacré au secours en montagne ?",
-      "explication": "Son intitulé porte sur l’engagement en milieux viciés.",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
-      "type": "vrai-faux",
-      "reponse": false
+      "enonce": "Quel contact doit être maintenu entre les deux intervenants ?",
+      "explication": "Le document précise : « un contact permanent (physique, visuel ou verbal) ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « un contact permanent (physique, visuel ou verbal) »",
+      "type": "qcm-unique",
+      "reponse": 2,
+      "choix": [
+        "Uniquement un contact radio toutes les dix minutes",
+        "Aucun si la ligne guide est posée",
+        "Un contact permanent physique, visuel ou verbal",
+        "Uniquement un contact écrit"
+      ]
     },
     {
       "id": "gto-engagement-milieux-vicies-q03",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "modere",
-      "enonce": "Quel terme figure dans le titre après « engagement » ?",
-      "explication": "Le titre est « Engagement en milieux viciés ».",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "enonce": "À qui le binôme remet-il les clés des balises de sécurité avant engagement ?",
+      "explication": "Le document précise : « se fait enregistrer auprès du contrôleur et donne les clés des balises de sécurité ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « se fait enregistrer auprès du contrôleur et donne les clés des balises de sécurité »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "milieux viciés",
-        "milieu vicié"
+        "au contrôleur",
+        "contrôleur",
+        "controleur",
+        "au controleur"
       ]
     },
     {
       "id": "gto-engagement-milieux-vicies-q04",
       "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "Le GTO est-il une consigne sur la facturation des interventions autoroutières ?",
-      "explication": "Le titre identifie le sujet comme l’engagement en milieux viciés.",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "facile",
+      "enonce": "Après ouverture des bouteilles, où le binôme doit-il capeler ?",
+      "explication": "Le document précise : « le binôme d’exploration doit capeler à l’air frais ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « le binôme d’exploration doit capeler à l’air frais »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "à l’air frais",
+        "air frais",
+        "a l'air frais"
+      ]
     },
     {
       "id": "gto-engagement-milieux-vicies-q05",
       "document": "gto-engagement-milieux-vicies",
-      "niveau": "difficile",
-      "enonce": "Quel document opérationnel est identifiable par l’acronyme GTO dans ce titre ?",
-      "explication": "Le fichier est un GTO intitulé « Engagement en milieux viciés ».",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "niveau": "facile",
+      "enonce": "Après ouverture de la bouteille, avec quel instrument vérifier la pression ?",
+      "explication": "Le document précise : « contrôler la pression au manomètre ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « contrôler la pression au manomètre »",
       "type": "qcm-unique",
+      "reponse": 1,
       "choix": [
-        "Guide de techniques opérationnelles",
-        "Guide tarifaire opérationnel",
-        "Grille de transport opérationnel",
-        "Guide de transmissions officielles"
-      ],
-      "reponse": 0
+        "La caméra thermique",
+        "Le manomètre",
+        "Le débitmètre de la lance",
+        "Le détecteur de gaz"
+      ]
     },
     {
       "id": "gto-engagement-milieux-vicies-q06",
       "document": "gto-engagement-milieux-vicies",
-      "niveau": "facile",
-      "enonce": "Le thème du document porte-t-il sur des milieux viciés ?",
-      "explication": "C’est précisément le thème explicité par le titre du document.",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
+      "niveau": "modere",
+      "enonce": "L’autonomie surveillée en progression doit couvrir l’aller, la mission et le retour.",
+      "explication": "Le document précise : « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme »",
       "type": "vrai-faux",
       "reponse": true
     },
@@ -80,24 +87,62 @@
       "id": "gto-engagement-milieux-vicies-q07",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "modere",
-      "enonce": "Complétez le titre : « Engagement en milieux … »",
-      "explication": "Le titre complet donne « Engagement en milieux viciés ».",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "viciés",
-        "vicié"
+      "enonce": "Un des porteurs ne peut plus accomplir la mission. Qui se replie ?",
+      "explication": "Le document précise : « le binôme entier doit impérativement se replier ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « le binôme entier doit impérativement se replier »",
+      "type": "qcm-unique",
+      "reponse": 0,
+      "choix": [
+        "Le binôme entier",
+        "Uniquement le porteur concerné",
+        "Uniquement le chef",
+        "Personne avant ordre écrit"
       ]
     },
     {
       "id": "gto-engagement-milieux-vicies-q08",
       "document": "gto-engagement-milieux-vicies",
-      "niveau": "difficile",
-      "enonce": "Le titre donne-t-il une valeur chiffrée ou un seuil de toxicité ?",
-      "explication": "Le titre du document ne mentionne aucun seuil chiffré.",
-      "source": "gto-engagement-milieux-vicies, Engagement en milieux viciés",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "modere",
+      "enonce": "Combien de points de pénétration un contrôleur prend-il en charge ?",
+      "explication": "Le document précise : « un seul point de pénétration ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « un seul point de pénétration »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1",
+        "un",
+        "un seul",
+        "seul"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quel est le nombre maximal de porteurs supervisés par un contrôleur, sécurité comprise ?",
+      "explication": "Le document précise : « 10 porteurs, soit 4 binômes et le binôme de sécurité ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « 10 porteurs, soit 4 binômes et le binôme de sécurité »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "10",
+        "dix",
+        "10 porteurs"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-q10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Sous quelle autorité est placé le binôme de sécurité au point de pénétration ?",
+      "explication": "Le document précise : « sous la seule autorité du contrôleur ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 25 — « sous la seule autorité du contrôleur »",
+      "type": "qcm-unique",
+      "reponse": 3,
+      "choix": [
+        "Le conducteur",
+        "Le binôme explorateur",
+        "Le requérant",
+        "Le contrôleur"
+      ]
     }
   ]
 }

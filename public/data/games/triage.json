@@ -1,38 +1,66 @@
 {
-  "exemple": true,
+  "exemple": false,
   "duree": 60,
   "victimes": [
     {
-      "description": "Victime exemple n°1 : description clinique à remplacer.",
-      "categorie": "UA"
+      "description": "La victime ne marche pas. Difficulté respiratoire persistante mais liberté des voies aériennes efficace. Aucun autre critère ABC constaté.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°2 : description clinique à remplacer.",
-      "categorie": "UR"
+      "description": "La victime ne marche pas. Pas de difficulté respiratoire. Une hémorragie est constatée. Elle est consciente.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°3 : description clinique à remplacer.",
-      "categorie": "UA"
+      "description": "La victime ne marche pas. Pas de difficulté respiratoire ni d’hémorragie. Elle est inconsciente.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°4 : description clinique à remplacer.",
-      "categorie": "UR"
+      "description": "La victime ne marche pas. Aucun critère ABC : pas de difficulté respiratoire, pas d’hémorragie, pas d’inconscience.",
+      "categorie": "Blessé léger",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°5 : description clinique à remplacer.",
-      "categorie": "UA"
+      "description": "La victime ne marche pas. Difficulté respiratoire ; la liberté des voies aériennes est non efficace. Quelle catégorie indique le logigramme historique ?",
+      "categorie": "Décès suspecté",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°6 : description clinique à remplacer.",
-      "categorie": "UR"
+      "description": "La victime est capable de marcher ; aucun tri secondaire n’a encore été réalisé. Quelle étape est nécessaire avant de lui attribuer une catégorie ?",
+      "categorie": "Tri secondaire nécessaire",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°7 : description clinique à remplacer.",
-      "categorie": "UA"
+      "description": "Victime marchante, regroupée et évaluée au tri secondaire : elle a été reconnue indemne. Quelle catégorie lui attribuer ?",
+      "categorie": "Indemne",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     },
     {
-      "description": "Victime exemple n°8 : description clinique à remplacer.",
-      "categorie": "UR"
+      "description": "La victime ne marche pas. Au moins un critère ABC est présent : difficulté respiratoire (LVA efficace), hémorragie ou inconscience.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
+    },
+    {
+      "description": "La victime ne marche pas. Hémorragie et inconscience sont constatées, sans difficulté respiratoire.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
+    },
+    {
+      "description": "La victime ne marche pas. Difficulté respiratoire avec LVA efficace, associée à une hémorragie.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
+    },
+    {
+      "description": "La victime ne marche pas. Difficulté respiratoire avec LVA efficace, associée à une inconscience.",
+      "categorie": "Blessé grave",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
+    },
+    {
+      "description": "La victime marche et rejoint le regroupement. Ce seul renseignement suffit-il à la classer indemne ? Choisissez la prochaine étape.",
+      "categorie": "Tri secondaire nécessaire",
+      "source": "Consigne 2016-11, annexe 1, p. PDF 5 — logigramme historique de tri secouriste en SMV."
     }
   ]
 }

@@ -1,52 +1,54 @@
 {
   "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q01",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
-      "niveau": "facile",
-      "enonce": "À quoi sert le dispositif pyrotechnique évoqué dans la consigne ?",
-      "explication": "Il est destiné à l’extraction d’un parachute de secours à bord de certains ULM.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Objectif",
-      "type": "qcm-unique",
-      "choix": [
-        "À extraire un parachute de secours",
-        "À déclencher un extincteur",
-        "À éjecter le moteur",
-        "À ouvrir le train d’atterrissage"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "À bord de certains ULM, quel dispositif le système pyrotechnique extrait-il ?",
+      "explication": "La consigne indique : « l’extraction d’un parachute de secours ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « l’extraction d’un parachute de secours »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "parachute de secours",
+        "parachute"
+      ]
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q02",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
-      "niveau": "facile",
-      "enonce": "Qui déclenche normalement le système ?",
-      "explication": "La consigne indique que le système est normalement déclenché par le pilote.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
+      "niveau": "modere",
+      "enonce": "Qui déclenche normalement le système d’extraction du parachute ULM ?",
+      "explication": "La consigne indique : « normalement déclenché par le pilote ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « normalement déclenché par le pilote »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "Pilote",
-        "Le pilote"
+        "pilote",
+        "le pilote"
       ]
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q03",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
       "niveau": "modere",
-      "enonce": "Le système présente-t-il un risque de déclenchement pendant la reconnaissance ?",
-      "explication": "Le document avertit qu’un accident peut entraîner une percussion accidentelle lors des reconnaissances ou des gestes de premiers secours.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Après un accident d’ULM, peut-on considérer le dispositif pyrotechnique comme toujours déclenché ?",
+      "explication": "La consigne indique : « ce dispositif n’ait pas été activé ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « ce dispositif n’ait pas été activé »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 1
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q04",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
       "niveau": "modere",
-      "enonce": "Quelle pièce propulsive la consigne mentionne-t-elle ?",
-      "explication": "Le texte identifie le risque de percussion de la roquette.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
+      "enonce": "Quel élément pyrotechnique risque d’être percuté accidentellement lors des secours à un ULM ?",
+      "explication": "La consigne indique : « déclencher la percussion de la roquette ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « déclencher la percussion de la roquette »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
         "roquette",
@@ -56,51 +58,71 @@
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q05",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
-      "niveau": "difficile",
-      "enonce": "Avec qui déterminer le mode opératoire si le système n’a pas été déclenché ?",
-      "explication": "Les services de secours déterminent le mode opératoire avec les forces de l’ordre.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
-      "type": "qcm-unique",
-      "choix": [
-        "Les forces de l’ordre",
-        "Le constructeur seulement",
-        "Le maire seul",
-        "Le centre 15"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Avec quels services les secours déterminent-ils le mode de neutralisation d’un dispositif ULM non déclenché ?",
+      "explication": "La consigne indique : « avec les forces de l’ordre ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « avec les forces de l’ordre »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "forces de l’ordre",
+        "forces de l'ordre",
+        "police"
+      ]
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q06",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
-      "niveau": "difficile",
-      "enonce": "Quel élément rechercher sur le fuselage pour repérer la roquette et son sens d’extraction ?",
-      "explication": "La consigne demande de rechercher la signalétique collée sur le fuselage.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
+      "niveau": "modere",
+      "enonce": "Où recherche-t-on la signalétique localisant la roquette de secours d’un ULM ?",
+      "explication": "La consigne indique : « collée sur le fuselage de l’ULM ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « collée sur le fuselage de l’ULM »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "signalétique",
-        "signalisation"
+        "fuselage",
+        "sur le fuselage"
       ]
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q07",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
-      "niveau": "facile",
-      "enonce": "Le document recommande-t-il de procéder à la neutralisation sans coordination avec les forces de l’ordre ?",
-      "explication": "Le mode opératoire est à déterminer avec les forces de l’ordre.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Procédure",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "modere",
+      "enonce": "Outre l’emplacement de la roquette ULM, quelle direction faut-il repérer pour intervenir en sécurité ?",
+      "explication": "La consigne indique : « son sens d’extraction ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « son sens d’extraction »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sens d’extraction",
+        "sens d'extraction",
+        "sens de sortie"
+      ]
     },
     {
       "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q08",
       "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
       "niveau": "modere",
-      "enonce": "Le risque concerne-t-il tous les aéronefs sans distinction ?",
-      "explication": "Le texte parle de certains ULM équipés de ce dispositif, et non de tous les aéronefs.",
-      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique, Objectif",
-      "type": "vrai-faux",
-      "reponse": false
+      "enonce": "Le risque de déclenchement pyrotechnique ULM peut-il survenir pendant les gestes de premiers secours ?",
+      "explication": "La consigne indique : « en prodiguant les gest es de premiers secours ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « en prodiguant les gest es de premiers secours »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-q09",
+      "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+      "niveau": "modere",
+      "enonce": "Le risque de déclenchement pyrotechnique ULM peut-il survenir pendant les reconnaissances ?",
+      "explication": "La consigne indique : « lors des reconnaissances ».",
+      "source": "Consigne 2011-07 – Accident ULM risque pyrotechnique — p. PDF 1 — « lors des reconnaissances »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
     }
   ]
 }

@@ -1,43 +1,40 @@
 {
   "document": "gto-etablissement-techniques-extinction",
+  "exemple": false,
   "questions": [
     {
       "id": "gto-etablissement-techniques-extinction-q01",
       "document": "gto-etablissement-techniques-extinction",
-      "niveau": "facile",
-      "enonce": "À quoi sert ce GTO ?",
-      "explication": "Le résumé du guide énonce explicitement cet objectif.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "qcm-unique",
-      "choix": [
-        "Mettre en œuvre les actions d’extinction",
-        "Organiser les transmissions radio nationales",
-        "Gérer la disponibilité des personnels",
-        "Définir les règles de circulation routière"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Les volumes de référence DECI présentés sont indicatifs et ajustés dans chaque département.",
+      "explication": "Le document précise : « Les valeurs de ces volumes ou de ces débits sont indicatives, elles sont ajustées dans chaque département ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 15 — « Les valeurs de ces volumes ou de ces débits sont indicatives, elles sont ajustées dans chaque département »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "gto-etablissement-techniques-extinction-q02",
       "document": "gto-etablissement-techniques-extinction",
-      "niveau": "facile",
-      "enonce": "Comment les fiches du guide sont-elles classées ?",
-      "explication": "Le résumé précise que les fiches sont classées en trois familles.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "trois familles",
-        "3 familles",
-        "trois"
+      "niveau": "modere",
+      "enonce": "Pour un risque courant faible, quel minimum indicatif d’eau utilisable le guide mentionne-t-il ?",
+      "explication": "Le document précise : « minimum 30 m3 utilisables en 1 heure ou instantanément ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 15 — « minimum 30 m3 utilisables en 1 heure ou instantanément »",
+      "type": "qcm-unique",
+      "reponse": 2,
+      "choix": [
+        "5 m³ en 10 minutes",
+        "10 m³ en 2 heures",
+        "30 m³ en 1 heure ou instantanément",
+        "120 m³ en 4 heures"
       ]
     },
     {
       "id": "gto-etablissement-techniques-extinction-q03",
       "document": "gto-etablissement-techniques-extinction",
       "niveau": "modere",
-      "enonce": "Le guide est-il organisé en fonction de domaines d’activité et d’environnements opérationnels ?",
-      "explication": "Le résumé indique que les parties sont consacrées aux domaines d’activité ou environnements nécessitant des techniques opérationnelles.",
-      "source": "GTO établissement et techniques d’extinction",
+      "enonce": "Durant le déblai et la surveillance des foyers résiduels, une interruption momentanée d’alimentation des engins peut être admise.",
+      "explication": "Le document précise : « L’interruption momentanée de l’alimentation en eau des engins peut être admise durant ces phases ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 15 — « L’interruption momentanée de l’alimentation en eau des engins peut être admise durant ces phases »",
       "type": "vrai-faux",
       "reponse": true
     },
@@ -45,67 +42,105 @@
       "id": "gto-etablissement-techniques-extinction-q04",
       "document": "gto-etablissement-techniques-extinction",
       "niveau": "modere",
-      "enonce": "Quel est le lien de ce guide avec les GDO ?",
-      "explication": "Le résumé relie directement les techniques du GTO aux actions définies dans les guides de doctrine opérationnelle.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "qcm-unique",
-      "choix": [
-        "Il complète la mise en œuvre des actions décrites dans les GDO",
-        "Il remplace tous les GDO",
-        "Il traite uniquement de la prévention",
-        "Il concerne uniquement la formation médicale"
-      ],
-      "reponse": 0
+      "enonce": "Dans quel règlement les besoins en eau sont-ils définis ? Répondre par le sigle.",
+      "explication": "Le document précise : « Les besoins en eau sont définis dans le règlement départemental de défense extérieure contre l’incendie (RDDECI) ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 16 — « Les besoins en eau sont définis dans le règlement départemental de défense extérieure contre l’incendie (RDDECI) »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "RDDECI"
+      ]
     },
     {
       "id": "gto-etablissement-techniques-extinction-q05",
       "document": "gto-etablissement-techniques-extinction",
-      "niveau": "difficile",
-      "enonce": "Les techniques présentées sont-elles indépendantes de l’environnement opérationnel ?",
-      "explication": "Le classement du guide tient compte des domaines d’activité ou environnements opérationnels.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "vrai-faux",
-      "reponse": false
+      "niveau": "modere",
+      "enonce": "Quelle surface minimale d’aire d’aspiration prévoir par motopompe remorquable ?",
+      "explication": "Le document précise : « une surface de 4 m x 3 m par motopompe remorquable au minimum ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 33 — « une surface de 4 m x 3 m par motopompe remorquable au minimum »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "4 m x 3 m",
+        "4 x 3",
+        "4m x 3m",
+        "4 × 3 m"
+      ]
     },
     {
       "id": "gto-etablissement-techniques-extinction-q06",
       "document": "gto-etablissement-techniques-extinction",
-      "niveau": "facile",
-      "enonce": "Les fiches portent-elles sur des techniques opérationnelles ?",
-      "explication": "Le résumé décrit les fiches comme consacrées aux techniques opérationnelles.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "vrai-faux",
-      "reponse": true
-    },
-    {
-      "id": "gto-etablissement-techniques-extinction-q07",
-      "document": "gto-etablissement-techniques-extinction",
       "niveau": "modere",
-      "enonce": "Quel est le sujet général de la première partie annoncée ?",
-      "explication": "Le résumé présente le document comme un ensemble de méthodes et techniques pour les actions d’extinction.",
-      "source": "GTO établissement et techniques d’extinction",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "extinction",
-        "techniques d’extinction",
-        "actions d’extinction"
+      "enonce": "Quelle surface minimale d’aire d’aspiration prévoir par véhicule poids lourd ?",
+      "explication": "Le document précise : « 8 m x 4 m par véhicule poids lourd au minimum ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 33 — « 8 m x 4 m par véhicule poids lourd au minimum »",
+      "type": "qcm-unique",
+      "reponse": 0,
+      "choix": [
+        "8 m × 4 m",
+        "4 m × 3 m",
+        "3 m × 2 m",
+        "2 m × 1 m"
       ]
     },
     {
       "id": "gto-etablissement-techniques-extinction-q08",
       "document": "gto-etablissement-techniques-extinction",
-      "niveau": "difficile",
-      "enonce": "Ce GTO expose-t-il une doctrine de commandement générale ou des techniques de mise en œuvre ?",
-      "explication": "Le résumé insiste sur les méthodes et techniques servant à mettre en œuvre les actions d’extinction.",
-      "source": "GTO établissement et techniques d’extinction",
+      "niveau": "modere",
+      "enonce": "Une aire d’aspiration doit être équipée d’un dispositif fixe de calage des engins.",
+      "explication": "Le document précise : « être équipée d’un dispositif fixe de calage des engins ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 33 — « être équipée d’un dispositif fixe de calage des engins »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q09",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Quel équipement doit permettre de connaître en permanence le volume nominal des points d’eau artificiels ?",
+      "explication": "Le document précise : « un dispositif permettant de visualiser en permanence leur capacité nominale ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 38 — « un dispositif permettant de visualiser en permanence leur capacité nominale »",
       "type": "qcm-unique",
+      "reponse": 3,
       "choix": [
-        "Des techniques de mise en œuvre",
-        "Une doctrine générale de commandement",
-        "Une réglementation des bâtiments",
-        "Un catalogue de véhicules"
-      ],
-      "reponse": 0
+        "Une simple photo ancienne",
+        "Le seul compteur kilométrique du fourgon",
+        "Une balise ARI",
+        "Un dispositif de visualisation de la capacité nominale"
+      ]
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q10",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Les puisards d’aspiration déjà installés et encore utilisables sont interdits d’emploi par ce guide.",
+      "explication": "Le document précise : « les puisards déjà installés et encore utilisables, peuvent être utilisés ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 38 — « les puisards déjà installés et encore utilisables, peuvent être utilisés »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q11",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Dans quel sens s’établit la LDT, entre le point d’eau et le point d’attaque ?",
+      "explication": "Le document précise : « Point d’eau au point d’attaque ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 55 — « Point d’eau au point d’attaque »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "du point d’eau au point d’attaque",
+        "du point d'eau au point d'attaque",
+        "point d’eau au point d’attaque",
+        "point d'eau au point d'attaque"
+      ]
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-q12",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "modere",
+      "enonce": "Dans les premiers temps d’un incendie, alimenter immédiatement un engin ayant une réserve suffisante est toujours une obligation absolue.",
+      "explication": "Le document précise : « l’alimentation de l’engin, s’il dispose d’une réserve d’eau suffisante [...] n’est donc plus une obligation absolue ».",
+      "source": "GTO Etablissement Techniques Extinction — p. PDF 67 — « l’alimentation de l’engin, s’il dispose d’une réserve d’eau suffisante [...] n’est donc plus une obligation absolue »",
+      "type": "vrai-faux",
+      "reponse": false
     }
   ]
 }

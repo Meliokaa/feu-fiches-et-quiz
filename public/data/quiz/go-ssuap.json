@@ -1,29 +1,14 @@
 {
   "document": "go-ssuap",
+  "exemple": false,
   "questions": [
-    {
-      "id": "go-ssuap-q01",
-      "document": "go-ssuap",
-      "niveau": "facile",
-      "enonce": "Quel est l’objectif du guide opérationnel de secours à personnes ?",
-      "explication": "Le texte explique que le guide indique la conduite à tenir à appliquer.",
-      "source": "Introduction",
-      "type": "qcm-unique",
-      "choix": [
-        "Indiquer la conduite à tenir à appliquer",
-        "Remplacer le bilan médical",
-        "Décrire uniquement les matériels",
-        "Réglementer les enquêtes"
-      ],
-      "reponse": 0
-    },
     {
       "id": "go-ssuap-q02",
       "document": "go-ssuap",
       "niveau": "facile",
-      "enonce": "La sécurité des secouristes, de la victime et des témoins constitue un premier maillon de la prise en charge.",
-      "explication": "Le guide affirme que cette sécurité constitue le premier maillon.",
-      "source": "Principes généraux",
+      "enonce": "La conduite à tenir devant une hémorragie externe prévoit de se protéger les mains avec des gants à usage unique.",
+      "explication": "Vrai. Le texte indique : « Se protéger les mains par des gants à usage unique. ».",
+      "source": "GO SSUAP — p. PDF 132 — « Se protéger les mains par des gants à usage unique. »",
       "type": "vrai-faux",
       "reponse": true
     },
@@ -31,124 +16,422 @@
       "id": "go-ssuap-q03",
       "document": "go-ssuap",
       "niveau": "modere",
-      "enonce": "Quel numéro est indiqué pour joindre les sapeurs-pompiers ?",
-      "explication": "Le texte mentionne le 18 pour les centres d’alerte des sapeurs-pompiers.",
-      "source": "Principes généraux, alerte",
-      "type": "qcm-unique",
-      "choix": [
-        "18",
-        "15",
-        "112 uniquement",
-        "17"
-      ],
-      "reponse": 0
+      "enonce": "Si une compression manuelle est efficace, un pansement compressif peut prendre le relais.",
+      "explication": "Vrai. Le texte indique : « si elle est efficace mettre en place un pansement compressif ».",
+      "source": "GO SSUAP — p. PDF 132 — « si elle est efficace mettre en place un pansement compressif »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "go-ssuap-q04",
       "document": "go-ssuap",
-      "niveau": "facile",
-      "enonce": "Combien de fiches le chapitre « Bilans » regroupe-t-il selon la présentation ?",
-      "explication": "La présentation du guide indique que le chapitre regroupe 6 fiches.",
-      "source": "Présentation du guide",
-      "type": "qcm-unique",
-      "choix": [
-        "6",
-        "4",
-        "8",
-        "12"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Si la compression est impossible ou inefficace, un garrot peut être utilisé sur une zone garrotable.",
+      "explication": "Vrai. Le texte indique : « soit un garrot (Fiche V-C-7) si la zone est garrotable ».",
+      "source": "GO SSUAP — p. PDF 132 — « soit un garrot (Fiche V-C-7) si la zone est garrotable »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "go-ssuap-q05",
       "document": "go-ssuap",
       "niveau": "modere",
-      "enonce": "Une alerte précoce, correcte et bien renseignée permet de gagner du temps.",
-      "explication": "Le guide indique qu’elle permet de gagner un temps précieux.",
-      "source": "Principes généraux, alerte",
+      "enonce": "Pour une zone non garrotable, le guide prévoit une gaze imbibée de substance hémostatique si la compression est inefficace ou impossible.",
+      "explication": "Vrai. Le texte indique : « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. ».",
+      "source": "GO SSUAP — p. PDF 132 — « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "go-ssuap-q06",
       "document": "go-ssuap",
-      "niveau": "modere",
-      "enonce": "Quel bilan est cité comme indispensable pour choisir la conduite à tenir ?",
-      "explication": "Le guide relie la réalisation du bilan au choix de la conduite à tenir.",
-      "source": "Présentation du guide",
-      "type": "qcm-unique",
-      "choix": [
-        "Le bilan secouriste",
-        "Le bilan administratif",
-        "Le bilan annuel",
-        "Le bilan matériel"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "L’hypothermie améliore l’état d’une victime présentant une hémorragie externe.",
+      "explication": "Faux. Le texte indique : « l’hypothermie aggrave l’état de la victime ».",
+      "source": "GO SSUAP — p. PDF 132 — « l’hypothermie aggrave l’état de la victime »",
+      "type": "vrai-faux",
+      "reponse": false
     },
     {
       "id": "go-ssuap-q07",
       "document": "go-ssuap",
       "niveau": "facile",
-      "enonce": "Lequel appartient aux éléments décrits dans les fiches de conduite à tenir ?",
-      "explication": "Les fiches détaillent notamment la liste du matériel nécessaire à l’action.",
-      "source": "Présentation du guide",
-      "type": "qcm-unique",
-      "choix": [
-        "Le matériel nécessaire",
-        "Le dossier judiciaire",
-        "Le planning de garde",
-        "Le rapport financier"
-      ],
-      "reponse": 0
+      "enonce": "Après l’arrêt d’une hémorragie, il faut surveiller une éventuelle reprise du saignement.",
+      "explication": "Vrai. Le texte indique : « l’arrêt du saignement et l’absence de reprise ».",
+      "source": "GO SSUAP — p. PDF 132 — « l’arrêt du saignement et l’absence de reprise »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "go-ssuap-q08",
       "document": "go-ssuap",
-      "niveau": "facile",
-      "enonce": "Quel principe de sécurité peut nécessiter un balisage de la zone dangereuse ?",
-      "explication": "Le texte mentionne le balisage pour assurer la sécurité de la zone.",
-      "source": "Principes généraux",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "protection",
-        "sécurité"
-      ]
+      "niveau": "modere",
+      "enonce": "Une victime inconsciente, respirant normalement et sans suspicion de traumatisme, doit être placée en PLS.",
+      "explication": "Vrai. Le texte indique : « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes ».",
+      "source": "GO SSUAP — p. PDF 140 — « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "go-ssuap-q09",
       "document": "go-ssuap",
       "niveau": "modere",
-      "enonce": "L’alerte immédiate des services de secours d’urgence est présentée comme indispensable.",
-      "explication": "Le guide indique que l’alerte immédiate est indispensable à la prise en charge.",
-      "source": "Principes généraux, alerte",
+      "enonce": "Chez une victime inconsciente respirant normalement avec suspicion de traumatisme, la stabilisation de la tête doit être poursuivie.",
+      "explication": "Vrai. Le texte indique : « Poursuivre la stabilisation de la tête de la victime ».",
+      "source": "GO SSUAP — p. PDF 140 — « Poursuivre la stabilisation de la tête de la victime »",
       "type": "vrai-faux",
       "reponse": true
     },
     {
       "id": "go-ssuap-q10",
       "document": "go-ssuap",
-      "niveau": "difficile",
-      "enonce": "La conduite à tenir détaillée dans les fiches dépend de quoi ?",
-      "explication": "La présentation précise que les fiches indiquent le résultat du bilan secouriste et le principe d’action associé.",
-      "source": "Présentation du guide",
-      "type": "qcm-unique",
-      "choix": [
-        "Du résultat du bilan secouriste",
-        "Du seul type de véhicule",
-        "De l’âge du sauveteur",
-        "De la saison"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Une victime inconsciente respirant normalement avec suspicion de traumatisme peut être mise en PLS à deux sur demande médicale ou en cas de vomissements.",
+      "explication": "Vrai. Le texte indique : « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. ».",
+      "source": "GO SSUAP — p. PDF 140 — « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. »",
+      "type": "vrai-faux",
+      "reponse": true
     },
     {
       "id": "go-ssuap-q11",
       "document": "go-ssuap",
-      "niveau": "difficile",
-      "enonce": "Le guide organise notamment son contenu en principes généraux, bilans et conduites à tenir.",
-      "explication": "La structure annoncée comporte ces chapitres.",
-      "source": "Organisation du guide",
+      "niveau": "facile",
+      "enonce": "Une victime inconsciente qui respire normalement n’a plus besoin de surveillance après sa mise en PLS.",
+      "explication": "Faux. Le texte indique : « surveiller particulièrement sa ventilation et son état de conscience. ».",
+      "source": "GO SSUAP — p. PDF 140 — « surveiller particulièrement sa ventilation et son état de conscience. »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "go-ssuap-q12",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "À deux secouristes ou plus avec matériel, la RCP de l’adulte alterne 30 compressions et 2 insufflations.",
+      "explication": "Vrai. Le texte indique : « 30 compressions pour 2 insufflations ».",
+      "source": "GO SSUAP — p. PDF 145 — « 30 compressions pour 2 insufflations »",
       "type": "vrai-faux",
       "reponse": true
+    },
+    {
+      "id": "go-ssuap-q13",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "En arrêt cardiaque, l’absence de gants doit retarder la RCP.",
+      "explication": "Faux. Le texte indique : « ne doit en aucun cas retarder ou empêcher une RCP. ».",
+      "source": "GO SSUAP — p. PDF 145 — « ne doit en aucun cas retarder ou empêcher une RCP. »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "go-ssuap-q14",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Lors de l’utilisation du DAE, il faut suivre les indications de l’appareil.",
+      "explication": "Vrai. Le texte indique : « Mettre en œuvre le DAE et suivre les indications de l’appareil ».",
+      "source": "GO SSUAP — p. PDF 145 — « Mettre en œuvre le DAE et suivre les indications de l’appareil »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "go-ssuap-q15",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "Lors d’une compression prolongée d’un membre, un traitement médical est nécessaire avant la levée de la compression.",
+      "explication": "Vrai. Le texte indique : « Un traitement médical est nécessaire avant la levée de la compression. ».",
+      "source": "GO SSUAP — p. PDF 305 — « Un traitement médical est nécessaire avant la levée de la compression. »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "go-ssuap-pa-deux-valeurs",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Quels sont les deux noms des valeurs relevées lors de la mesure de la pression artérielle ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Systolique",
+        "Diastolique",
+        "Saturation pulsée en oxygène",
+        "Fréquence ventilatoire"
+      ],
+      "reponses": [
+        0,
+        1
+      ],
+      "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+    },
+    {
+      "id": "go-ssuap-pa-contraction",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Comment s’appelle la valeur de pression artérielle mesurée lors de la contraction du cœur ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "systolique",
+        "pression systolique",
+        "PA systolique",
+        "pression artérielle systolique"
+      ],
+      "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+    },
+    {
+      "id": "go-ssuap-pa-relachement",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Comment s’appelle la valeur de pression artérielle mesurée lors du relâchement du cœur ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "diastolique",
+        "pression diastolique",
+        "PA diastolique",
+        "pression artérielle diastolique"
+      ],
+      "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+    },
+    {
+      "id": "go-ssuap-pa-unite",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Dans quelle unité le GO SSUAP exprime-t-il la pression artérielle ?",
+      "type": "qcm-unique",
+      "choix": [
+        "mmHg",
+        "Battements par minute",
+        "Pourcentage",
+        "Secondes"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+    },
+    {
+      "id": "go-ssuap-pa-palpation",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Quelle valeur de pression artérielle la méthode par palpation permet-elle de mesurer ?",
+      "type": "qcm-unique",
+      "choix": [
+        "La systolique seulement",
+        "La diastolique seulement",
+        "Les deux valeurs",
+        "La SpO2"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche V-A-3, p. 3/6 : « elle ne permet que de mesurer la PA systolique ».",
+      "source": "GO SSUAP, fiche V-A-3, rubrique Mesure de la PA manuelle : « elle ne permet que de mesurer la PA systolique »."
+    },
+    {
+      "id": "go-ssuap-fonctions-vitales",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quelles sont les trois fonctions vitales évaluées au bilan d’urgence vitale ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Respiratoire",
+        "Circulatoire",
+        "Neurologique",
+        "Digestive"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée."
+    },
+    {
+      "id": "go-ssuap-priorite-detresse",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Une détresse vitale est identifiée avant la fin de l’évaluation. Que faut-il faire ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Réaliser immédiatement les gestes appropriés",
+        "Attendre la fin de l’évaluation",
+        "Terminer d’abord l’interrogatoire",
+        "Attendre une mesure par appareil"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée."
+    },
+    {
+      "id": "go-ssuap-surveillance-detresse",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Selon le GO SSUAP, hors surveillance continue, à quelle fréquence recontrôler les paramètres d’une victime présentant une détresse vitale ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Toutes les 5 minutes",
+        "Toutes les 10 à 15 minutes",
+        "Seulement lors de l’arrivée à l’hôpital",
+        "Seulement si la victime le demande"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue."
+    },
+    {
+      "id": "go-ssuap-surveillance-sans-detresse",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "Selon le GO SSUAP, hors surveillance continue, à quelle fréquence recontrôler les paramètres d’une victime sans détresse vitale ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Toutes les 10 à 15 minutes",
+        "Toutes les 5 minutes",
+        "Une fois par heure",
+        "Pas de recontrôle"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue."
+    },
+    {
+      "id": "go-ssuap-menaces-immediates",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quelles situations sont citées au premier regard comme nécessitant une réaction immédiate ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Hémorragie externe",
+        "Obstruction des voies aériennes",
+        "Arrêt cardiaque",
+        "Recherche des antécédents"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "GO SSUAP, fiche III-C, p. 2/4 : hémorragie externe, obstruction des voies aériennes et arrêt cardiaque.",
+      "source": "GO SSUAP, fiche III-C, p. 2/4 : hémorragie externe, obstruction des voies aériennes et arrêt cardiaque."
+    },
+    {
+      "id": "go-ssuap-complementaire-debut",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quand le bilan complémentaire est-il réalisé ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Après identification et traitement des lésions menaçant la vie, et initiation des manœuvres de réanimation",
+        "Avant le bilan circonstanciel",
+        "Avant le traitement d’une hémorragie massive",
+        "Seulement à l’hôpital"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche III-D, p. 1/4 : le bilan complémentaire est effectué après le circonstanciel et l’urgence vitale, une fois les menaces vitales identifiées et traitées.",
+      "source": "GO SSUAP, fiche III-D, p. 1/4 : le bilan complémentaire est effectué après le circonstanciel et l’urgence vitale, une fois les menaces vitales identifiées et traitées."
+    },
+    {
+      "id": "go-ssuap-premier-regard",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quels éléments relèvent du premier bilan circonstanciel ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Repérer les dangers",
+        "Déterminer le nombre de victimes",
+        "Déterminer les circonstances de survenue",
+        "Analyser en détail les antécédents après traitement des menaces vitales"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "GO SSUAP, fiche III-B, p. 1/4 : circonstances, dangers et sécurité, nombre et type de victimes.",
+      "source": "GO SSUAP, fiche III-B, p. 1/4 : circonstances, dangers et sécurité, nombre et type de victimes."
+    },
+    {
+      "id": "go-ssuap-surveillance-debut",
+      "document": "go-ssuap",
+      "niveau": "modere",
+      "enonce": "À quel moment commence la surveillance selon le GO SSUAP ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Dès l’identification d’une situation menaçant immédiatement la vie lors du bilan d’urgence vitale",
+        "Seulement après la transmission du bilan",
+        "Seulement après le bilan complémentaire",
+        "Seulement pendant le transport"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche III-E, p. 1/4 : « La surveillance débute dès l’identification d’une situation qui menace immédiatement la vie ».",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : « La surveillance débute dès l’identification d’une situation qui menace immédiatement la vie »."
+    },
+    {
+      "id": "go-ssuap-surveillance-objectifs",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quels sont les objectifs de la surveillance ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Identifier les modifications de l’état initial",
+        "Évaluer l’efficacité des gestes réalisés",
+        "Adapter la prise en charge si nécessaire",
+        "Remplacer la première recherche des dangers"
+      ],
+      "reponses": [
+        0,
+        1,
+        2
+      ],
+      "explication": "GO SSUAP, fiche III-E, p. 1/4 : suivre l’évolution, évaluer l’efficacité des gestes et envisager une adaptation.",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : suivre l’évolution, évaluer l’efficacité des gestes et envisager une adaptation."
+    },
+    {
+      "id": "go-ssuap-compression-relais",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Quel pansement peut prendre le relais d’une compression manuelle efficace sur une hémorragie externe ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "pansement compressif",
+        "un pansement compressif"
+      ],
+      "explication": "GO SSUAP, fiche IV-B-2, p. 2/2 : « si elle est efficace mettre en place un pansement compressif ».",
+      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : « si elle est efficace mettre en place un pansement compressif »."
+    },
+    {
+      "id": "go-ssuap-garrot-indication",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Selon le GO SSUAP, sur une zone garrotable, quand recourir au garrot devant une hémorragie externe ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Lorsque la compression est impossible ou inefficace",
+        "Lorsque la compression est efficace sans difficulté",
+        "Seulement après l’arrivée à l’hôpital",
+        "Après avoir terminé le bilan complémentaire"
+      ],
+      "reponse": 0,
+      "explication": "GO SSUAP, fiche IV-B-2, p. 2/2 : si compression impossible ou inefficace, garrot si zone garrotable.",
+      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : si compression impossible ou inefficace, garrot si zone garrotable."
+    },
+    {
+      "id": "go-ssuap-transmission-objectifs",
+      "document": "go-ssuap",
+      "niveau": "facile",
+      "enonce": "Pourquoi transmettre un bilan selon le GO SSUAP ?",
+      "type": "qcm-multiple",
+      "choix": [
+        "Demander un avis médical",
+        "Demander du renfort",
+        "Définir l’orientation de la victime",
+        "Réaliser un relais"
+      ],
+      "reponses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explication": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais.",
+      "source": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais."
     }
   ]
 }

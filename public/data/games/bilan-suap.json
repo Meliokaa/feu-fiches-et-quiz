@@ -1,31 +1,172 @@
 {
   "exemple": false,
-  "manches": 3,
-  "etapes": [
+  "duree": 90,
+  "categories": [
     {
       "id": "circ",
-      "lettre": "1",
       "label": "Bilan circonstanciel"
     },
     {
       "id": "uv",
-      "lettre": "2",
-      "label": "Bilan d'urgence vitale"
+      "label": "Bilan d’urgence vitale"
     },
     {
       "id": "comp",
-      "lettre": "3",
       "label": "Bilan complémentaire"
     },
     {
       "id": "surv",
-      "lettre": "4",
       "label": "Surveillance"
     },
     {
       "id": "trans",
-      "lettre": "5",
       "label": "Transmission du bilan"
+    }
+  ],
+  "actions": [
+    {
+      "id": "securite",
+      "label": "Repérer le danger sur les lieux et mettre la victime en sécurité.",
+      "categorie": "circ",
+      "source": "GO SSUAP, fiche III-B, p. 1–2/4 : « Repérer un danger et assurer la sécurité » ; « Assurer la protection et la sécurité de tous »."
+    },
+    {
+      "id": "nombre",
+      "label": "Compter les victimes et préciser leur type lors du premier regard sur la scène.",
+      "categorie": "circ",
+      "source": "GO SSUAP, fiche III-B, p. 1/4 : « Déterminer le nombre et le type de victimes »."
+    },
+    {
+      "id": "circonstances",
+      "label": "Au premier regard, déterminer la nature de l’intervention et ce qui s’est passé.",
+      "categorie": "circ",
+      "source": "GO SSUAP, fiche III-B, p. 1/4 : « Déterminer la nature de l’intervention et les circonstances de survenue »."
+    },
+    {
+      "id": "dangers",
+      "label": "Identifier les dangers évidents et moins évidents avant l’approche de la victime.",
+      "categorie": "circ",
+      "source": "GO SSUAP, fiche III-B, p. 2/4 : rechercher les dangers évidents et moins évidents, les personnes exposées."
+    },
+    {
+      "id": "epi",
+      "label": "Au premier regard sur les dangers, porter les EPI adaptés et approcher prudemment.",
+      "categorie": "circ",
+      "source": "GO SSUAP, fiche III-B, p. 2/4 : « Porter les EPI adaptés et effectuer une approche prudente »."
+    },
+    {
+      "id": "garrot",
+      "label": "Arrêter sans délai une hémorragie externe d’un membre par un garrot lorsque la compression est impossible ou inefficace.",
+      "categorie": "uv",
+      "source": "GO SSUAP, fiche III-C, p. 2/4 : arrêter sans délai l’écoulement de sang ; IV-B-2, p. 2/2 : garrot si compression impossible ou inefficace et zone garrotable."
+    },
+    {
+      "id": "lva",
+      "label": "Assurer immédiatement le libre passage de l’air devant une obstruction des voies aériennes.",
+      "categorie": "uv",
+      "source": "GO SSUAP, fiche III-C, p. 2/4 : « Devant une obstruction des voies aériennes, il convient sans délai d’assurer le libre passage de l’air »."
+    },
+    {
+      "id": "ventilation",
+      "label": "Devant une victime qui ne répond pas et ne réagit pas, rechercher immédiatement la présence de la ventilation.",
+      "categorie": "uv",
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : « Rechercher la présence de la ventilation »."
+    },
+    {
+      "id": "fonctions",
+      "label": "Lors de la recherche initiale de détresse, évaluer les fonctions respiratoire, circulatoire et neurologique.",
+      "categorie": "uv",
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : l’évaluation porte sur les trois grandes fonctions vitales."
+    },
+    {
+      "id": "detresse",
+      "label": "Dès qu’une détresse vitale est identifiée, réaliser les gestes appropriés sans attendre la fin de l’évaluation.",
+      "categorie": "uv",
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : « Dès qu’une détresse est identifiée, les gestes de premiers secours appropriés doivent être réalisés »."
+    },
+    {
+      "id": "antecedents",
+      "label": "Après traitement des menaces vitales, interroger la victime sur ses antécédents.",
+      "categorie": "comp",
+      "source": "GO SSUAP, fiche III-D, p. 1/4 : « rechercher ses antécédents » ; effectué après identification et traitement des lésions menaçant la vie."
+    },
+    {
+      "id": "douleur",
+      "label": "Après traitement des menaces vitales, analyser les caractéristiques de la plainte douloureuse.",
+      "categorie": "comp",
+      "source": "GO SSUAP, fiche III-D, p. 1–2/4 : analyser les plaintes lors de l’interrogatoire ; facteurs déclencheurs ou améliorants."
+    },
+    {
+      "id": "mecanisme",
+      "label": "Après traitement des menaces vitales, préciser le mécanisme et l’intensité de l’accident pendant l’interrogatoire.",
+      "categorie": "comp",
+      "source": "GO SSUAP, fiche III-D, p. 1/4 : recherche du mécanisme, de sa nature et de son intensité."
+    },
+    {
+      "id": "lesions",
+      "label": "Après traitement des menaces vitales, rechercher les autres signes et lésions de la victime.",
+      "categorie": "comp",
+      "source": "GO SSUAP, fiche III-D, p. 1/4 : « identifier les signes et les lésions qu’elle peut présenter »."
+    },
+    {
+      "id": "histoire",
+      "label": "Après traitement des menaces vitales, rechercher si les symptômes sont récents ou si une maladie connue s’aggrave.",
+      "categorie": "comp",
+      "source": "GO SSUAP, fiche III-D, p. 2/4 : histoire de la maladie, symptômes d’apparition récente ou aggravation d’une maladie connue."
+    },
+    {
+      "id": "saignement",
+      "label": "Après avoir arrêté l’hémorragie, vérifier que le saignement ne reprend pas.",
+      "categorie": "surv",
+      "source": "GO SSUAP, fiche III-E, p. 2/4 : contrôler l’efficacité des gestes réalisés, arrêt des hémorragies ; IV-B-2 : absence de reprise du saignement."
+    },
+    {
+      "id": "conscience",
+      "label": "Pendant la prise en charge, parler régulièrement à la victime pour détecter une modification de sa conscience.",
+      "categorie": "surv",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : « Parler régulièrement à la victime pour apprécier toute modification de son état de conscience »."
+    },
+    {
+      "id": "parametres",
+      "label": "Chez une victime déjà évaluée et présentant une détresse vitale, contrôler à nouveau les paramètres toutes les 5 minutes.",
+      "categorie": "surv",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : contrôler les paramètres physiologiques toutes les 5 minutes en cas de détresse vitale."
+    },
+    {
+      "id": "evolution",
+      "label": "Comparer les plaintes à l’état initial et rechercher l’apparition de nouveaux signes.",
+      "categorie": "surv",
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : rechercher une modification des plaintes et une modification ou apparition de nouveaux signes."
+    },
+    {
+      "id": "adapter",
+      "label": "Devant une modification de l’état de la victime déjà évaluée, adapter les gestes de secours.",
+      "categorie": "surv",
+      "source": "GO SSUAP, fiche III-E, p. 2/4 : « Adapter les gestes de premiers secours devant tout changement de l’état de la victime »."
+    },
+    {
+      "id": "avis",
+      "label": "Communiquer le bilan au médecin régulateur pour obtenir un avis médical.",
+      "categorie": "trans",
+      "source": "GO SSUAP, fiche III-F, p. 1/6 : transmettre un bilan pour demander un avis médical."
+    },
+    {
+      "id": "orientation",
+      "label": "Communiquer les éléments du bilan pour définir l’orientation de la victime.",
+      "categorie": "trans",
+      "source": "GO SSUAP, fiche III-F, p. 1/6 : transmettre un bilan pour définir l’orientation de la victime."
+    },
+    {
+      "id": "relais",
+      "label": "Présenter le bilan de façon concise, complète, structurée et chronologique lors de sa communication.",
+      "categorie": "trans",
+      "source": "GO SSUAP, fiche III-F, p. 1/6 : transmission concise, complète, structurée et chronologique."
+    },
+    {
+      "id": "renfortmedical",
+      "label": "Communiquer au centre 15 ou au CODIS la nature de l’intervention, le motif du renfort médical, le sexe et l’âge de la victime.",
+      "categorie": "trans",
+      "source": "GO SSUAP, fiche III-F, p. 2/6 : demande de renfort médical en urgence absolue, compléter secondairement par un bilan complet."
     }
   ]
 }

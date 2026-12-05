@@ -1,115 +1,225 @@
 {
   "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+  "exemple": false,
   "questions": [
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q01",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
       "niveau": "facile",
-      "enonce": "Quel est l’objectif général énoncé en présence de nombreuses victimes ?",
-      "explication": "Le préambule vise à permettre à chaque sauveteur d’effectuer des gestes de sauvegarde.",
-      "source": "1. Préambule",
-      "type": "qcm-unique",
-      "choix": [
-        "Permettre à chaque sauveteur d’effectuer des gestes de sauvegarde",
-        "Attendre le bilan complet de toutes les victimes",
-        "Évacuer d’abord les victimes sans blessure",
-        "Ne mobiliser qu’une équipe médicale"
-      ],
-      "reponse": 0
+      "enonce": "En situation multi-victimes avec saignements, outre le transport rapide vers un bloc, quel objectif est prioritaire ?",
+      "explication": "La consigne indique : « l'arrêt des hémorragies et le transport rapide vers un bloc chirurgical ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 1 — « l'arrêt des hémorragies et le transport rapide vers un bloc chirurgical »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "arrêt des hémorragies",
+        "arret des hemorragies",
+        "arrêter les hémorragies",
+        "arreter les hemorragies"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q02",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
       "niveau": "facile",
-      "enonce": "Les fiches médicales de l’avant sont utilisées.",
-      "explication": "La consigne l’indique lors de la conduite à tenir en situation multi-victimes.",
-      "source": "2. Conduite de l’intervention",
-      "type": "vrai-faux",
-      "reponse": true
+      "enonce": "Vers quel lieu de traitement vise-t-on un transport rapide des victimes qui saignent ?",
+      "explication": "La consigne indique : « transport rapide vers un bloc chirurgical ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 1 — « transport rapide vers un bloc chirurgical »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "bloc chirurgical",
+        "bloc opératoire",
+        "bloc operatoire"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q03",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
-      "niveau": "modere",
-      "enonce": "Quelle priorité hémorragique est formulée pour les victimes vivantes ?",
-      "explication": "La consigne identifie l’arrêt des hémorragies externes comme urgence.",
-      "source": "2.1.1 Bilan primaire",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "arrêter les hémorragies",
-        "arrêt des hémorragies"
-      ]
+      "niveau": "facile",
+      "enonce": "Sur consignes du DSM ou de la coordination médicale, peut-on abandonner tout ou partie du bilan secondaire au profit d’une évacuation rapide ?",
+      "explication": "La consigne indique : « tout ou partie du bilan secondaire peut être abandonné ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 1 — « tout ou partie du bilan secondaire peut être abandonné »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q04",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
-      "niveau": "modere",
-      "enonce": "Que prévoit le texte en cas de détresse respiratoire ?",
-      "explication": "Le document demande la libération des voies aériennes et une position plutôt assise, voire penchée en avant.",
-      "source": "2.1.1 Bilan primaire",
-      "type": "qcm-unique",
-      "choix": [
-        "Libérer les voies aériennes et adopter une position plutôt assise",
-        "Mettre systématiquement en PLS",
-        "Poser un garrot",
-        "Évacuer sans geste"
-      ],
-      "reponse": 0
+      "niveau": "facile",
+      "enonce": "Quelles fiches médicales utilise-t-on en situation multi-victimes ?",
+      "explication": "La consigne indique : « Les Fiches Médicales de l'Avant sont utilisées ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 1 — « Les Fiches Médicales de l'Avant sont utilisées »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "FMA",
+        "fiches médicales de l’avant",
+        "fiches médicales de l'avant",
+        "fiches medicales de l’avant"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q05",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
-      "niveau": "modere",
-      "enonce": "La surveillance doit notamment rechercher une reprise d’hémorragie.",
-      "explication": "La surveillance est répétée en particulier pour dépister une reprise d’hémorragie.",
-      "source": "2.1.2 Bilan secondaire",
-      "type": "vrai-faux",
-      "reponse": true
+      "niveau": "facile",
+      "enonce": "En situation exceptionnelle, quelle technique réflexe d’arrêt des hémorragies la consigne préconise-t-elle ?",
+      "explication": "La consigne indique : « la pose réflexe de garrots ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « la pose réflexe de garrots »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "pose de garrots",
+        "garrots"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q06",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
-      "niveau": "difficile",
-      "enonce": "Les évacuations rapides sont réalisées en accord avec qui ?",
-      "explication": "La consigne lie les évacuations rapides à l’accord du DSM ou de la coordination médicale.",
-      "source": "2.1.2 Bilan secondaire",
-      "type": "qcm-unique",
-      "choix": [
-        "Le DSM ou la coordination médicale",
-        "Le seul témoin",
-        "Le chef du CIS uniquement",
-        "Le service des pistes"
-      ],
-      "reponse": 0
+      "niveau": "modere",
+      "enonce": "Qui réévalue les garrots une fois la situation stabilisée ?",
+      "explication": "La consigne indique : « réévalués par les équipes médicales ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « réévalués par les équipes médicales »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "équipes médicales",
+        "equipes medicales"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q07",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
       "niveau": "modere",
-      "enonce": "À quelles situations les nouveaux matériels sont-ils essentiellement réservés ?",
-      "explication": "La consigne indique que garrot tourniquet et compresse hémostatique sont essentiellement réservés aux situations d’exception.",
-      "source": "3. Nouveaux matériels",
-      "type": "qcm-unique",
-      "choix": [
-        "Situations d’exception",
-        "Toutes interventions courantes",
-        "Uniquement les accidents de montagne",
-        "Uniquement les victimes inconscientes"
-      ],
-      "reponse": 0
+      "enonce": "Sur un garrot tourniquet, quelle information temporelle doit être inscrite ?",
+      "explication": "La consigne indique : « l'heure de pose du garrot ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « l'heure de pose du garrot »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "heure de pose",
+        "heure de pose du garrot"
+      ]
     },
     {
       "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q08",
       "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
-      "niveau": "facile",
-      "enonce": "Quels deux matériels nouveaux sont nommés dans la consigne ?",
-      "explication": "Le chapitre les nomme comme garrot tourniquet et compresse hémostatique.",
-      "source": "3. Nouveaux matériels",
+      "niveau": "modere",
+      "enonce": "À défaut d’inscription possible sur le garrot, où note-t-on l’heure de pose en présence de nombreuses victimes ?",
+      "explication": "La consigne indique : « sur le front de la victime ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « sur le front de la victime »",
       "type": "reponse-courte",
       "reponsesAcceptees": [
-        "garrot tourniquet et compresse hémostatique",
-        "garrot et compresse"
+        "front",
+        "front de la victime"
       ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q09",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "Quelle position est indiquée pour les troubles de conscience dans cette consigne multi-victimes ?",
+      "explication": "La consigne indique : « Les troubles de conscience imposent la Position Latérale de Sécurité ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « Les troubles de conscience imposent la Position Latérale de Sécurité »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "PLS",
+        "position latérale de sécurité",
+        "position laterale de securite"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q10",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "Pour lutter contre l’hypothermie, de quoi faut-il rapidement isoler la victime avant de la couvrir ?",
+      "explication": "La consigne indique : « isoler la victime du sol et la couvrir ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « isoler la victime du sol et la couvrir »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "sol",
+        "du sol"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q11",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "L’hypothermie accélère-t-elle ou ralentit-elle la coagulation naturelle ?",
+      "explication": "La consigne indique : « coagulation naturelle est ralenti ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « coagulation naturelle est ralenti »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "ralentit",
+        "ralentissement"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q12",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "Quel phénomène doit notamment rechercher la surveillance répétée après arrêt d’une hémorragie ?",
+      "explication": "La consigne indique : « dépister la reprise d'une hémorragie ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 2 — « dépister la reprise d'une hémorragie »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "reprise d’une hémorragie",
+        "reprise d'une hémorragie",
+        "reprise d’une hemorragie",
+        "reprise du saignement"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q13",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "En l’absence de moyen médicalisé sur place, qui est le premier référent des équipiers ?",
+      "explication": "La consigne indique : « le chef d'agrès de chaque engin étant le premier référent ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 3 — « le chef d'agrès de chaque engin étant le premier référent »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "chef d’agrès",
+        "chef d'agrès",
+        "chef d’agres"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q14",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "Quel terme désigne le comblement d’une plaie large et profonde par des compresses avant compression ?",
+      "explication": "La consigne indique : « « packing » ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 3 — « « packing »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "packing"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q15",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "modere",
+      "enonce": "Si le membre est trop petit pour un garrot tourniquet, quel type de garrot est choisi ?",
+      "explication": "La consigne indique : « c'est le garrot improvisé qui est choisi ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 3 — « c'est le garrot improvisé qui est choisi »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "garrot improvisé",
+        "garrot improvise",
+        "garrot tourniquet de fortune"
+      ]
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-q16",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "facile",
+      "enonce": "En l’absence de QuikClot, peut-on réaliser un packing avec des compresses ?",
+      "explication": "La consigne indique : « peut aussi être réalisé par des compresses ».",
+      "source": "Consigne 2016-11 – Prise en charge de victimes en situation multi victimes — p. PDF 3 — « peut aussi être réalisé par des compresses »",
+      "type": "qcm-unique",
+      "choix": [
+        "Oui",
+        "Non"
+      ],
+      "reponse": 0
     }
   ]
 }
