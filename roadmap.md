@@ -3,7 +3,7 @@
 ## Publication Netlify
 - [x] Configurer Netlify pour publier le build statique avec son fichier index.html, sans serveur Lovable.
 - [x] Tester la génération du point d’entrée statique et les pages avec navigation hash.
-- [ ] Vérifier le site Netlify publié : attend l’adresse du site et son redéploiement.
+- [ ] Vérifier le site Netlify après redéploiement : https://zesty-naiad-677357.netlify.app/ répond actuellement 404, ainsi que /data/library.json ; attend que Netlify publie la nouvelle configuration depuis GitHub.
 
 - [x] Étape 1 : fondations + Bibliothèque
 - [x] Étape 2 : Quiz + impression/PDF navigateur, questions issues des PDF Cloudflare
