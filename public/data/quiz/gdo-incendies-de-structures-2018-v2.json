@@ -158,10 +158,63 @@
       "niveau": "hardcore",
       "enonce": "Dans quelle section le GDO Incendies de structures utilise-t-il explicitement la relation P × V = n × R × T ?",
       "type": "qcm-unique",
-      "choix": ["Inertage, pour la quantité de vapeur d’eau formée", "Lecture de la pression d’une bouteille ARI", "Calcul de la portée d’une lance", "Mesure de l’épaisseur des parois"],
+      "choix": [
+        "Inertage, pour la quantité de vapeur d’eau formée",
+        "Lecture de la pression d’une bouteille ARI",
+        "Calcul de la portée d’une lance",
+        "Mesure de l’épaisseur des parois"
+      ],
       "reponse": 0,
       "explication": "La relation est appliquée à la vapeur d’eau supposée se comporter comme un gaz parfait dans la section Inertage. Le document ne l’utilise pas pour déterminer une température d’air dans une bouteille ARI.",
       "source": "GDO Incendies de structures 2018 V2, p. PDF et imprimée 119, § 4."
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-d01",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "difficile",
+      "enonce": "Quelle mise en œuvre caractérise l’attaque de transition pour un volume courant dans le GDO de 2018 ?",
+      "explication": "L’attaque de transition, aussi appelée atténuation, réduit rapidement la puissance du feu depuis l’extérieur avant une attaque intérieure immédiate : passage du mode défensif au mode offensif. Le GDO cite 10 à 15 secondes pour des volumes courants et un jet concentré vers le plafond, à débit important.",
+      "source": "gdo-incendies-de-structures-2018-v2.pdf — p. PDF 77",
+      "type": "qcm-unique",
+      "choix": [
+        "Une attaque extérieure prolongée sans engagement intérieur prévu.",
+        "Un jet concentré depuis l’extérieur vers le plafond pendant environ 10 à 15 secondes, suivi immédiatement d’une attaque intérieure.",
+        "Un jet diffusé permanent depuis l’intérieur vers une fenêtre.",
+        "Une ouverture maximale de tous les ouvrants sans application d’eau."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-d02",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "difficile",
+      "enonce": "Dans la lutte contre les propagations externes, quel objectif correspond à l’emploi d’une lance « queue de paon » interposée entre les flammes et les biens menacés ?",
+      "explication": "Le GDO distingue l’action à la source, la réduction du flux rayonné et l’arrosage des biens menacés. La queue de paon relève de la deuxième option : un plan vertical d’eau pulvérisée s’interpose entre les flammes et les biens susceptibles de pyrolyser puis de s’enflammer.",
+      "source": "gdo-incendies-de-structures-2018-v2.pdf — p. PDF 72",
+      "type": "qcm-unique",
+      "choix": [
+        "Augmenter la ventilation du foyer.",
+        "Refroidir exclusivement le combustible à cœur.",
+        "Réduire le flux de chaleur rayonnée par un écran d’eau pulvérisée vertical.",
+        "Créer un exutoire de fumées."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gdo-incendies-de-structures-2018-v2-h01",
+      "document": "gdo-incendies-de-structures-2018-v2",
+      "niveau": "hardcore",
+      "enonce": "En attaque menée en antiventilation, quelle application d’eau le GDO prévoit-il après la phase d’inertage pour mouiller les braises ?",
+      "explication": "L’inertage seul a peu de chances de produire une extinction totale et rapide. Le GDO prévoit donc une phase de mouillage des braises avec des jets à très grosses gouttes et des débits faibles. La pulvérisation fine est un atout pour la phase préalable d’inertage, mais ne doit pas être confondue avec cette application sur les braises.",
+      "source": "gdo-incendies-de-structures-2018-v2.pdf — p. PDF 76",
+      "type": "qcm-unique",
+      "choix": [
+        "Des jets à très grosses gouttes avec des débits faibles.",
+        "Un brouillard le plus fin possible à débit maximal en continu.",
+        "Aucune application : l’inertage garantit l’extinction totale.",
+        "Un arrosage exclusif des murs tièdes à très fort débit."
+      ],
+      "reponse": 0
     }
   ]
 }

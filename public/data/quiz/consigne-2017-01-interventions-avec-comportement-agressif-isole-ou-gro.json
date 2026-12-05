@@ -208,6 +208,54 @@
       "reponsesAcceptees": [
         "soutien psychologique"
       ]
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-d01",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "difficile",
+      "enonce": "Au niveau 1 pour comportement agressif, quel renfort s’ajoute aux moyens du niveau courant ?",
+      "explication": "La consigne ajoute au niveau courant un chef de groupe et un CCF armé à quatre SP, remplacé le cas échéant par un FPT à quatre. Les moyens du niveau courant restent adaptés à la mission, par exemple VSAV pour secours à personne ou FPT/EPA pour feu.",
+      "source": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro.pdf — p. PDF 2",
+      "type": "qcm-unique",
+      "choix": [
+        "Un chef de site et une VSM uniquement.",
+        "Deux FPT à six sans chef de groupe.",
+        "Un chef de groupe et un CCF à quatre SP, ou à défaut un FPT à quatre.",
+        "Un PC de colonne seul."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-d02",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "difficile",
+      "enonce": "En contexte agressif, quel cadre assure l’interface avec les autres services présents sur le terrain ?",
+      "explication": "La répartition des missions attribue au chef de colonne territorial l’interface avec les autres services sur le terrain. Le chef de groupe gère les moyens SP, le chef de colonne de renfort assure l’interface en CIC ou CORG, et le chef de site fait le lien avec le DOS au PCO ou au COD.",
+      "source": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Le chef de colonne territorial.",
+        "Le chef de colonne de renfort en salle de régulation.",
+        "Le sous-officier opération du CIS exclusivement.",
+        "Le conducteur du premier engin."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro-h01",
+      "document": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro",
+      "niveau": "hardcore",
+      "enonce": "Quelle adaptation des établissements est explicitement citée comme exemple pendant une intervention en contexte agressif ?",
+      "explication": "Dans les mesures de sécurité à adapter en permanence, la consigne cite le choix des EPI et des matériels, avec l’exemple précis des tuyaux souples en remplacement des LDT. Cette mesure s’inscrit dans une adaptation continue à la situation, avec surveillance et soutiens si nécessaire ; elle n’impose pas la suppression générale des établissements.",
+      "source": "consigne-2017-01-interventions-avec-comportement-agressif-isole-ou-gro.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Employer systématiquement la LDT plutôt que les tuyaux souples.",
+        "Remplacer tout établissement par un canon fixe.",
+        "Supprimer les moyens hydrauliques dès qu’un attroupement est visible.",
+        "Utiliser des tuyaux souples en lieu et place des LDT."
+      ],
+      "reponse": 3
     }
   ]
 }

@@ -212,6 +212,54 @@
         "CMIC",
         "RCH3"
       ]
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-d01",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "difficile",
+      "enonce": "Sur un incendie avec engrais, quelle combinaison du tableau opérationnel conduit à une action défensive ?",
+      "explication": "Le tableau associe le risque d’explosion et l’action défensive à la réunion de deux réponses positives : feu à l’intérieur d’un bâtiment avec fumées chargées, noires et rayonnantes, et présence de produit contaminant. Il cite notamment hydrocarbures, produits chlorés, soufrés, métaux en poudre et combustibles parmi les contaminants.",
+      "source": "consigne-2019-003-intervention-en-milieu-agricole.pdf — p. PDF 1",
+      "type": "qcm-unique",
+      "choix": [
+        "Feu extérieur sans fumées chargées, avec produit contaminant.",
+        "Feu intérieur au bâtiment avec fumées noires et rayonnantes, et présence de produit contaminant.",
+        "Tout engrais stocké à l’air libre, sans incendie.",
+        "Absence de feu intérieur avec fumées chargées, quel que soit le contaminant."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-d02",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "difficile",
+      "enonce": "Après les mesures préalables de protection, quelle succession d’agents extincteurs la consigne privilégie-t-elle sur des produits phytosanitaires ?",
+      "explication": "La consigne demande, avant d’envisager l’extinction, des EPI, une protection respiratoire et un périmètre de sécurité de 100 m. Elle préconise ensuite de privilégier une attaque à l’eau dopée puis à la mousse, tout en prenant en compte les incompatibilités et les eaux d’extinction polluantes.",
+      "source": "consigne-2019-003-intervention-en-milieu-agricole.pdf — p. PDF 2",
+      "type": "qcm-unique",
+      "choix": [
+        "Poudre puis sable.",
+        "Mousse puis jet d’eau plein uniquement.",
+        "Eau dopée puis mousse.",
+        "Dioxyde de carbone puis poudre exclusivement."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2019-003-intervention-en-milieu-agricole-h01",
+      "document": "consigne-2019-003-intervention-en-milieu-agricole",
+      "niveau": "hardcore",
+      "enonce": "Quel ensemble ne contient que des gaz explicitement cités comme toxiques potentiellement présents dans une installation de méthanisation ?",
+      "explication": "En complément de règles assimilées à la PGR, la consigne exige de prendre en compte un risque toxique. Sa liste cite l’hydrogène sulfuré, le monoxyde et le dioxyde de carbone, le dioxyde de soufre et l’ammoniac. L’appui CMIC et/ou RCH3 est à rechercher dans tous les cas.",
+      "source": "consigne-2019-003-intervention-en-milieu-agricole.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Hydrogène sulfuré, monoxyde et dioxyde de carbone, dioxyde de soufre, ammoniac.",
+        "Hélium, néon, argon, krypton.",
+        "Hydrogène sulfuré, chlore, fluor, ozone.",
+        "Monoxyde de carbone, phosgène, brome, chlore."
+      ],
+      "reponse": 0
     }
   ]
 }

@@ -171,7 +171,12 @@
       "niveau": "difficile",
       "enonce": "Quel est le diamètre de la corde semi-statique du LSPCC selon le GTO Sauvetage et mise en sécurité ?",
       "type": "qcm-unique",
-      "choix": ["7 mm", "9 mm", "12 à 13 mm", "18 à 20 mm"],
+      "choix": [
+        "7 mm",
+        "9 mm",
+        "12 à 13 mm",
+        "18 à 20 mm"
+      ],
       "reponse": 2,
       "explication": "La corde du LSPCC a un diamètre de 12 à 13 mm. Il s’agit du diamètre de la corde complète, composée d’une gaine et d’une âme, et non de l’épaisseur de la seule gaine.",
       "source": "GTO Sauvetage et mise en sécurité, p. PDF 45 ; même valeur dans le RDP Sauvetages et mises en sécurité, p. PDF 58."
@@ -182,7 +187,12 @@
       "niveau": "hardcore",
       "enonce": "Quelle longueur de corde LSPCC le GTO attribue-t-il au lot échelle ?",
       "type": "qcm-unique",
-      "choix": ["20 m", "30 m", "50 m", "60 m"],
+      "choix": [
+        "20 m",
+        "30 m",
+        "50 m",
+        "60 m"
+      ],
       "reponse": 3,
       "explication": "Le lot engin comporte une corde de 30 m et le lot échelle une corde de 60 m ; leur diamètre est de 12 à 13 mm.",
       "source": "GTO Sauvetage et mise en sécurité, p. PDF 45."
@@ -193,10 +203,63 @@
       "niveau": "hardcore",
       "enonce": "Combien de tours au minimum le GTO exige-t-il pour un nœud autobloquant réalisé avec les cordelettes du LSPCC ?",
       "type": "qcm-unique",
-      "choix": ["Un tour", "Deux tours", "Trois tours", "Cinq tours"],
+      "choix": [
+        "Un tour",
+        "Deux tours",
+        "Trois tours",
+        "Cinq tours"
+      ],
       "reponse": 2,
       "explication": "Le GTO demande trois tours minimum, avec des brins parallèles. Les cordelettes de 50 à 60 cm ne doivent pas servir à confectionner des amarrages.",
       "source": "GTO Sauvetage et mise en sécurité, p. PDF 48."
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-d01",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "difficile",
+      "enonce": "Après l’accident d’un sapeur-pompier en intervention, quelle mesure concernant les équipes déjà engagées le guide envisage-t-il selon la nature de l’événement et la gravité des blessures ?",
+      "explication": "L’accident peut provoquer des réactions inappropriées ou une sidération compromettant la sécurité et la poursuite de l’intervention. Le guide envisage donc de relever tout ou partie du personnel, de le mettre au repos et d’assurer un suivi psychologique individuel et collectif.",
+      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 110.",
+      "type": "qcm-unique",
+      "choix": [
+        "Maintenir obligatoirement toutes les équipes à leur poste jusqu’à la fin.",
+        "Interdire tout remplacement avant l’évacuation complète du matériel.",
+        "Remplacer uniquement le chef d’agrès, sans autre mesure.",
+        "Faire relever tout ou partie du personnel, avec repos et suivi psychologique."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-d02",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "difficile",
+      "enonce": "En situation dégradée, quel usage d’un espace d’attente sécurisé le guide prévoit-il pour les sapeurs-pompiers ?",
+      "explication": "Les EAS sont initialement destinés à protéger le public ne pouvant utiliser les dégagements pour évacuer. Compte tenu de leur protection vis-à-vis d’un feu extérieur à l’espace, le guide prévoit aussi que des sapeurs-pompiers puissent s’y réfugier et y attendre une aide extérieure.",
+      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 110.",
+      "type": "qcm-unique",
+      "choix": [
+        "Y établir systématiquement le foyer d’entraînement.",
+        "S’y réfugier et y attendre une aide extérieure.",
+        "Les utiliser uniquement comme stockage des bouteilles vides.",
+        "Les exclure de toute solution de refuge pour les intervenants."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-et-mise-en-securite-h01",
+      "document": "gto-sauvetage-et-mise-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans la manœuvre de Denver décrite par le guide, comment le deuxième sauveteur place-t-il ses mains lorsqu’il pousse la victime vers le haut ?",
+      "explication": "Dans la séquence illustrée, le premier sauveteur pousse vers l’avant et le deuxième vers le haut. Ce dernier garde les mains en poings afin d’éviter une blessure au poignet. Il s’agit d’un détail propre à la gestuelle de cette manœuvre.",
+      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 127.",
+      "type": "qcm-unique",
+      "choix": [
+        "Les mains à plat, poignets en extension maximale.",
+        "Les doigts entrelacés derrière la nuque de la victime.",
+        "Les mains fermées en poings.",
+        "Les mains ouvertes sur la visière du masque."
+      ],
+      "reponse": 2
     }
   ]
 }

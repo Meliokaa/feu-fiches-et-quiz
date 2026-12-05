@@ -439,10 +439,63 @@
       "niveau": "difficile",
       "enonce": "À partir de quelle durée le GO SSUAP considère-t-il qu’une compression de membre est prolongée ?",
       "type": "qcm-unique",
-      "choix": ["Strictement plus de 30 minutes", "Strictement plus de 1 heure", "Strictement plus de 2 heures", "Exactement 2 heures, sans dépasser ce seuil"],
+      "choix": [
+        "Strictement plus de 30 minutes",
+        "Strictement plus de 1 heure",
+        "Strictement plus de 2 heures",
+        "Exactement 2 heures, sans dépasser ce seuil"
+      ],
       "reponse": 2,
       "explication": "Le seuil du GO SSUAP est strict : la compression est dite prolongée lorsqu’elle dure plus de 2 heures. Une compression d’exactement 2 heures ne satisfait donc pas cette définition.",
       "source": "GO SSUAP, fiche IV-E-6, p. PDF 305, p. interne 1/4."
+    },
+    {
+      "id": "go-ssuap-d01",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "Selon le GO SSUAP, après les 40 insufflations initiales chez un nouveau-né en détresse à la naissance, la fréquence cardiaque mesurée est de 80/min. Quelle conduite est prescrite ?",
+      "explication": "Pour une fréquence cardiaque comprise entre 60 et 100/min, le guide prescrit des insufflations à l’air à raison de 40 par minute, sans compressions thoraciques. Il demande également de protéger le nouveau-né du froid et de réévaluer sa fréquence cardiaque toutes les minutes.",
+      "source": "go-ssuap.pdf — page PDF 157, fiche IV-B-8.",
+      "type": "qcm-unique",
+      "choix": [
+        "Commencer immédiatement les compressions thoraciques seules.",
+        "Arrêter toute assistance et surveiller uniquement la coloration.",
+        "Réaliser une défibrillation avant de reprendre les insufflations.",
+        "Poursuivre les insufflations à l’air à 40/min, sans compressions thoraciques."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "go-ssuap-d02",
+      "document": "go-ssuap",
+      "niveau": "difficile",
+      "enonce": "Lors des cinq premières insufflations chez un nouveau-né dont l’état reste inchangé après les gestes initiaux, quelle durée de maintien des poumons gonflés le GO SSUAP indique-t-il ?",
+      "explication": "Le guide demande de maintenir les poumons gonflés pendant 2 à 3 secondes à chacune des cinq premières insufflations afin de faciliter l’expansion pulmonaire. En l’absence de soulèvement thoracique après ces insufflations, il faut vérifier la liberté des voies aériennes et l’étanchéité du masque.",
+      "source": "go-ssuap.pdf — page PDF 157, fiche IV-B-8.",
+      "type": "qcm-unique",
+      "choix": [
+        "2 à 3 secondes.",
+        "Moins d’une demi-seconde.",
+        "8 à 10 secondes.",
+        "15 secondes."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "go-ssuap-h01",
+      "document": "go-ssuap",
+      "niveau": "hardcore",
+      "enonce": "Dans le tableau du GO SSUAP consacré à l’adaptation du nouveau-né, quelle SpO2 préductale est indiquée comme acceptable à 3 minutes de vie ?",
+      "explication": "Le tableau donne une SpO2 acceptable de 70 % à 3 minutes, mesurée au bras droit en préductal. Il présente une progression avec le temps après l’expulsion : 60 % à 2 minutes, 70 % à 3 minutes, 80 % à 4 minutes, 85 % à 5 minutes et 90 % à 10 minutes.",
+      "source": "go-ssuap.pdf — page PDF 156, fiche IV-B-8, tableau 1.",
+      "type": "qcm-unique",
+      "choix": [
+        "60 %.",
+        "85 %.",
+        "70 %.",
+        "90 %."
+      ],
+      "reponse": 2
     }
   ]
 }

@@ -200,6 +200,54 @@
       "reponsesAcceptees": [
         "tension de pas"
       ]
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-d01",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "Pour une ligne HTB, quelles informations disponibles sur le pylône le COS doit-il préciser lors de la demande de coupure ?",
+      "explication": "La consigne demande au COS de préciser ces trois informations pour les lignes HTB, car elles sont disponibles sur le pylône et permettent de caractériser l’ouvrage concerné. La demande de coupure passe par le CODIS vers le gestionnaire ; elle ne vaut pas à elle seule garantie d’absence de tension.",
+      "source": "consigne-2021-01-risque-electrique.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement la couleur du pylône.",
+        "La puissance du premier appareil raccordé.",
+        "Seulement le nombre de conducteurs visibles.",
+        "Le numéro du pylône, le voltage et le nom de la ligne."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-d02",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "difficile",
+      "enonce": "Un cheminement en toiture est nécessaire en présence de photovoltaïque. Quelle solution la consigne demande-t-elle de privilégier ?",
+      "explication": "Le cheminement sur les panneaux est à proscrire autant que possible : casse et risque électrique, dégradation susceptible d’entraîner un incendie ultérieur, et glissade. La consigne privilégie une échelle de toit plate et le LSPCC, sans casser les panneaux.",
+      "source": "consigne-2021-01-risque-electrique.pdf — p. PDF 4",
+      "type": "qcm-unique",
+      "choix": [
+        "Marcher au centre des panneaux pour répartir les charges.",
+        "Utiliser une échelle de toit plate et le LSPCC, en évitant autant que possible les panneaux et en prenant garde de ne pas les casser.",
+        "Retirer le LSPCC pour éviter toute proximité avec les panneaux.",
+        "Briser d’abord les panneaux pour supprimer leur production."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2021-01-risque-electrique-h01",
+      "document": "consigne-2021-01-risque-electrique",
+      "niveau": "hardcore",
+      "enonce": "Dans la description de la chaussée photovoltaïque WATTWAY, quel montage et quelle tension maximale sont indiqués pour les dalles ?",
+      "explication": "La consigne décrit des dalles branchées en série par trois, pouvant fournir une tension maximale de 60 V. La page précédente situe également l’armoire DC amont à une tension inférieure ou égale à 60 V continus. Ce cas précis ne doit pas être généralisé aux installations photovoltaïques sur bâtiment.",
+      "source": "consigne-2021-01-risque-electrique.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Trois dalles en parallèle, 230 V alternatifs.",
+        "Deux dalles en série, 1500 V continus.",
+        "Trois dalles en série, 60 V au maximum.",
+        "Six dalles en parallèle, 400 V alternatifs."
+      ],
+      "reponse": 2
     }
   ]
 }

@@ -150,7 +150,12 @@
       "niveau": "hardcore",
       "enonce": "Dans l’annexe C du GTO, à quelle température est donnée la pression de remplissage de 300 bar avec un facteur Z de 1,1 ?",
       "type": "qcm-unique",
-      "choix": ["0 °C", "15 °C", "20 °C", "100 °C"],
+      "choix": [
+        "0 °C",
+        "15 °C",
+        "20 °C",
+        "100 °C"
+      ],
       "reponse": 1,
       "explication": "L’annexe C définit la pression de remplissage à 300 bar et 15 °C, avec un facteur de compressibilité Z de 1,1. Ce n’est pas une température universelle déduite de la seule pression.",
       "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
@@ -161,7 +166,12 @@
       "niveau": "hardcore",
       "enonce": "Quel volume d’air disponible l’exemple de l’annexe C annonce-t-il pour une bouteille de 7 litres à 300 bar ?",
       "type": "qcm-unique",
-      "choix": ["1 400 litres", "1 909 litres", "2 100 litres", "2 310 litres"],
+      "choix": [
+        "1 400 litres",
+        "1 909 litres",
+        "2 100 litres",
+        "2 310 litres"
+      ],
       "reponse": 1,
       "explication": "L’exemple du document annonce 1 909 litres disponibles et environ 19 minutes avec une consommation de 100 l/min. Ces résultats sont ceux de l’annexe, sans recalcul ajouté.",
       "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
@@ -172,10 +182,63 @@
       "niveau": "hardcore",
       "enonce": "Selon le GTO, vers où progresse-t-on lorsqu’on rencontre trois olives successives en deuxième position sur la ligne guide ?",
       "type": "qcm-unique",
-      "choix": ["Vers la sortie", "Vers le sinistre", "Vers le contrôleur", "Vers le point de repli obligatoire"],
+      "choix": [
+        "Vers la sortie",
+        "Vers le sinistre",
+        "Vers le contrôleur",
+        "Vers le point de repli obligatoire"
+      ],
       "reponse": 1,
       "explication": "Trois olives successives en deuxième position indiquent la progression vers le sinistre ; une olive isolée en deuxième position indique la sortie.",
       "source": "GTO Engagement en milieux viciés, p. PDF 19."
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d01",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "En phase d’action, à quel binôme doit être attribuée la mission combinée d’aide à l’établissement des tuyaux et de contrôle de l’ouvrant ?",
+      "explication": "Le guide attribue cette mission à un autre binôme que le binôme de sécurité. L’objectif est de préserver la capacité opérationnelle totale de ce dernier, dont les missions en phase d’action doivent rester limitées à la sécurité et au sauvetage.",
+      "source": "gto-engagement-milieux-vicies.pdf — page PDF 26.",
+      "type": "qcm-unique",
+      "choix": [
+        "Au binôme de sécurité, même s’il doit abandonner sa disponibilité.",
+        "À un autre binôme que le binôme de sécurité.",
+        "Au contrôleur, qui quitte alors son point de pénétration.",
+        "À l’un des membres du binôme engagé, détaché seul."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d02",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quelle mesure organisationnelle doit accompagner l’engagement du binôme de sécurité ?",
+      "explication": "L’engagement du binôme de sécurité implique de désigner au plus tôt un nouveau binôme pour le remplacer. La fonction de sécurité doit ainsi être rétablie pendant que le premier binôme intervient auprès des personnels en difficulté.",
+      "source": "gto-engagement-milieux-vicies.pdf — page PDF 26.",
+      "type": "qcm-unique",
+      "choix": [
+        "Supprimer la fonction de sécurité jusqu’à la fin de l’intervention.",
+        "Confier automatiquement la fonction de sécurité au contrôleur seul.",
+        "Attendre obligatoirement son retour avant toute désignation.",
+        "Désigner au plus tôt un nouveau binôme de sécurité."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h01",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quelle composition minimale le guide fixe-t-il pour un groupe d’exploration de longue durée, ou GELD ?",
+      "explication": "Le GELD doit comprendre au minimum un chef et deux binômes, soit cinq personnes. Le guide associe ce dispositif aux engagements nécessitant des équipements et des compétences adaptés, notamment lorsque les cheminements sont complexes ou les distances élevées.",
+      "source": "gto-engagement-milieux-vicies.pdf — pages PDF 26-27.",
+      "type": "qcm-unique",
+      "choix": [
+        "Un chef et deux binômes.",
+        "Un chef et un binôme.",
+        "Deux chefs et un binôme.",
+        "Un chef et trois binômes."
+      ],
+      "reponse": 0
     }
   ]
 }

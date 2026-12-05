@@ -168,6 +168,54 @@
         "Les deux mains sur l’obstacle",
         "Toujours une main sur l’ARI"
       ]
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-d01",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Dans un message de détresse NELAR, quelle information doit être donnée sous la rubrique « Air » ?",
+      "explication": "La rubrique « Air » correspond à la pression lue au manomètre. Le message est introduit par « URGENT, URGENT, URGENT », puis fournit le nom, l’engin, la localisation, l’air et les renforts nécessaires. Une pression mesurée est attendue, et non une estimation subjective de l’autonomie.",
+      "source": "rdp-sauvegarde-operationnelle.pdf — page PDF 22, page imprimée 17.",
+      "type": "qcm-unique",
+      "choix": [
+        "La température supposée des fumées.",
+        "Le volume nominal de la bouteille uniquement.",
+        "La pression au manomètre.",
+        "Le débit nominal de la lance."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-d02",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "difficile",
+      "enonce": "Lors de l’abordage d’un sauveteur blessé ou inconscient, comment le RDP prévoit-il de vérifier la présence d’air dans son masque ?",
+      "explication": "Le référentiel associe l’appréciation de la ventilation de la victime à une vérification du fonctionnement de la soupape à la demande par pression sur le by-pass. Il demande aussi de vérifier la pression au manomètre et de mettre en place une assistance en air si nécessaire.",
+      "source": "rdp-sauvegarde-operationnelle.pdf — page PDF 25, page imprimée 20.",
+      "type": "qcm-unique",
+      "choix": [
+        "En appréciant sa ventilation et en vérifiant le fonctionnement de la SAD par pression sur le by-pass.",
+        "En retirant immédiatement le masque pour écouter la respiration.",
+        "En se fondant uniquement sur la couleur extérieure de la bouteille.",
+        "En fermant le robinet de la bouteille puis en attendant une réaction."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-sauvegarde-operationnelle-h01",
+      "document": "rdp-sauvegarde-operationnelle",
+      "niveau": "hardcore",
+      "enonce": "Dans le packaging d’un sauveteur décrit par le RDP, où faut-il passer la sangle ventrale de son ARI avant de serrer les bretelles dorsales ?",
+      "explication": "La première étape consiste à passer la sangle ventrale sous la cuisse de la victime. Les bretelles dorsales sont ensuite serrées afin que le harnais fasse corps avec elle. Ce packaging prépare le déplacement lorsque l’extraction comporte notamment des virages, des escaliers ou une longue distance.",
+      "source": "rdp-sauvegarde-operationnelle.pdf — page PDF 25, page imprimée 20.",
+      "type": "qcm-unique",
+      "choix": [
+        "Autour du cou.",
+        "Autour des deux poignets.",
+        "Sous la visière du masque.",
+        "Sous la cuisse."
+      ],
+      "reponse": 3
     }
   ]
 }

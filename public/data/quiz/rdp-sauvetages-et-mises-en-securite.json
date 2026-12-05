@@ -170,6 +170,54 @@
         "Croisées derrière le dossier",
         "À l’extérieur des pieds de la chaise"
       ]
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-d01",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Pour préparer la mise en sécurité d’une personne à mobilité réduite depuis un espace d’attente sécurisé, quels facteurs le RDP cite-t-il comme pouvant rendre les techniques présentées inadaptées ?",
+      "explication": "Le référentiel souligne que les techniques proposées peuvent être inadaptées en raison du poids et/ou de la pathologie de la victime. Leur présentation ne dispense donc pas d’évaluer leur pertinence pour la personne concernée, même lorsque les communications existantes permettent l’évacuation.",
+      "source": "rdp-sauvetages-et-mises-en-securite.pdf — page PDF 15.",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement la couleur du fauteuil.",
+        "Le poids et/ou la pathologie de la victime.",
+        "Uniquement le nombre de fenêtres de l’espace sécurisé.",
+        "L’absence d’un ascenseur, quelles que soient les autres conditions."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-d02",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Lors du transport d’une victime sur une chaise d’ameublement, quel secouriste donne le commandement pour se relever et commencer le déplacement ?",
+      "explication": "Le secouriste 1, placé derrière le dossier, donne le commandement. Le secouriste 2 est accroupi entre les pieds avant, face à la victime, et saisit ces pieds à leurs extrémités. Le relevage et le déplacement sont ainsi coordonnés par le secouriste situé au dossier.",
+      "source": "rdp-sauvetages-et-mises-en-securite.pdf — page PDF 17.",
+      "type": "qcm-unique",
+      "choix": [
+        "La victime, sans coordination préalable.",
+        "Le secouriste 2, placé aux pieds avant.",
+        "Le secouriste 1, placé derrière le dossier.",
+        "Un troisième secouriste obligatoirement placé à l’étage inférieur."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "rdp-sauvetages-et-mises-en-securite-h01",
+      "document": "rdp-sauvetages-et-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans la technique du « porter » illustrée par le RDP pour déplacer une victime non valide, quelle prise des membres supérieurs est décrite pour les sauveteurs ?",
+      "explication": "Après le positionnement du fauteuil au nez de la première marche et le verrouillage de ses roues, la victime place ses bras autour des personnels. Le texte précise ensuite que chaque membre du binôme vient se saisir les poignets, avant d’assurer une descente prudente.",
+      "source": "rdp-sauvetages-et-mises-en-securite.pdf — page PDF 16.",
+      "type": "qcm-unique",
+      "choix": [
+        "Chaque membre du binôme vient se saisir les poignets.",
+        "Les sauveteurs saisissent uniquement les vêtements au niveau du col.",
+        "Chaque sauveteur garde ses mains sur ses propres épaules.",
+        "Les sauveteurs portent exclusivement la victime par les avant-bras de celle-ci."
+      ],
+      "reponse": 0
     }
   ]
 }

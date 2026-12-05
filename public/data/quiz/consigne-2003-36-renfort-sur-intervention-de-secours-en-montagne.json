@@ -201,6 +201,54 @@
         "une réquisition",
         "une requisition"
       ]
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-d01",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne 2003-36, que doit faire le CODIS si le secours montagne de Tarentaise ou de Maurienne demande au SDIS d'intervenir à la place de ses propres moyens ?",
+      "explication": "La clause applicable « dans tous les cas » impose au CODIS de prévenir le fonctionnaire de permanence du SIDPC et d'établir un rapport d'intervention particulière. Elle vise une substitution aux moyens du service montagne, et pas seulement un renfort ordinaire.",
+      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Informer le SIDPC de permanence et établir un rapport d'intervention particulière",
+        "Informer uniquement le CIS local",
+        "Obtenir systématiquement une réquisition judiciaire",
+        "Clore le suivi opérationnel dès le départ des moyens"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-d02",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne 2003-36, à quel moment passe-t-on de la reconnaissance initiale à l'organisation d'une recherche avec application du découpage géographique départemental ?",
+      "explication": "La reconnaissance sert à confirmer les indices et à secourir une personne à proximité immédiate. Si les indices sont confirmés sans présence de la personne à proximité, une recherche doit être organisée : le découpage en zone SP et zone police/gendarmerie intervient alors.",
+      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Dès le premier appel, sans vérification",
+        "Lorsque les indices sont confirmés et que la personne n'est pas à proximité",
+        "Uniquement après vingt-quatre heures de disparition",
+        "Après découverte de la personne"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne-h01",
+      "document": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne",
+      "niveau": "hardcore",
+      "enonce": "Dans la procédure sans PSS de la consigne 2003-36, quel ensemble de destinataires le CTA doit-il prévenir, le cas échéant ?",
+      "explication": "Le dernier tiret du paragraphe 1-1 prescrit : « Le CTA préviendra le COG, le Centre 15, la SIC, le cas échéant ». Cette information par le CTA est distincte du contact CODIS–SIDPC prévu dans le même paragraphe.",
+      "source": "consigne-2003-36-renfort-sur-intervention-de-secours-en-montagne.pdf — page 1 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Le COZ, la base aérienne et le SAMU uniquement",
+        "Le SIDPC, le procureur et le COZ uniquement",
+        "Le COG, le Centre 15 et la SIC",
+        "Le service des pistes et la seule mairie"
+      ],
+      "reponse": 2
     }
   ]
 }

@@ -145,6 +145,8 @@ function Play({ map, hand, signal, onEnd }: { map: ReturnType<typeof generateMap
         lastHud = now;
         setHud({ air: s.air, stress: s.stress, contact: s.contact, carrying: s.carrying, retreat: s.retreat, recon: !!s.recon, talkCd: s.talkCd });
         c.parentElement?.setAttribute("data-scene-ready", "1");
+        c.parentElement?.setAttribute("data-player-x", String(s.x));
+        c.parentElement?.setAttribute("data-player-y", String(s.y));
       }
       if (s.status !== "playing") { endRef.current(s); return; }
       raf = requestAnimationFrame(loop);

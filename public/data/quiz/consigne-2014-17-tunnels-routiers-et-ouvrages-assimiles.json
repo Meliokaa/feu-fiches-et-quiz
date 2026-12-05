@@ -200,6 +200,54 @@
         "caméra thermique",
         "camera thermique"
       ]
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-d01",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "difficile",
+      "enonce": "Dans un tunnel bitube, la position du véhicule en feu est connue. Où le groupe engagé dans le tube sain doit-il s’arrêter ?",
+      "explication": "La procédure prévoit un arrêt dans le sens de circulation du tube sain au by-pass précédant le feu supposé. Un binôme muni d’une caméra thermique part ensuite en reconnaissance dans le tube sinistré, en remontant si possible vers l’incendie ; le binôme du VTU assure la sécurité.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles.pdf — p. PDF 11",
+      "type": "qcm-unique",
+      "choix": [
+        "Au by-pass suivant le feu, après l’avoir dépassé.",
+        "À la sortie du tube sain, sans utiliser les by-pass.",
+        "À hauteur exacte du véhicule en feu, indépendamment des by-pass.",
+        "Dans le sens de circulation du tube sain, au by-pass précédant la position supposée du véhicule en feu."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-d02",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "difficile",
+      "enonce": "En tunnel, un FPT en progression subit un flux thermique important et ne peut pas se replier en marche arrière. Quelle conduite est prescrite ?",
+      "explication": "Après tentative de marche arrière et mise en œuvre de l’autoprotection si disponible, les difficultés de recul conduisent au repli du personnel. L’engin est abandonné moteur tournant, avec autoprotection si elle existe. Le groupe rejoint une zone sécurisée et informe au plus vite le CDG ou le COS du repli puis de son arrivée en sécurité.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles.pdf — p. PDF 14",
+      "type": "qcm-unique",
+      "choix": [
+        "Couper le moteur et attendre les renforts dans la cabine.",
+        "Abandonner l’engin moteur tournant avec autoprotection si elle existe, évacuer par VTU ou à pied vers une zone sécurisée et informer rapidement le commandement.",
+        "Poursuivre la progression jusqu’au foyer.",
+        "Éteindre l’autoprotection avant de quitter l’engin."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles-h01",
+      "document": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles",
+      "niveau": "hardcore",
+      "enonce": "Lors de la manœuvre de « part du feu » en tunnel, quel réglage du canon et quel fonctionnement de la pompe sont prévus avant l’évacuation dans le VTU ?",
+      "explication": "Quand la progression devient impossible, BAT et BAL établissent sur ordre un canon. Son réglage et sa direction doivent couvrir la plus grande section possible du tunnel ; le conducteur laisse tourner la pompe afin de l’alimenter correctement et enclenche l’autoprotection si elle existe. Tous les personnels évacuent ensuite par le VTU.",
+      "source": "consigne-2014-17-tunnels-routiers-et-ouvrages-assimiles.pdf — p. PDF 13",
+      "type": "qcm-unique",
+      "choix": [
+        "Jet vers le seul plafond et pompe arrêtée après établissement.",
+        "Jet concentré au sol et pompe au ralenti sans alimentation du canon.",
+        "Jet couvrant la plus grande section possible du tunnel et pompe laissée en fonctionnement pour alimenter correctement le canon.",
+        "Canon fermé et pompe arrêtée pour préserver la réserve d’eau."
+      ],
+      "reponse": 2
     }
   ]
 }

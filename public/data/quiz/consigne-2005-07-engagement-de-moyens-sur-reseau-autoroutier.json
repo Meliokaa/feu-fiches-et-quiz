@@ -110,6 +110,54 @@
       "reponsesAcceptees": [
         "CESAR"
       ]
+    },
+    {
+      "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-d01",
+      "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
+      "niveau": "difficile",
+      "enonce": "Sur AREA, à quel opérateur la consigne 2005-07 confie-t-elle personnellement la demande systématique du numéro d'événement ?",
+      "explication": "Le texte intégral désigne « l'opérateur traitant l'appel » lorsque le CTA engage des moyens sur AREA. C'est lui qui demande le numéro à l'opérateur CESAR ; la tâche n'est pas reportée au traitement comptable.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "À l'opérateur CTA traitant l'appel",
+        "Au seul chef d'agrès à son retour",
+        "Au service facturation après clôture",
+        "Au conducteur du premier engin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-d02",
+      "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
+      "niveau": "difficile",
+      "enonce": "Dans le texte intégral de la consigne 2005-07 (page 2), quelle mention l'opérateur doit-il noter dans « message pour historique » ?",
+      "explication": "Le texte intégral demande de noter « inter autoroute » dans « message pour historique ». Cette question vise la mention littérale de la page 2, et non le chemin de messagerie CESAR présenté dans la synthèse page 1.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Secours montagne",
+        "Inter autoroute",
+        "Hors service",
+        "Intervention particulière"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier-h01",
+      "document": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier",
+      "niveau": "hardcore",
+      "enonce": "Quelle différence de formulation du délai de communication du numéro autoroutier faut-il relever entre la synthèse et le texte intégral de la consigne 2005-07, lorsque le CESAR/CESAM requérant ne le donne pas immédiatement ?",
+      "explication": "La synthèse page 1 indique « immédiatement ou à défaut, en fin d'opération ». Le texte intégral page 2 écrit « immédiatement ou à défaut avant la fin de l'opération en cours ». Cette question compare les deux formulations documentaires sans les présenter comme rigoureusement identiques et sans inventer de règle de priorité entre elles.",
+      "source": "consigne-2005-07-engagement-de-moyens-sur-reseau-autoroutier.pdf — pages 1 et 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Synthèse : en fin d'opération ; texte intégral : avant la fin de l'opération en cours",
+        "Synthèse : sous 24 heures ; texte intégral : sous 48 heures",
+        "Synthèse : avant engagement ; texte intégral : après facturation",
+        "Aucune : les deux pages portent exactement « après clôture comptable »"
+      ],
+      "reponse": 0
     }
   ]
 }

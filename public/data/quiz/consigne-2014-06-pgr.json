@@ -200,6 +200,54 @@
         "bilan annuel",
         "le bilan annuel"
       ]
+    },
+    {
+      "id": "consigne-2014-06-pgr-d01",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "difficile",
+      "enonce": "Une PGR était justifiée à l’appel, mais une action adaptée sur un organe de sécurité maîtrise rapidement le risque. Quelle suite prévoit la consigne ?",
+      "explication": "La maîtrise rapide ne remet pas en cause une PGR justifiée à l’appel. La consigne exclut dans ce cas une déqualification en PGC et demande au COS le message « Fin de PGR – Risque maîtrisé ». Il faut distinguer fin du risque et qualification initiale justifiée.",
+      "source": "consigne-2014-06-pgr.pdf — p. PDF 7",
+      "type": "qcm-unique",
+      "choix": [
+        "Déqualifier automatiquement en PGC.",
+        "Maintenir la qualification et transmettre « Fin de PGR – Risque maîtrisé ».",
+        "Annuler l’intervention sans message du COS.",
+        "Attendre le bilan annuel pour qualifier l’intervention."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-06-pgr-d02",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "difficile",
+      "enonce": "En PGR, quelle limite la consigne fixe-t-elle à la manœuvre des organes de coupure par les sapeurs-pompiers ?",
+      "explication": "La consigne demande d’identifier l’organe de coupure et de se tenir prêt à le manœuvrer, mais précise « uniquement branchement ». Elle interdit toute intervention directe des SP sur le réseau et cite expressément l’écrasement de canalisation comme exemple interdit.",
+      "source": "consigne-2014-06-pgr.pdf — p. PDF 7",
+      "type": "qcm-unique",
+      "choix": [
+        "Ils peuvent écraser une canalisation si la fuite est visible.",
+        "Ils peuvent intervenir directement sur tout le réseau après accord du COS.",
+        "Ils identifient l’organe et se tiennent prêts à le manœuvrer uniquement sur le branchement, sans intervenir directement sur le réseau.",
+        "Ils doivent obturer directement la canalisation avant toute coupure."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2014-06-pgr-h01",
+      "document": "consigne-2014-06-pgr",
+      "niveau": "hardcore",
+      "enonce": "Dans le départ type PGR de la consigne, quel moyen est prévu sur confirmation du chef de colonne (CDC) ?",
+      "explication": "La liste du départ PGR comprend notamment CDG, deux FPT, CDC, CMIC, RCH3 et CDC CODIS. La mention conditionnelle « sur confirmation du CDC » porte spécifiquement sur le VPC : il ne faut pas l’étendre aux autres moyens de la liste.",
+      "source": "consigne-2014-06-pgr.pdf — p. PDF 5",
+      "type": "qcm-unique",
+      "choix": [
+        "Le VPC.",
+        "Le premier FPT.",
+        "Le chef de groupe.",
+        "Le RCH3."
+      ],
+      "reponse": 0
     }
   ]
 }

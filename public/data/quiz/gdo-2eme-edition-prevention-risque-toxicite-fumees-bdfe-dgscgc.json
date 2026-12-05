@@ -151,6 +151,54 @@
       "source": "GDO 2eme edition Prevention risque toxicite fumees BDFE DGSCGC — p. PDF 36 — « Le port d’une protection respiratoire, cutanée et oculaire adaptée est obligatoire au-delà de la phase d’attaque »",
       "type": "vrai-faux",
       "reponse": false
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-d01",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "Quelle limite de la cagoule de protection filtrante est explicitement rappelée dans le GDO toxicité des fumées ?",
+      "explication": "Le GDO destine la cagoule à la prévention des pollutions par les suies et particules fines, en dehors des phases nécessitant un appareil isolant. La note 11 précise qu’elle ne filtre pas les gaz. La protection annoncée de la tête, du cou, des épaules et du jabot exclut la zone oculaire.",
+      "source": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc.pdf — p. PDF 29",
+      "type": "qcm-unique",
+      "choix": [
+        "Elle ne filtre pas les gaz et ne remplace pas l’ARI lors des phases qui l’exigent.",
+        "Elle permet de remplacer l’ARI dans toute atmosphère enfumée.",
+        "Elle protège uniquement contre les gaz, pas contre les particules.",
+        "Elle protège intégralement la zone oculaire sans autre équipement."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-d02",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "difficile",
+      "enonce": "Avant de réintégrer un véhicule après exposition, quel lavage systématique le GDO demande-t-il explicitement ?",
+      "explication": "Le GDO prescrit un lavage systématique des mains et des effets chaussants avant de réintégrer le véhicule. Cette mesure accompagne le déshabillage des personnels souillés en amont de la zone de soutien et contribue à limiter le transfert des polluants dans l’habitacle.",
+      "source": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc.pdf — p. PDF 40",
+      "type": "qcm-unique",
+      "choix": [
+        "Celui du casque uniquement.",
+        "Celui des seules semelles, sans lavage des mains.",
+        "Celui de la carrosserie avant toute autre action.",
+        "Celui des mains et des effets chaussants."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc-h01",
+      "document": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc",
+      "niveau": "hardcore",
+      "enonce": "Dans le tableau de reconditionnement du matériel au CIS, quel équipement est explicitement exclu du nettoyage à haute pression ?",
+      "explication": "Le tableau de reconditionnement prévoit vérification et nettoyage au jet ou à haute pression, mais indique expressément « sauf ARI » pour la haute pression. Un brossage à l’eau savonneuse peut compléter le nettoyage si nécessaire. L’exception porte donc sur l’appareil respiratoire isolant.",
+      "source": "gdo-2eme-edition-prevention-risque-toxicite-fumees-bdfe-dgscgc.pdf — p. PDF 41",
+      "type": "qcm-unique",
+      "choix": [
+        "Les tuyaux.",
+        "L’ARI.",
+        "Les outils métalliques.",
+        "Les raccords."
+      ],
+      "reponse": 1
     }
   ]
 }

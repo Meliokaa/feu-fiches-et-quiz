@@ -208,6 +208,54 @@
       "reponsesAcceptees": [
         "onduleur"
       ]
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-d01",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne photovoltaïque 2014-04, quels risques structurels et matériels faut-il prendre en compte, au-delà de l'électricité ?",
+      "explication": "Le point 11 demande de prendre en compte les risques de chute, voire d'effondrement de la structure, et la possible fusion des composants des panneaux. L'analyse ne doit donc pas se limiter à la tension électrique.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques.pdf — page 4 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement un risque de gel",
+        "Chute, voire effondrement de la structure, et possible fusion des composants",
+        "Uniquement la surpression d'une bouteille de gaz",
+        "Aucun risque autre qu'électrique"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-d02",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "difficile",
+      "enonce": "En reconnaissance photovoltaïque, où la consigne 2014-04 prescrit-elle de rechercher les organes de coupure ?",
+      "explication": "Le point 4 demande de rechercher et d'actionner les organes de coupure en aval de l'onduleur et à la sortie des panneaux. Cela ne donne pas aux SP l'autorisation de déconnecter les modules ou de sectionner les câbles.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques.pdf — page 4 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement en amont du compteur réseau",
+        "En aval de l'onduleur et à la sortie des panneaux",
+        "Uniquement dans chaque cellule solaire",
+        "Uniquement au transformateur public"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2014-04-inter-sur-panneaux-photovoltaiques-h01",
+      "document": "consigne-2014-04-inter-sur-panneaux-photovoltaiques",
+      "niveau": "hardcore",
+      "enonce": "Pourquoi une surface de panneaux inférieure à 5 m² ne suffit-elle pas à exclure le photovoltaïque dans la consigne 2014-04 ?",
+      "explication": "L'identification détaillée indique une surface souvent supérieure à 5 m², mais précise qu'elle peut être inférieure, avec l'exemple d'un refuge. Le seuil de surface est donc un indice, pas un critère d'exclusion absolu.",
+      "source": "consigne-2014-04-inter-sur-panneaux-photovoltaiques.pdf — page 4 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Parce que tous les panneaux thermiques dépassent 5 m²",
+        "Parce que le texte prévoit des installations photovoltaïques plus petites, notamment en refuge",
+        "Parce que la surface est sans rapport avec toute identification dans le texte",
+        "Parce que les refuges ne disposent que de panneaux thermiques"
+      ],
+      "reponse": 1
     }
   ]
 }

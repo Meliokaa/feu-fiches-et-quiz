@@ -20,6 +20,15 @@ describe("quick game scoring", () => {
     const round = data.etablissements.find((e) => e.nom.includes("division d’attaque en prolongation"));
     expect(round?.sequence).toEqual(["engin", "ligne-70", "division-alimentation", "ligne-70-prolongation", "division-attaque", "souples-45", "lance-ldv"]);
   });
+  it("établissement express offers ten documented missions", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    expect(data.etablissements).toHaveLength(10);
+  });
+  it("établissement express groups pieces into all five families", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    expect(new Set(data.pieces.map((p) => p.famille))).toEqual(new Set(["sources", "tuyaux", "distribution", "projection", "accessoires"]));
+    expect(data.etablissements.find((e) => e.nom.includes("LDT hissée"))?.accessoires).toEqual(["commande"]);
+  });
   it("wet-column attack starts at the fixed building pump, not an engine", () => {
     const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
     const round = data.etablissements.find((e) => e.nom === "Attaque sur colonne humide");

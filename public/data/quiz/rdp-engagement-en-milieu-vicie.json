@@ -166,7 +166,12 @@
       "niveau": "difficile",
       "enonce": "Quelle distance le RDP Engagement en milieu vicié donne-t-il entre deux tas d’olives d’une ligne guide ?",
       "type": "qcm-unique",
-      "choix": ["1 mètre", "1,5 mètre", "2,5 mètres", "5 mètres"],
+      "choix": [
+        "1 mètre",
+        "1,5 mètre",
+        "2,5 mètres",
+        "5 mètres"
+      ],
       "reponse": 2,
       "explication": "Le RDP indique précisément que chaque tas d’olives est distant de 2,5 mètres. Cette valeur concerne l’espacement des groupes de repères, pas la longueur de la ligne guide.",
       "source": "RDP Engagement en milieu vicié, p. PDF 11."
@@ -177,10 +182,63 @@
       "niveau": "hardcore",
       "enonce": "Quelle longueur le RDP donne-t-il pour la version courte de la liaison personnelle ?",
       "type": "qcm-unique",
-      "choix": ["0,75 m", "1,25 m", "2,5 m", "6 m"],
+      "choix": [
+        "0,75 m",
+        "1,25 m",
+        "2,5 m",
+        "6 m"
+      ],
       "reponse": 1,
       "explication": "La liaison personnelle mesure 6 m au total, 1,25 m en version courte, pour un diamètre de 4 mm. Ces dimensions ne sont pas celles de la ligne guide.",
       "source": "RDP Engagement en milieu vicié, p. PDF 12."
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-d01",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "difficile",
+      "enonce": "Selon le RDP, dans quelle zone doivent être positionnés le binôme de sécurité et le parc matériel ?",
+      "explication": "Le référentiel situe le binôme de sécurité et le parc matériel dans la zone contrôlée, de couleur orange, où un risque persiste. Il distingue cette zone de la zone d’exclusion rouge, de danger maximal, et de la zone de soutien verte, où les risques sont absents.",
+      "source": "rdp-engagement-en-milieu-vicie.pdf — page PDF 23.",
+      "type": "qcm-unique",
+      "choix": [
+        "Dans la zone contrôlée, orange.",
+        "Dans la zone d’exclusion, rouge.",
+        "Exclusivement dans la zone de soutien, verte.",
+        "Dans une zone indépendante obligatoirement située à 100 mètres."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-d02",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "difficile",
+      "enonce": "Quelle distinction le RDP établit-il entre l’itinéraire de repli et l’itinéraire de secours ?",
+      "explication": "L’itinéraire de repli correspond au chemin d’accès normal emprunté pour pénétrer dans le bâtiment. Reconnu et libéré des entraves, il doit être utilisé prioritairement et permet le repli avec les moyens hydrauliques. L’itinéraire de secours s’y substitue si ce chemin n’est plus fonctionnel ; sa création doit être anticipée.",
+      "source": "rdp-engagement-en-milieu-vicie.pdf — page PDF 24.",
+      "type": "qcm-unique",
+      "choix": [
+        "L’itinéraire de secours est toujours l’accès normal utilisé à l’aller.",
+        "L’itinéraire de repli est obligatoirement une échelle extérieure.",
+        "Les deux termes désignent exclusivement le même cheminement.",
+        "Le repli utilise prioritairement l’accès normal reconnu ; le secours le remplace s’il devient inutilisable."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "rdp-engagement-en-milieu-vicie-h01",
+      "document": "rdp-engagement-en-milieu-vicie",
+      "niveau": "hardcore",
+      "enonce": "Dans l’inventaire des bouteilles ARI du SDIS 73 présenté par le RDP, quelles spécialités sont associées aux bouteilles composites de 9 litres à 300 bars ?",
+      "explication": "Le document associe les bouteilles composites de 9 litres à 300 bars aux spécialités RCH et TUNNEL. Il distingue ces bouteilles des composites de 6,8 litres et des bouteilles acier de 6 litres affectées aux lots de formation.",
+      "source": "rdp-engagement-en-milieu-vicie.pdf — page PDF 20.",
+      "type": "qcm-unique",
+      "choix": [
+        "GRIMP et secours en montagne.",
+        "RCH et TUNNEL.",
+        "Secours nautique et cynotechnie.",
+        "Feux de forêt et secours animalier."
+      ],
+      "reponse": 1
     }
   ]
 }

@@ -30,7 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
-- 100% static, browser-only: no backend, database, Lovable Cloud, AI or external API calls (user requirement; hosted on GitHub Pages).
+- Static browser app except the user-authorized Lovable Cloud global leaderboard; no AI or other external API calls. Keep GitHub Pages and Netlify-compatible browser access, with local-only scores as the offline fallback.
 - Routing uses hash history (`#/…`) and the app renders client-only behind `<ClientOnly>` in __root, so the server never renders route HTML (the hash is invisible to the server, and SSR HTML would mismatch).
 - `bun run build:github` (GITHUB_PAGES=1) builds a SPA with `base: "./"` and post-processes `dist/client` via scripts/github-pages-postbuild.mjs; the workflow is .github/workflows/pages.yml. Keep the default build working for Lovable publishing too.
 - All content lives in /public/data (JSON) and /public/documents (Markdown fiches + PDFs), fetched at runtime with URLs built by `assetUrl()` from `import.meta.env.BASE_URL`: the user edits it on GitHub without touching code.
@@ -39,7 +39,7 @@ use the editor.
 - Never invent operational values; placeholder content is flagged `exemple: true` and shows « EXEMPLE – À REMPLACER ».
 - PDFs are hosted in the Cloudflare R2 bucket `pdf-firefight` (too large for GitHub's 100 MB limit); library.json `pdfBaseUrl` points at its public r2.dev URL and each document's `pdf` is the object key.
 - Games: rules in plain TS under src/lib/<game>/ (no React/canvas), rendering and UI in src/components/games/; content in public/data/games/*.json validated by zod (testable, editable without code).
-- Leaderboards are local top-10 per game via src/lib/scores.ts (static site, no shared server).
+- Leaderboards are shared top-10 per game through public.read/validated-insert Lovable Cloud access in src/lib/shared-scores.ts; src/lib/scores.ts remains the offline device-local fallback. Never expose update/delete rights or privileged keys to the browser.
 - Quick games (vrai-faux, bilan-suap, plaques-danger, etablissement-express, raccord-mystere, triage) share src/lib/games/ (content.ts schemas, scoring.ts rules, registry.ts list) and two engines in src/components/games/shared/ (RapidGame = countdown + streak bonus, OrderGame = build a sequence by tap/drag); one route /jeux/$jeu (less duplication; progression keeps its own route).
 - Bilan actions use context-specific categories validated against the content JSON, through the shared rapid engine with optional drag-and-drop; this allows many sourced rounds without pretending surveillance and transmission are strictly sequential.
 - The progression teammate has a separate simulation position updated on every successful move, including carrying; the fixed outbound guide trail must not determine teammate movement.

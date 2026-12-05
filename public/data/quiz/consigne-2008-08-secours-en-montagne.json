@@ -218,6 +218,54 @@
         "la tour de contrôle",
         "la tour de controle"
       ]
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-d01",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne 2008-8, quel équipage GMSP arme l'hélicoptère lors d'un secours héliporté vectorisant cette unité ?",
+      "explication": "Le paragraphe consacré au secours héliporté précise qu'un binôme chef d'unité/équipier arme l'hélicoptère. Cette composition est distincte de celle de l'équipe GMSP complète décrite en début de consigne.",
+      "source": "consigne-2008-08-secours-en-montagne.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Un chef d'unité seul",
+        "Deux chefs de groupe",
+        "Un binôme chef d'unité et équipier",
+        "Trois équipiers sans chef d'unité"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-d02",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "difficile",
+      "enonce": "Dans la consigne 2008-8, quelle circonstance impose l'engagement du chef de colonne lors du secours héliporté évoqué ?",
+      "explication": "Après les dispositions de vectorisation héliportée, la consigne impose un chef de colonne pour les interventions faisant apparaître une notion d'interservices ou des conditions météorologiques difficiles.",
+      "source": "consigne-2008-08-secours-en-montagne.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "La seule présence d'un témoin",
+        "Une notion d'interservices ou des conditions météo difficiles",
+        "Le seul emploi d'une perche",
+        "Toute information du CIS local"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2008-08-secours-en-montagne-h01",
+      "document": "consigne-2008-08-secours-en-montagne",
+      "niveau": "hardcore",
+      "enonce": "Selon la consigne 2008-8, quelle autorité valide les idées de manœuvre spécialisées proposées pour un secours urbain sur grue ou un sauvetage animal ?",
+      "explication": "Dans la section 4, le conseiller technique propose au COS, pour validation, l'ensemble des idées de manœuvre relevant de ses compétences. Le conseil technique ne se substitue donc pas à la validation du COS.",
+      "source": "consigne-2008-08-secours-en-montagne.pdf — page 4 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Le témoin",
+        "Le seul pilote",
+        "Le COS",
+        "Le CESAR"
+      ],
+      "reponse": 2
     }
   ]
 }

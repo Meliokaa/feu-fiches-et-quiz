@@ -157,6 +157,54 @@
       "reponsesAcceptees": [
         "GHMSP"
       ]
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-d01",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "difficile",
+      "enonce": "Quel ensemble de missions relève de l'EPIM dans la consigne 2004-48 ?",
+      "explication": "La liste des prestations EPIM comprend la recherche, victime localisée ou non, le brancardage, le sondage et les accidents de montagne non techniques, ainsi que l'appui logistique du GHMSP. Elle ne décrit pas une unité chargée de tout secours technique.",
+      "source": "consigne-2004-48-engagement-des-sp-secteurs-montagne.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Remontée technique et secours sur paroi exclusivement",
+        "Recherche, brancardage, sondage et accident de montagne non technique",
+        "Uniquement transport routier des victimes",
+        "Uniquement reconnaissance des parkings"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-d02",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "difficile",
+      "enonce": "Quelle tenue complète est expressément mentionnée pour les SP non spécialisés en prompt secours montagne dans la consigne 2004-48 ?",
+      "explication": "La ligne « Tenue » des SP non spécialisés prescrit Rangers, treillis F1 et parka. Elle est distincte de celle de l'EPIM et accompagne les limites de prestation sur sentier.",
+      "source": "consigne-2004-48-engagement-des-sp-secteurs-montagne.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Tenue de feu et bottes uniquement",
+        "Combinaison canyon et chaussons",
+        "Rangers, treillis F1 et parka",
+        "Tenue EPIM et combinaison étanche"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2004-48-engagement-des-sp-secteurs-montagne-h01",
+      "document": "consigne-2004-48-engagement-des-sp-secteurs-montagne",
+      "niveau": "hardcore",
+      "enonce": "Quel équipement de détection est explicitement cité dans la ligne de tenue EPIM de la consigne 2004-48 ?",
+      "explication": "Après les missions de l'EPIM, la consigne précise « Tenue EPIM + ARVA + … ». L'ARVA est donc explicitement nommé ; la ligne ne constitue pas un inventaire exhaustif.",
+      "source": "consigne-2004-48-engagement-des-sp-secteurs-montagne.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Un détecteur multigaz",
+        "Un ARVA",
+        "Un dosimètre",
+        "Une caméra thermique"
+      ],
+      "reponse": 1
     }
   ]
 }

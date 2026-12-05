@@ -151,6 +151,54 @@
       "source": "GDO Operations Presence Electricite — p. PDF 68 — « la mise hors tension par aill eurs et sa confirmation est la priorité du COS »",
       "type": "vrai-faux",
       "reponse": true
+    },
+    {
+      "id": "gdo-operations-presence-electricite-d01",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "difficile",
+      "enonce": "Après actionnement de la coupure séparant un stockage de batteries de l’installation électrique, quelle partie peut encore présenter une tension dangereuse ?",
+      "explication": "La séparation entre le stockage et l’installation ne supprime pas l’énergie électrique présente dans la batterie. Le guide précise que la batterie et les canalisations situées entre celle-ci et la coupure peuvent rester sous une tension dangereuse tant que les éléments de batterie ne sont pas devenus inopérants.",
+      "source": "gdo-operations-presence-electricite.pdf — page PDF 97.",
+      "type": "qcm-unique",
+      "choix": [
+        "La batterie et les canalisations électriques entre la batterie et la coupure.",
+        "Uniquement les canalisations situées après la coupure, côté installation.",
+        "Uniquement l’enveloppe extérieure du dispositif de coupure.",
+        "Aucune partie du stockage dès que la séparation est réalisée."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gdo-operations-presence-electricite-d02",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "difficile",
+      "enonce": "Pour un stockage de batteries, quelle interprétation de l’état de charge correspond au guide ?",
+      "explication": "Le guide indique que l’intensité de la réaction augmente avec l’état de charge. Il précise cependant qu’un état de charge bas reste dangereux : cette information contribue à l’évaluation du risque, mais ne permet pas de déclarer le stockage sans danger.",
+      "source": "gdo-operations-presence-electricite.pdf — page PDF 97.",
+      "type": "qcm-unique",
+      "choix": [
+        "Un faible état de charge exclut tout risque lié à la batterie.",
+        "L’état de charge n’a aucune influence sur l’intensité de la réaction.",
+        "Plus l’état de charge est important, plus la réaction sera intense, sans qu’un état bas soit sans danger.",
+        "Seules les batteries chargées à leur capacité maximale peuvent présenter un danger."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gdo-operations-presence-electricite-h01",
+      "document": "gdo-operations-presence-electricite",
+      "niveau": "hardcore",
+      "enonce": "Dans la description des postes électriques du guide, quelle association entre appareil et visibilité de la séparation physique est correcte ?",
+      "explication": "Le guide décrit les disjoncteurs comme capables d’interrompre automatiquement le transit, avec une séparation physique non visible. Les sectionneurs établissent ou interrompent un circuit à la demande et présentent une séparation physique visible. La question porte sur cette distinction descriptive, pas sur une autorisation de manœuvre.",
+      "source": "gdo-operations-presence-electricite.pdf — page PDF 43.",
+      "type": "qcm-unique",
+      "choix": [
+        "Disjoncteur : séparation visible ; sectionneur : séparation non visible.",
+        "Disjoncteur : séparation non visible ; sectionneur : séparation visible.",
+        "Disjoncteur et sectionneur : séparation toujours visible.",
+        "Disjoncteur et sectionneur : séparation toujours non visible."
+      ],
+      "reponse": 1
     }
   ]
 }

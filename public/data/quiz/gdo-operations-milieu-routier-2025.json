@@ -151,6 +151,54 @@
       "source": "GDO OPERATIONS MILIEU ROUTIER 2025 — p. PDF 119 — « les zones de danger (câble HT, générateurs de gaz). »",
       "type": "vrai-faux",
       "reponse": true
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-d01",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "difficile",
+      "enonce": "Sur un véhicule hybride ou électrique, quelle conduite adopter concernant le service plug lorsque les préconisations de la fiche d’aide à la décision du véhicule ne sont pas connues ?",
+      "explication": "Le guide interdit de manipuler le service plug ou la boucle d’isolement sans connaître les préconisations de la FAD du véhicule. Les constructeurs ne prescrivent pas tous le même protocole : une procédure supposée universelle ne doit donc pas se substituer aux indications propres au véhicule.",
+      "source": "gdo-operations-milieu-routier-2025.pdf — page PDF 145.",
+      "type": "qcm-unique",
+      "choix": [
+        "Retirer systématiquement le service plug avant toute autre action.",
+        "Ne manipuler ni le service plug ni la boucle d’isolement.",
+        "Sectionner la boucle d’isolement dès que le contact est coupé.",
+        "Retirer le service plug uniquement après déconnexion de la batterie 12 V."
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-d02",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "difficile",
+      "enonce": "Une semi-remorque transportant de l’hydrogène présente une fuite de H2 ou un feu. Quelle règle d’intervention le guide fixe-t-il ?",
+      "explication": "Le guide demande de ne pas intervenir sur la semi-remorque en cas de fuite d’hydrogène ou de feu, sauf dégagement nécessaire de personne. Il complète cette règle par une zone d’exclusion de 50 mètres et une imagerie thermique destinée à identifier une fuite, enflammée ou non.",
+      "source": "gdo-operations-milieu-routier-2025.pdf — pages PDF 149-150.",
+      "type": "qcm-unique",
+      "choix": [
+        "Intervenir sur la semi-remorque dès lors qu’aucune flamme n’est visible.",
+        "Approcher pour fermer les organes de la semi-remorque dans tous les cas.",
+        "Ne pas intervenir sur la semi-remorque, sauf dégagement nécessaire de personne.",
+        "Intervenir uniquement si la fuite est enflammée."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gdo-operations-milieu-routier-2025-h01",
+      "document": "gdo-operations-milieu-routier-2025",
+      "niveau": "hardcore",
+      "enonce": "Dans l’étiquetage des carburants présenté par le guide, que signifie le marquage B10 ?",
+      "explication": "B10 désigne un gazole pouvant contenir jusqu’à 10 % d’esters méthyliques d’acides gras, ou EMAG. Le guide distingue cette désignation de B7, correspondant au gazole standard, et de XTL, correspondant au diesel de synthèse.",
+      "source": "gdo-operations-milieu-routier-2025.pdf — page PDF 64.",
+      "type": "qcm-unique",
+      "choix": [
+        "Une essence contenant jusqu’à 10 % de bioéthanol.",
+        "Un gazole contenant obligatoirement 10 % d’eau.",
+        "Un carburant gazeux contenant 10 % de butane.",
+        "Un gazole pouvant contenir jusqu’à 10 % d’EMAG."
+      ],
+      "reponse": 3
     }
   ]
 }

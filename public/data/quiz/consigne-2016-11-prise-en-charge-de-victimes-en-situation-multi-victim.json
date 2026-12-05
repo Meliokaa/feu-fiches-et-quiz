@@ -220,6 +220,54 @@
         "Non"
       ],
       "reponse": 0
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-d01",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "difficile",
+      "enonce": "Pour quelle localisation le QuikClot Gauze Z-Folded est-il particulièrement indiqué dans cette consigne multi-victimes ?",
+      "explication": "La compresse sert à combler la plaie avant la mise en place d’un pansement compressif. Elle est particulièrement indiquée aux racines des membres non garrotables, où existe un creux naturel, parfois approfondi par une perte de substance. Son action hémostatique complète l’effet mécanique de compression.",
+      "source": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim.pdf — p. PDF 3",
+      "type": "qcm-unique",
+      "choix": [
+        "Une plaie de racine de membre non garrotable, par exemple à l’aisselle ou à l’aine.",
+        "Une hémorragie exclusivement interne sans plaie accessible.",
+        "Toute fracture fermée sans saignement.",
+        "Une brûlure superficielle sans hémorragie."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-d02",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "difficile",
+      "enonce": "Pour confectionner un garrot tourniquet de fortune, quel matériau faut-il écarter comme lien principal autour du membre ?",
+      "explication": "L’annexe interdit un tissu trop étroit, une ficelle ou une cordelette pour réaliser le lien compressif principal : ils risquent de creuser un sillon dans la peau. Elle autorise en revanche un second lien de type lacet pour immobiliser le bras du tourniquet ; ces deux fonctions ne doivent pas être confondues.",
+      "source": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim.pdf — p. PDF 9",
+      "type": "qcm-unique",
+      "choix": [
+        "Une cravate de largeur adaptée.",
+        "Une bande découpée dans un drap à usage unique.",
+        "Un tissu ni trop fin ni trop épais.",
+        "Une ficelle ou une cordelette étroite."
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim-h01",
+      "document": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim",
+      "niveau": "hardcore",
+      "enonce": "Quelle dotation en garrots tourniquets et compresses hémostatiques est prévue dans chaque VSM par la consigne de 2016 ?",
+      "explication": "La dotation de chaque VSM est de dix garrots tourniquets et six compresses hémostatiques. Les cinq garrots et trois compresses correspondent aux VSAV des CSM et CSP ; les autres CS disposent d’un garrot et d’une compresse par VSAV. La réponse dépend donc bien du vecteur demandé.",
+      "source": "consigne-2016-11-prise-en-charge-de-victimes-en-situation-multi-victim.pdf — p. PDF 4",
+      "type": "qcm-unique",
+      "choix": [
+        "5 garrots et 3 compresses.",
+        "10 garrots et 6 compresses.",
+        "1 garrot et 1 compresse.",
+        "6 garrots et 10 compresses."
+      ],
+      "reponse": 1
     }
   ]
 }

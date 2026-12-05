@@ -123,6 +123,54 @@
         "Non"
       ],
       "reponse": 0
+    },
+    {
+      "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-d01",
+      "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+      "niveau": "difficile",
+      "enonce": "Dans le courrier ministériel annexé à la consigne ULM 2011-7, quelle panne est explicitement associée à l'emploi du parachute de secours ?",
+      "explication": "Le courrier du 13 juillet 2011 décrit un dispositif pyrotechnique destiné à extraire un parachute de secours en cas de panne moteur. Il s'agit du cas expressément cité, sans prétendre dresser tous les cas possibles d'utilisation.",
+      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Une panne de radio exclusivement",
+        "Une panne moteur",
+        "Une panne d'éclairage cabine",
+        "Une panne de transpondeur exclusivement"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-d02",
+      "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+      "niveau": "difficile",
+      "enonce": "Outre les sapeurs-pompiers, quels intervenants le courrier annexé à la consigne ULM 2011-7 cite-t-il explicitement comme exposés à la percussion accidentelle de la roquette ?",
+      "explication": "Le courrier mentionne un danger pour « les sapeurs-pompiers (ou les forces de l'ordre) ». Le risque ne se limite donc pas à l'équipe qui réalise les gestes de secours.",
+      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement les agents autoroutiers",
+        "Les forces de l'ordre",
+        "Uniquement les contrôleurs aériens",
+        "Uniquement les techniciens de remontées mécaniques"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2011-07-accident-ulm-risque-pyrotechnique-h01",
+      "document": "consigne-2011-07-accident-ulm-risque-pyrotechnique",
+      "niveau": "hardcore",
+      "enonce": "Quel ordre de diffusion des informations ULM le courrier ministériel annexé à la consigne 2011-7 prescrit-il ?",
+      "explication": "Le dernier paragraphe prévoit d'abord de porter ces informations à la connaissance de tous les sapeurs-pompiers, puis de les intégrer à leurs formations initiales. L'ordre des deux étapes est expressément indiqué.",
+      "source": "consigne-2011-07-accident-ulm-risque-pyrotechnique.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Formation initiale d'abord, information générale facultative ensuite",
+        "Information des seuls pilotes, sans formation SP",
+        "Information de tous les SP, puis intégration aux formations initiales",
+        "Diffusion aux seuls chefs de centre, sans suite pédagogique"
+      ],
+      "reponse": 2
     }
   ]
 }

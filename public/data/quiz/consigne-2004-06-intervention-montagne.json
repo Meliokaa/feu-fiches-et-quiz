@@ -200,6 +200,54 @@
         "directeur des opérations de secours",
         "directeur des operations de secours"
       ]
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-d01",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "difficile",
+      "enonce": "Pour une victime isolée dans l'arrondissement de Chambéry, selon la consigne 2004-6, qui propose au chef de salle les moyens à engager ?",
+      "explication": "Une conférence avec le témoin et le référent montagne est établie si possible. Dans tous les cas, le référent propose au chef de salle les moyens : EDSM, EPIM, hélicoptère, PGHM ou CRS notamment.",
+      "source": "consigne-2004-06-intervention-montagne.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Le témoin seul",
+        "Le référent montagne",
+        "Le seul CIS local",
+        "Le gestionnaire de voirie"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-d02",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne 2004-6, comment détermine-t-on les moyens et personnels SP demandés en renfort par le PGHM, la CRS Alpes ou le service des pistes ?",
+      "explication": "La section C s'applique à tout le département : une conférence téléphonique avec le référent montagne détermine les moyens et personnels à engager à la demande de ces services.",
+      "source": "consigne-2004-06-intervention-montagne.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Par décision du témoin",
+        "Par engagement automatique de tous les EPIM",
+        "Par une conférence téléphonique avec le référent montagne",
+        "Par la seule disponibilité d'un VSAV"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "consigne-2004-06-intervention-montagne-h01",
+      "document": "consigne-2004-06-intervention-montagne",
+      "niveau": "hardcore",
+      "enonce": "À Chambéry, pour une victime isolée nécessitant un hélicoptère, quels organismes la consigne 2004-6 demande-t-elle d'informer après confirmation de l'engagement ?",
+      "explication": "Le paragraphe B.2.c prévoit si possible une conférence entre CTA, référent montagne et base hélicoptère territorialement compétente. Après confirmation de l'engagement, le COZ et le CIS local sont informés.",
+      "source": "consigne-2004-06-intervention-montagne.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Le COZ et le CIS local",
+        "Uniquement le Centre 15",
+        "Uniquement le COG",
+        "Le CESAR et le CESAM"
+      ],
+      "reponse": 0
     }
   ]
 }

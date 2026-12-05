@@ -1,0 +1,54 @@
+{
+  "document": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an",
+  "exemple": false,
+  "questions": [
+    {
+      "id": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an-d01",
+      "document": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an",
+      "niveau": "difficile",
+      "enonce": "Selon le PDF associé à la consigne 2013-04, lorsque la météo interdit un secours héliporté sur domaine skiable, quelle solution médicale reste prévue ?",
+      "explication": "Le paragraphe E.3 du plan inclus dans ce PDF impose néanmoins le recours aux SMUR par voie terrestre, sous régulation du Centre 15, lorsque la météo est trop défavorable, notamment en avalanche.",
+      "source": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an.pdf — page 29 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Renoncer à toute médicalisation",
+        "Faire intervenir le SMUR par voie terrestre sous régulation du Centre 15",
+        "Attendre systématiquement la prochaine relève aérienne",
+        "Confier la régulation au seul service des pistes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an-d02",
+      "document": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an",
+      "niveau": "difficile",
+      "enonce": "Selon ce même PDF, à qui se met à disposition l'unité montagne d'un hélicoptère venu d'un département limitrophe en renfort en Savoie ?",
+      "explication": "Le paragraphe F.1 précise que l'unité spécialisée embarquée se met à la disposition du COS du département de la Savoie qui l'a engagée, quel que soit le service de ce COS parmi ceux cités.",
+      "source": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an.pdf — page 30 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Au maire de son département d'origine uniquement",
+        "Au COS de Savoie qui l'a engagée",
+        "Au gestionnaire de l'aéroport uniquement",
+        "À aucun commandement territorial"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an-h01",
+      "document": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an",
+      "niveau": "hardcore",
+      "enonce": "Selon la note du paragraphe F du PDF associé à la consigne 2013-04, quel binôme intervient en Savoie si le GMSP 73 est absent de la base d'Annecy ?",
+      "explication": "La note relative à Dragon 74 précise explicitement qu'en l'absence du GMSP 73 à la base d'Annecy, le binôme PGHM 74 / GMSP 74 intervient en Savoie. Cette réponse correspond à cette configuration de remplacement particulière.",
+      "source": "consigne-2013-04-regles-sollicitation-moyens-aeriens-codis-73-et-74-an.pdf — page 30 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "PGHM 74 / GMSP 74",
+        "GMSP 73 / CRS Alpes",
+        "PGHM 73 / GMSP 38",
+        "GMSP 38 / GMSP 73"
+      ],
+      "reponse": 0
+    }
+  ]
+}

@@ -221,6 +221,54 @@
       "reponsesAcceptees": [
         "6211"
       ]
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-d01",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Pour un ascenseur bloqué, quelle conduite la consigne 2012-14 prescrit-elle en cas de problème opérationnel ou relationnel ?",
+      "explication": "Les observations imposent l'engagement du chef de groupe pour tout problème opérationnel ou relationnel, par le CODIS. La consigne précise les statuts de demande DPN ou DPU.",
+      "source": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce.pdf — page 3 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Attendre uniquement l'ascensoriste",
+        "Engager le chef de groupe via le CODIS",
+        "Clore l'intervention sans message",
+        "Solliciter directement le CESAR"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-d02",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "difficile",
+      "enonce": "Selon la consigne ascenseur 2012-14, où faut-il signaler la coupure d'énergie réalisée par les SP lors de la manœuvre mécanique ?",
+      "explication": "Pour une machinerie accessible comme non accessible, le texte demande de signaler dans l'armoire de commande la coupure d'énergie par les SP. Cette signalisation complète la mise hors fonctionnement et le retour de cabine à la porte la plus proche.",
+      "source": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce.pdf — page 2 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement au tableau de départ du CIS",
+        "Dans l'armoire de commande",
+        "Seulement dans la cabine, oralement",
+        "Uniquement sur la porte de l'immeuble"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce-h01",
+      "document": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce",
+      "niveau": "hardcore",
+      "enonce": "Quel code sinistre de la consigne 2012-14 correspond à une société d'ascenseur inconnue par absence de plaque d'identification dans la cabine ?",
+      "explication": "Le code 6213 vise précisément l'absence de plaque permettant d'identifier l'ascensoriste dans la cabine ; l'intervention est payante. Le 6212 concerne une demande de la société ou son accord, le 6211 une société injoignable et le 6210 le secours urgent non payant.",
+      "source": "consigne-2012-14-technique-operationnelle-pour-intervenir-sur-les-asce.pdf — page 1 (pagination PDF)",
+      "type": "qcm-unique",
+      "choix": [
+        "6212",
+        "6210",
+        "6211",
+        "6213"
+      ],
+      "reponse": 3
     }
   ]
 }

@@ -141,6 +141,54 @@
       "source": "GTO Etablissement Techniques Extinction — p. PDF 67 — « l’alimentation de l’engin, s’il dispose d’une réserve d’eau suffisante [...] n’est donc plus une obligation absolue »",
       "type": "vrai-faux",
       "reponse": false
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-d01",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "difficile",
+      "enonce": "Quels effets la technique d’extinction combinée, dite aussi massive, associe-t-elle ?",
+      "explication": "La technique associe les effets de l’extinction directe, par refroidissement massif des surfaces combustibles, et ceux de l’extinction indirecte, par production importante de vapeur. Le guide précise que ces effets sont recherchés sur la base d’un même geste technique.",
+      "source": "gto-etablissement-techniques-extinction.pdf — page PDF 95, fiche ETEX-STR-TDE-4.",
+      "type": "qcm-unique",
+      "choix": [
+        "La ventilation mécanique et l’extraction des déblais.",
+        "L’isolement électrique et le refroidissement des bouteilles.",
+        "Le refroidissement massif des surfaces combustibles et la production importante de vapeur.",
+        "La création d’un exutoire et l’assèchement du local."
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-d02",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "difficile",
+      "enonce": "Pourquoi le guide demande-t-il de réaliser l’extinction combinée ou massive depuis l’extérieur du local ou de la structure ?",
+      "explication": "Le guide impose cette position afin de ne pas subir le retour de vapeur. Il signale aussi un autre risque : en présence d’un ouvrant entre deux volumes, la technique peut entraîner une propagation de l’incendie vers le volume adjacent.",
+      "source": "gto-etablissement-techniques-extinction.pdf — page PDF 96, fiche ETEX-STR-TDE-4.",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour éviter de subir le retour de vapeur.",
+        "Pour supprimer tout risque de propagation à un volume adjacent.",
+        "Parce que cette technique ne produit pas de vapeur à l’extérieur.",
+        "Parce qu’elle exige de conserver toutes les portes intérieures ouvertes."
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-etablissement-techniques-extinction-h01",
+      "document": "gto-etablissement-techniques-extinction",
+      "niveau": "hardcore",
+      "enonce": "Pour introduire une lance classique lors d’un inertage par trouée, quelles dimensions approximatives de trouée le guide donne-t-il ?",
+      "explication": "La fiche indique une trouée d’environ 20 × 20 cm, permettant d’introduire la lance et de réaliser des applications d’eau depuis l’extérieur directement dans le ciel gazeux. Elle précise notamment que la présence d’un placard derrière la paroi constitue un facteur limitant.",
+      "source": "gto-etablissement-techniques-extinction.pdf — page PDF 97, fiche ETEX-STR-TDE-5, paragraphe 3.1.",
+      "type": "qcm-unique",
+      "choix": [
+        "Environ 5 × 5 cm.",
+        "Environ 20 × 20 cm.",
+        "Environ 60 × 60 cm.",
+        "Environ 100 × 100 cm."
+      ],
+      "reponse": 1
     }
   ]
 }

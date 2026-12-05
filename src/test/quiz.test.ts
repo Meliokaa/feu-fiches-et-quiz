@@ -15,6 +15,16 @@ describe("quiz files", () => {
     const q = parseQuizFile(f, JSON.parse(readFileSync(`${dir}/${f}`, "utf8")));
     expect(lib.documents.some((d) => d.id === q.document)).toBe(true);
   });
+  it.each(idx.fichiers)("%s offers difficult and hardcore single-choice questions", (f) => {
+    const bank = parseQuizFile(f, JSON.parse(readFileSync(`${dir}/${f}`, "utf8")));
+    for (const niveau of ["difficile", "hardcore"] as const) {
+      expect(bank.questions.some((q) => q.niveau === niveau && q.type === "qcm-unique")).toBe(true);
+    }
+  });
+  it("uses globally unique question IDs", () => {
+    const ids = idx.fichiers.flatMap((f) => parseQuizFile(f, JSON.parse(readFileSync(`${dir}/${f}`, "utf8"))).questions.map((q) => q.id));
+    expect(new Set(ids).size).toBe(ids.length);
+  });
 });
 
 describe("quiz rules", () => {
