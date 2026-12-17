@@ -33,4 +33,5 @@
 
 ## GOSSUAP approfondi (17 décembre 2026)
 - [x] Niveau Cauchemar et choix des chapitres dans le quiz (code).
-- [ ] Nouvelles questions GOSSUAP difficile / hardcore / cauchemar classées par chapitre : rédaction en cours à partir du PDF, citations vérifiées page par page avant intégration.
+- [x] Nouvelles questions GOSSUAP difficile / hardcore / cauchemar intégrées par chapitre ; chaque citation retrouvée automatiquement dans la page indiquée.
+- [ ] Relecture humaine/éditoriale de ces questions (ambiguïtés, distracteurs) : interrompue faute de crédits.
