@@ -32,7 +32,7 @@ function Page() {
         <h1 className="text-2xl font-extrabold">Quiz</h1>
         <p className="text-sm text-muted-foreground">Choisissez un ou plusieurs documents, le niveau et les types de questions.</p>
       </div>
-      <Quiz library={library} questions={bank.questions} exemple={bank.exemple} />
+      <Quiz library={library} questions={bank.questions} exemple={bank.exemple} themes={bank.themes} />
     </div>
   );
 }

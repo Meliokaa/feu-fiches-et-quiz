@@ -1,6 +1,84 @@
 {
   "document": "go-ssuap",
   "exemple": false,
+  "themes": [
+    {
+      "id": "i",
+      "titre": "I – Principes généraux"
+    },
+    {
+      "id": "ii",
+      "titre": "II – Anatomie et physiologie"
+    },
+    {
+      "id": "iii",
+      "titre": "III – Bilans"
+    },
+    {
+      "id": "iv-a",
+      "titre": "IV-A – Protection et sécurité"
+    },
+    {
+      "id": "iv-b",
+      "titre": "IV-B – Urgences vitales"
+    },
+    {
+      "id": "iv-c",
+      "titre": "IV-C – Affections médicales"
+    },
+    {
+      "id": "iv-d",
+      "titre": "IV-D – Affections traumatiques"
+    },
+    {
+      "id": "iv-e",
+      "titre": "IV-E – Affections circonstancielles"
+    },
+    {
+      "id": "iv-f",
+      "titre": "IV-F – Souffrances psychiques"
+    },
+    {
+      "id": "iv-g",
+      "titre": "IV-G – Infections et risque viral"
+    },
+    {
+      "id": "iv-h",
+      "titre": "IV-H – Situations particulières"
+    },
+    {
+      "id": "v-a",
+      "titre": "V-A – Gestes d’examen"
+    },
+    {
+      "id": "v-b",
+      "titre": "V-B – Protection et sécurité (gestes)"
+    },
+    {
+      "id": "v-c",
+      "titre": "V-C – Gestes d’urgence vitale"
+    },
+    {
+      "id": "v-d",
+      "titre": "V-D – Positions d’attente"
+    },
+    {
+      "id": "v-e",
+      "titre": "V-E – Soins d’urgence"
+    },
+    {
+      "id": "v-f",
+      "titre": "V-F – Immobilisations"
+    },
+    {
+      "id": "v-g",
+      "titre": "V-G – Relevage et brancardage"
+    },
+    {
+      "id": "v-h",
+      "titre": "V-H – Hygiène et asepsie (techniques)"
+    }
+  ],
   "questions": [
     {
       "id": "go-ssuap-q02",
@@ -10,7 +88,8 @@
       "explication": "Vrai. Le texte indique : « Se protéger les mains par des gants à usage unique. ».",
       "source": "GO SSUAP — p. PDF 132 — « Se protéger les mains par des gants à usage unique. »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q03",
@@ -20,7 +99,8 @@
       "explication": "Vrai. Le texte indique : « si elle est efficace mettre en place un pansement compressif ».",
       "source": "GO SSUAP — p. PDF 132 — « si elle est efficace mettre en place un pansement compressif »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q04",
@@ -30,7 +110,8 @@
       "explication": "Vrai. Le texte indique : « soit un garrot (Fiche V-C-7) si la zone est garrotable ».",
       "source": "GO SSUAP — p. PDF 132 — « soit un garrot (Fiche V-C-7) si la zone est garrotable »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q05",
@@ -40,7 +121,8 @@
       "explication": "Vrai. Le texte indique : « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. ».",
       "source": "GO SSUAP — p. PDF 132 — « soit une gaze imbibée de substance hémostatique (Fiche V-C-24) si la zone est non garrotable. »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q06",
@@ -50,7 +132,8 @@
       "explication": "Faux. Le texte indique : « l’hypothermie aggrave l’état de la victime ».",
       "source": "GO SSUAP — p. PDF 132 — « l’hypothermie aggrave l’état de la victime »",
       "type": "vrai-faux",
-      "reponse": false
+      "reponse": false,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q07",
@@ -60,7 +143,8 @@
       "explication": "Vrai. Le texte indique : « l’arrêt du saignement et l’absence de reprise ».",
       "source": "GO SSUAP — p. PDF 132 — « l’arrêt du saignement et l’absence de reprise »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q08",
@@ -70,7 +154,8 @@
       "explication": "Vrai. Le texte indique : « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes ».",
       "source": "GO SSUAP — p. PDF 140 — « Placer la victime en position latérale de sécurité (PLS) pour maintenir la liberté des voies aériennes »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q09",
@@ -80,7 +165,8 @@
       "explication": "Vrai. Le texte indique : « Poursuivre la stabilisation de la tête de la victime ».",
       "source": "GO SSUAP — p. PDF 140 — « Poursuivre la stabilisation de la tête de la victime »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q10",
@@ -90,7 +176,8 @@
       "explication": "Vrai. Le texte indique : « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. ».",
       "source": "GO SSUAP — p. PDF 140 — « à la demande du médecin ou lors de la survenue de régurgitations ou de vomissements. »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q11",
@@ -100,7 +187,8 @@
       "explication": "Faux. Le texte indique : « surveiller particulièrement sa ventilation et son état de conscience. ».",
       "source": "GO SSUAP — p. PDF 140 — « surveiller particulièrement sa ventilation et son état de conscience. »",
       "type": "vrai-faux",
-      "reponse": false
+      "reponse": false,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q12",
@@ -110,7 +198,8 @@
       "explication": "Vrai. Le texte indique : « 30 compressions pour 2 insufflations ».",
       "source": "GO SSUAP — p. PDF 145 — « 30 compressions pour 2 insufflations »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q13",
@@ -120,7 +209,8 @@
       "explication": "Faux. Le texte indique : « ne doit en aucun cas retarder ou empêcher une RCP. ».",
       "source": "GO SSUAP — p. PDF 145 — « ne doit en aucun cas retarder ou empêcher une RCP. »",
       "type": "vrai-faux",
-      "reponse": false
+      "reponse": false,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q14",
@@ -130,7 +220,8 @@
       "explication": "Vrai. Le texte indique : « Mettre en œuvre le DAE et suivre les indications de l’appareil ».",
       "source": "GO SSUAP — p. PDF 145 — « Mettre en œuvre le DAE et suivre les indications de l’appareil »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-q15",
@@ -140,7 +231,8 @@
       "explication": "Vrai. Le texte indique : « Un traitement médical est nécessaire avant la levée de la compression. ».",
       "source": "GO SSUAP — p. PDF 305 — « Un traitement médical est nécessaire avant la levée de la compression. »",
       "type": "vrai-faux",
-      "reponse": true
+      "reponse": true,
+      "theme": "iv-e"
     },
     {
       "id": "go-ssuap-pa-deux-valeurs",
@@ -159,7 +251,8 @@
         1
       ],
       "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
-      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "theme": "v-a"
     },
     {
       "id": "go-ssuap-pa-contraction",
@@ -174,7 +267,8 @@
         "pression artérielle systolique"
       ],
       "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
-      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "theme": "v-a"
     },
     {
       "id": "go-ssuap-pa-relachement",
@@ -189,7 +283,8 @@
         "pression artérielle diastolique"
       ],
       "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
-      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "theme": "v-a"
     },
     {
       "id": "go-ssuap-pa-unite",
@@ -205,7 +300,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
-      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg."
+      "source": "GO SSUAP, fiche V-A-3, p. 1/6 : la PA systolique correspond à la contraction du cœur ; la PA diastolique à son relâchement ; la mesure est exprimée en mmHg.",
+      "theme": "v-a"
     },
     {
       "id": "go-ssuap-pa-palpation",
@@ -221,7 +317,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche V-A-3, p. 3/6 : « elle ne permet que de mesurer la PA systolique ».",
-      "source": "GO SSUAP, fiche V-A-3, rubrique Mesure de la PA manuelle : « elle ne permet que de mesurer la PA systolique »."
+      "source": "GO SSUAP, fiche V-A-3, rubrique Mesure de la PA manuelle : « elle ne permet que de mesurer la PA systolique ».",
+      "theme": "v-a"
     },
     {
       "id": "go-ssuap-fonctions-vitales",
@@ -241,7 +338,8 @@
         2
       ],
       "explication": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
-      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée."
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-priorite-detresse",
@@ -257,7 +355,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
-      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée."
+      "source": "GO SSUAP, fiche III-C, p. 3/4 : fonctions respiratoire, circulatoire et neurologique ; les gestes sont réalisés dès qu’une détresse est identifiée.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-surveillance-detresse",
@@ -273,7 +372,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
-      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue."
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-surveillance-sans-detresse",
@@ -289,7 +389,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
-      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue."
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : paramètres toutes les 5 minutes si détresse vitale, sinon toutes les 10 à 15 minutes ou surveillance continue.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-menaces-immediates",
@@ -309,7 +410,8 @@
         2
       ],
       "explication": "GO SSUAP, fiche III-C, p. 2/4 : hémorragie externe, obstruction des voies aériennes et arrêt cardiaque.",
-      "source": "GO SSUAP, fiche III-C, p. 2/4 : hémorragie externe, obstruction des voies aériennes et arrêt cardiaque."
+      "source": "GO SSUAP, fiche III-C, p. 2/4 : hémorragie externe, obstruction des voies aériennes et arrêt cardiaque.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-complementaire-debut",
@@ -325,7 +427,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche III-D, p. 1/4 : le bilan complémentaire est effectué après le circonstanciel et l’urgence vitale, une fois les menaces vitales identifiées et traitées.",
-      "source": "GO SSUAP, fiche III-D, p. 1/4 : le bilan complémentaire est effectué après le circonstanciel et l’urgence vitale, une fois les menaces vitales identifiées et traitées."
+      "source": "GO SSUAP, fiche III-D, p. 1/4 : le bilan complémentaire est effectué après le circonstanciel et l’urgence vitale, une fois les menaces vitales identifiées et traitées.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-premier-regard",
@@ -345,7 +448,8 @@
         2
       ],
       "explication": "GO SSUAP, fiche III-B, p. 1/4 : circonstances, dangers et sécurité, nombre et type de victimes.",
-      "source": "GO SSUAP, fiche III-B, p. 1/4 : circonstances, dangers et sécurité, nombre et type de victimes."
+      "source": "GO SSUAP, fiche III-B, p. 1/4 : circonstances, dangers et sécurité, nombre et type de victimes.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-surveillance-debut",
@@ -361,7 +465,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche III-E, p. 1/4 : « La surveillance débute dès l’identification d’une situation qui menace immédiatement la vie ».",
-      "source": "GO SSUAP, fiche III-E, p. 1/4 : « La surveillance débute dès l’identification d’une situation qui menace immédiatement la vie »."
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : « La surveillance débute dès l’identification d’une situation qui menace immédiatement la vie ».",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-surveillance-objectifs",
@@ -381,7 +486,8 @@
         2
       ],
       "explication": "GO SSUAP, fiche III-E, p. 1/4 : suivre l’évolution, évaluer l’efficacité des gestes et envisager une adaptation.",
-      "source": "GO SSUAP, fiche III-E, p. 1/4 : suivre l’évolution, évaluer l’efficacité des gestes et envisager une adaptation."
+      "source": "GO SSUAP, fiche III-E, p. 1/4 : suivre l’évolution, évaluer l’efficacité des gestes et envisager une adaptation.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-compression-relais",
@@ -394,7 +500,8 @@
         "un pansement compressif"
       ],
       "explication": "GO SSUAP, fiche IV-B-2, p. 2/2 : « si elle est efficace mettre en place un pansement compressif ».",
-      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : « si elle est efficace mettre en place un pansement compressif »."
+      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : « si elle est efficace mettre en place un pansement compressif ».",
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-garrot-indication",
@@ -410,7 +517,8 @@
       ],
       "reponse": 0,
       "explication": "GO SSUAP, fiche IV-B-2, p. 2/2 : si compression impossible ou inefficace, garrot si zone garrotable.",
-      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : si compression impossible ou inefficace, garrot si zone garrotable."
+      "source": "GO SSUAP, fiche IV-B-2, p. 2/2 : si compression impossible ou inefficace, garrot si zone garrotable.",
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-transmission-objectifs",
@@ -431,7 +539,8 @@
         3
       ],
       "explication": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais.",
-      "source": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais."
+      "source": "GO SSUAP, fiche III-F, p. 1/6 : demander avis médical, renfort, définir orientation et réaliser relais.",
+      "theme": "iii"
     },
     {
       "id": "go-ssuap-compression-longue-duree",
@@ -447,7 +556,8 @@
       ],
       "reponse": 2,
       "explication": "Le seuil du GO SSUAP est strict : la compression est dite prolongée lorsqu’elle dure plus de 2 heures. Une compression d’exactement 2 heures ne satisfait donc pas cette définition.",
-      "source": "GO SSUAP, fiche IV-E-6, p. PDF 305, p. interne 1/4."
+      "source": "GO SSUAP, fiche IV-E-6, p. PDF 305, p. interne 1/4.",
+      "theme": "iv-e"
     },
     {
       "id": "go-ssuap-d01",
@@ -463,7 +573,8 @@
         "Réaliser une défibrillation avant de reprendre les insufflations.",
         "Poursuivre les insufflations à l’air à 40/min, sans compressions thoraciques."
       ],
-      "reponse": 3
+      "reponse": 3,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-d02",
@@ -479,7 +590,8 @@
         "8 à 10 secondes.",
         "15 secondes."
       ],
-      "reponse": 0
+      "reponse": 0,
+      "theme": "iv-b"
     },
     {
       "id": "go-ssuap-h01",
@@ -495,7 +607,8 @@
         "70 %.",
         "90 %."
       ],
-      "reponse": 2
+      "reponse": 2,
+      "theme": "iv-b"
     }
   ]
 }

@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import type { Library } from "@/lib/content";
 import type { Question } from "@/lib/quiz-schema";
 import { niveaux } from "@/lib/quiz-schema";
-import { correctLabel, isCorrect, niveauLabels, selectQuestions, typeLabels, types, type Answer, type Niveau, type QuestionType } from "@/lib/quiz";
+import { correctLabel, isCorrect, matchesOptions, niveauLabels, selectQuestions, typeLabels, types, type Answer, type Niveau, type QuestionType, type QuizTheme } from "@/lib/quiz";
 
 type Phase = { name: "setup" } | { name: "play"; qs: Question[]; i: number; answers: Answer[]; checked: boolean } | { name: "result"; qs: Question[]; answers: Answer[] } | { name: "print"; qs: Question[]; corrige: boolean };
 
@@ -13,7 +13,7 @@ const chip = "rounded-full border px-3 py-1.5 text-sm font-medium aria-pressed:b
 const btn = "w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50";
 const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 
-export function Quiz({ library, questions, exemple }: { library: Library; questions: Question[]; exemple: boolean }) {
+export function Quiz({ library, questions, exemple, themes }: { library: Library; questions: Question[]; exemple: boolean; themes: Record<string, QuizTheme[]> }) {
   const counts = useMemo(() => { const m = new Map<string, number>(); questions.forEach((q) => m.set(q.document, (m.get(q.document) ?? 0) + 1)); return m; }, [questions]);
   const docs = library.documents.filter((d) => counts.has(d.id));
   const [sel, setSel] = useState<string[]>([]);
@@ -21,8 +21,14 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
   const [tp, setTp] = useState<QuestionType[]>([...types]);
   const [nombre, setNombre] = useState(10);
   const [phase, setPhase] = useState<Phase>({ name: "setup" });
-  const available = questions.filter((q) => sel.includes(q.document) && nv.includes(q.niveau) && tp.includes(q.type)).length;
-  const make = () => selectQuestions(questions, { documents: sel, niveaux: nv, types: tp, nombre });
+  // Chapters left out, per document: every chapter is included until the user removes it.
+  const [off, setOff] = useState<Record<string, string[]>>({});
+  const chosenThemes: Record<string, string[]> = {};
+  for (const [doc, list] of Object.entries(themes)) chosenThemes[doc] = list.map((t) => t.id).filter((id) => !(off[doc] ?? []).includes(id));
+  const filters = { documents: sel, niveaux: nv, types: tp, themes: chosenThemes };
+  const available = questions.filter((q) => matchesOptions(q, filters)).length;
+  const make = () => selectQuestions(questions, { ...filters, nombre });
+  const themeCount = (doc: string, id: string) => questions.filter((q) => q.document === doc && q.theme === id && nv.includes(q.niveau) && tp.includes(q.type)).length;
   const titre = (id: string) => library.documents.find((d) => d.id === id)?.titre ?? id;
   const currentQuestion = phase.name === "play" ? phase.qs[phase.i] : undefined;
 
@@ -75,6 +81,16 @@ export function Quiz({ library, questions, exemple }: { library: Library; questi
           ))}
         </div>
       </section>
+      {sel.filter((d) => themes[d]).map((doc) => { const list = themes[doc] ?? []; const out = off[doc] ?? []; return (
+        <section key={doc} className="rounded-xl border bg-card p-4">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2">
+            <h2 className="min-w-0 truncate font-bold">Chapitres – {titre(doc)}</h2>
+            <button className="shrink-0 text-sm font-medium text-primary" onClick={() => setOff({ ...off, [doc]: out.length === 0 ? list.map((t) => t.id) : [] })}>{out.length === 0 ? "Tout retirer" : "Tout choisir"}</button>
+          </div>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {list.map((t) => <button key={t.id} aria-pressed={!out.includes(t.id)} className={`${chip} text-left`} onClick={() => setOff({ ...off, [doc]: toggle(out, t.id) })}>{t.titre} <span className="text-xs opacity-70">({themeCount(doc, t.id)})</span></button>)}
+          </div>
+        </section>); })}
       <section className="rounded-xl border bg-card p-4">
         <h2 className="font-bold">Difficulté</h2>
         <div className="mt-2 flex flex-wrap gap-2">{niveaux.map((n) => <button key={n} aria-pressed={nv.includes(n)} className={chip} onClick={() => setNv(toggle(nv, n))}>{niveauLabels[n]}</button>)}</div>

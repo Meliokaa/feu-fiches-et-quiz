@@ -6,9 +6,11 @@ import { shuffle } from "./games/scoring";
 
 // Prepared question files: data/quiz/index.json lists one file per document.
 export const quizIndexSchema = z.object({ fichiers: z.array(z.string().min(1)).min(1) });
-export const quizFileSchema = z.object({ document: z.string().min(1), exemple: z.boolean().default(false), questions: z.array(questionSchema).min(1) })
+export const quizFileSchema = z.object({ document: z.string().min(1), exemple: z.boolean().default(false), themes: z.array(z.object({ id: z.string().min(1), titre: z.string().min(1) })).default([]), questions: z.array(questionSchema).min(1) })
   .superRefine((f, ctx) => {
+    const themeIds = new Set(f.themes.map((t) => t.id));
     f.questions.forEach((q, i) => {
+      if (f.themes.length > 0 && (!q.theme || !themeIds.has(q.theme))) ctx.addIssue({ code: "custom", path: ["questions", i, "theme"], message: "doit être l'un des thèmes déclarés dans « themes »" });
       if (q.document !== f.document) ctx.addIssue({ code: "custom", path: ["questions", i, "document"], message: `doit valoir « ${f.document} »` });
       if (q.type === "qcm-unique" && (q.reponse < 0 || q.reponse >= q.choix.length)) ctx.addIssue({ code: "custom", path: ["questions", i, "reponse"], message: "index hors des choix" });
       if (q.type === "qcm-multiple" && q.reponses.some((r) => r < 0 || r >= q.choix.length)) ctx.addIssue({ code: "custom", path: ["questions", i, "reponses"], message: "index hors des choix" });
@@ -19,7 +21,7 @@ export const types = ["qcm-unique", "qcm-multiple", "vrai-faux", "reponse-courte
 export type QuestionType = (typeof types)[number];
 export type Niveau = (typeof niveaux)[number];
 export const typeLabels: Record<QuestionType, string> = { "qcm-unique": "QCM une réponse", "qcm-multiple": "QCM plusieurs réponses", "vrai-faux": "Vrai / Faux", "reponse-courte": "Réponse courte" };
-export const niveauLabels: Record<Niveau, string> = { facile: "Facile", modere: "Modéré", difficile: "Difficile", hardcore: "Hardcore" };
+export const niveauLabels: Record<Niveau, string> = { facile: "Facile", modere: "Modéré", difficile: "Difficile", hardcore: "Hardcore", cauchemar: "Cauchemar" };
 
 function issue(file: string, e: z.ZodError): Error {
   const f = e.issues[0];
@@ -49,15 +51,25 @@ export const quizBankQuery = queryOptions({
       if (seen.has(q.id)) throw new Error(`Identifiant de question en double « ${q.id} » (document ${f.document}).`);
       seen.add(q.id);
     }
-    return { questions: files.flatMap((f) => f.questions), exemple: files.some((f) => f.exemple) };
+    const themes: Record<string, QuizTheme[]> = {};
+    for (const f of files) if (f.themes.length > 0) themes[f.document] = f.themes;
+    return { questions: files.flatMap((f) => f.questions), exemple: files.some((f) => f.exemple), themes };
   },
   staleTime: 5 * 60_000,
 });
 
-export interface QuizOptions { documents: string[]; niveaux: Niveau[]; types: QuestionType[]; nombre: number }
+export interface QuizTheme { id: string; titre: string }
+// `themes` narrows a document to the listed chapters; a document without an entry keeps all its questions.
+export interface QuizOptions { documents: string[]; niveaux: Niveau[]; types: QuestionType[]; nombre: number; themes?: Record<string, string[]> }
+
+export function matchesOptions(q: Question, o: Omit<QuizOptions, "nombre">): boolean {
+  if (!o.documents.includes(q.document) || !o.niveaux.includes(q.niveau) || !o.types.includes(q.type)) return false;
+  const chosen = o.themes?.[q.document];
+  return chosen === undefined || (q.theme !== undefined && chosen.includes(q.theme));
+}
 
 export function selectQuestions(all: readonly Question[], o: QuizOptions, rand: () => number = Math.random): Question[] {
-  const pool = all.filter((q) => o.documents.includes(q.document) && o.niveaux.includes(q.niveau) && o.types.includes(q.type));
+  const pool = all.filter((q) => matchesOptions(q, o));
   return shuffle(pool, rand).slice(0, Math.max(1, o.nombre));
 }
 

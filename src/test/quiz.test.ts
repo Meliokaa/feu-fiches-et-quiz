@@ -88,4 +88,14 @@ describe("quiz rules", () => {
     expect(r).toHaveLength(2);
     expect(r.every((q) => q.document === "a")).toBe(true);
   });
+  it("chosen chapters narrow only the document that declares them", () => {
+    const mk = (id: string, document: string, theme?: string): Question => ({ ...base, id, document, type: "vrai-faux", reponse: true, ...(theme ? { theme } : {}) });
+    const qs = [mk("g1", "g", "iv-b"), mk("g2", "g", "v-c"), mk("o1", "o")];
+    const r = selectQuestions(qs, { documents: ["g", "o"], niveaux: ["facile"], types: ["vrai-faux"], nombre: 10, themes: { g: ["v-c"] } });
+    expect(r.map((q) => q.id).sort()).toEqual(["g2", "o1"]);
+  });
+  it("a file that declares chapters rejects a question outside them", () => {
+    const file = { document: "g", themes: [{ id: "iv-b", titre: "IV-B" }], questions: [{ ...base, document: "g", type: "vrai-faux", reponse: true, theme: "zz" }] };
+    expect(() => parseQuizFile("g.json", file)).toThrow(/theme/);
+  });
 });

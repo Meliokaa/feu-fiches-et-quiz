@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 // Format of prepared question files in /public/data/quiz (used from step 2).
-export const niveaux = ["facile", "modere", "difficile", "hardcore"] as const;
+export const niveaux = ["facile", "modere", "difficile", "hardcore", "cauchemar"] as const;
 
 const base = {
   id: z.string().min(1),
@@ -10,6 +10,8 @@ const base = {
   enonce: z.string().min(1),
   explication: z.string().default(""),
   source: z.string().default(""),
+  // Optional chapter of the document; must be one of the file's `themes`.
+  theme: z.string().min(1).optional(),
 };
 
 export const questionSchema = z.discriminatedUnion("type", [

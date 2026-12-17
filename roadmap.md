@@ -30,3 +30,7 @@
 - [x] Établissement express : 10 missions vérifiées, 5 familles de matériel, pictogrammes et accessoires séparés ; partie complète et corrigés validés.
 - [x] Raccord mystère : 12 photos publiques extraites des PDF, toutes vérifiées en HTTP 200.
 - [x] Top 10 mondial Lovable Cloud : lecture/insertion anonymes validées, droits de modification/suppression absents, repli local hors ligne ; données de test retirées.
+
+## GOSSUAP approfondi (17 décembre 2026)
+- [x] Niveau Cauchemar et choix des chapitres dans le quiz (code).
+- [ ] Nouvelles questions GOSSUAP difficile / hardcore / cauchemar classées par chapitre : rédaction en cours à partir du PDF, citations vérifiées page par page avant intégration.
