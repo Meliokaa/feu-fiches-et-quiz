@@ -3,242 +3,2393 @@
   "exemple": false,
   "questions": [
     {
-      "id": "gto-engagement-milieux-vicies-q01",
+      "id": "gto-engagement-milieux-vicies-f01",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "facile",
-      "enonce": "Le travail en binôme autorise une séparation volontaire pendant la reconnaissance.",
-      "explication": "Le document précise : « Les personnels engagés doivent travailler en binôme indissociable ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « Les personnels engagés doivent travailler en binôme indissociable »",
+      "enonce": "Un sapeur-pompier expérimenté peut s’engager seul en milieu vicié pour gagner du temps.",
+      "explication": "Le GTO est formel : un sapeur-pompier ne doit jamais s’engager seul. Le binôme est la seule et unique unité de travail valide.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — § 2.1 Le binôme d’exploration",
       "type": "vrai-faux",
       "reponse": false
     },
     {
-      "id": "gto-engagement-milieux-vicies-q02",
+      "id": "gto-engagement-milieux-vicies-f02",
       "document": "gto-engagement-milieux-vicies",
       "niveau": "facile",
-      "enonce": "Quel contact doit être maintenu entre les deux intervenants ?",
-      "explication": "Le document précise : « un contact permanent (physique, visuel ou verbal) ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « un contact permanent (physique, visuel ou verbal) »",
-      "type": "qcm-unique",
-      "reponse": 2,
-      "choix": [
-        "Uniquement un contact radio toutes les dix minutes",
-        "Aucun si la ligne guide est posée",
-        "Un contact permanent physique, visuel ou verbal",
-        "Uniquement un contact écrit"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q03",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "À qui le binôme remet-il les clés des balises de sécurité avant engagement ?",
-      "explication": "Le document précise : « se fait enregistrer auprès du contrôleur et donne les clés des balises de sécurité ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « se fait enregistrer auprès du contrôleur et donne les clés des balises de sécurité »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "au contrôleur",
-        "contrôleur",
-        "controleur",
-        "au controleur"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q04",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "facile",
-      "enonce": "Après ouverture des bouteilles, où le binôme doit-il capeler ?",
-      "explication": "Le document précise : « le binôme d’exploration doit capeler à l’air frais ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « le binôme d’exploration doit capeler à l’air frais »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "à l’air frais",
-        "air frais",
-        "a l'air frais"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q05",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "facile",
-      "enonce": "Après ouverture de la bouteille, avec quel instrument vérifier la pression ?",
-      "explication": "Le document précise : « contrôler la pression au manomètre ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — « contrôler la pression au manomètre »",
-      "type": "qcm-unique",
-      "reponse": 1,
-      "choix": [
-        "La caméra thermique",
-        "Le manomètre",
-        "Le débitmètre de la lance",
-        "Le détecteur de gaz"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q06",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "L’autonomie surveillée en progression doit couvrir l’aller, la mission et le retour.",
-      "explication": "Le document précise : « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « la réalisation des trajets aller et retour ; l’exécution de la mission du binôme »",
-      "type": "vrai-faux",
-      "reponse": true
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q07",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "Un des porteurs ne peut plus accomplir la mission. Qui se replie ?",
-      "explication": "Le document précise : « le binôme entier doit impérativement se replier ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « le binôme entier doit impérativement se replier »",
-      "type": "qcm-unique",
-      "reponse": 0,
-      "choix": [
-        "Le binôme entier",
-        "Uniquement le porteur concerné",
-        "Uniquement le chef",
-        "Personne avant ordre écrit"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q08",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "Combien de points de pénétration un contrôleur prend-il en charge ?",
-      "explication": "Le document précise : « un seul point de pénétration ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « un seul point de pénétration »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "1",
-        "un",
-        "un seul",
-        "seul"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q09",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "Quel est le nombre maximal de porteurs supervisés par un contrôleur, sécurité comprise ?",
-      "explication": "Le document précise : « 10 porteurs, soit 4 binômes et le binôme de sécurité ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — « 10 porteurs, soit 4 binômes et le binôme de sécurité »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "10",
-        "dix",
-        "10 porteurs"
-      ]
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-q10",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "modere",
-      "enonce": "Sous quelle autorité est placé le binôme de sécurité au point de pénétration ?",
-      "explication": "Le document précise : « sous la seule autorité du contrôleur ».",
-      "source": "GTO Engagement Milieux Vicies — Page PDF 25 — « sous la seule autorité du contrôleur »",
-      "type": "qcm-unique",
-      "reponse": 3,
-      "choix": [
-        "Le conducteur",
-        "Le binôme explorateur",
-        "Le requérant",
-        "Le contrôleur"
-      ]
-    },
-    {
-      "id": "gto-engagement-ari-temperature-hardcore",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "hardcore",
-      "enonce": "Dans l’annexe C du GTO, à quelle température est donnée la pression de remplissage de 300 bar avec un facteur Z de 1,1 ?",
+      "enonce": "Comment est composé un binôme d’exploration ?",
+      "explication": "Le binôme d’exploration est formé d’un chef et d’un équipier, qui travaillent de façon indissociable.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 23 — § 2.1 Le binôme d’exploration",
       "type": "qcm-unique",
       "choix": [
-        "0 °C",
-        "15 °C",
-        "20 °C",
-        "100 °C"
-      ],
-      "reponse": 1,
-      "explication": "L’annexe C définit la pression de remplissage à 300 bar et 15 °C, avec un facteur de compressibilité Z de 1,1. Ce n’est pas une température universelle déduite de la seule pression.",
-      "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
-    },
-    {
-      "id": "gto-engagement-ari-volume-hardcore",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "hardcore",
-      "enonce": "Quel volume d’air disponible l’exemple de l’annexe C annonce-t-il pour une bouteille de 7 litres à 300 bar ?",
-      "type": "qcm-unique",
-      "choix": [
-        "1 400 litres",
-        "1 909 litres",
-        "2 100 litres",
-        "2 310 litres"
-      ],
-      "reponse": 1,
-      "explication": "L’exemple du document annonce 1 909 litres disponibles et environ 19 minutes avec une consommation de 100 l/min. Ces résultats sont ceux de l’annexe, sans recalcul ajouté.",
-      "source": "GTO Engagement en milieux viciés, p. PDF 61, annexe C."
-    },
-    {
-      "id": "gto-engagement-trois-olives-hardcore",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "hardcore",
-      "enonce": "Selon le GTO, vers où progresse-t-on lorsqu’on rencontre trois olives successives en deuxième position sur la ligne guide ?",
-      "type": "qcm-unique",
-      "choix": [
-        "Vers la sortie",
-        "Vers le sinistre",
-        "Vers le contrôleur",
-        "Vers le point de repli obligatoire"
-      ],
-      "reponse": 1,
-      "explication": "Trois olives successives en deuxième position indiquent la progression vers le sinistre ; une olive isolée en deuxième position indique la sortie.",
-      "source": "GTO Engagement en milieux viciés, p. PDF 19."
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-d01",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "difficile",
-      "enonce": "En phase d’action, à quel binôme doit être attribuée la mission combinée d’aide à l’établissement des tuyaux et de contrôle de l’ouvrant ?",
-      "explication": "Le guide attribue cette mission à un autre binôme que le binôme de sécurité. L’objectif est de préserver la capacité opérationnelle totale de ce dernier, dont les missions en phase d’action doivent rester limitées à la sécurité et au sauvetage.",
-      "source": "gto-engagement-milieux-vicies.pdf — page PDF 26.",
-      "type": "qcm-unique",
-      "choix": [
-        "Au binôme de sécurité, même s’il doit abandonner sa disponibilité.",
-        "À un autre binôme que le binôme de sécurité.",
-        "Au contrôleur, qui quitte alors son point de pénétration.",
-        "À l’un des membres du binôme engagé, détaché seul."
-      ],
-      "reponse": 1
-    },
-    {
-      "id": "gto-engagement-milieux-vicies-d02",
-      "document": "gto-engagement-milieux-vicies",
-      "niveau": "difficile",
-      "enonce": "Quelle mesure organisationnelle doit accompagner l’engagement du binôme de sécurité ?",
-      "explication": "L’engagement du binôme de sécurité implique de désigner au plus tôt un nouveau binôme pour le remplacer. La fonction de sécurité doit ainsi être rétablie pendant que le premier binôme intervient auprès des personnels en difficulté.",
-      "source": "gto-engagement-milieux-vicies.pdf — page PDF 26.",
-      "type": "qcm-unique",
-      "choix": [
-        "Supprimer la fonction de sécurité jusqu’à la fin de l’intervention.",
-        "Confier automatiquement la fonction de sécurité au contrôleur seul.",
-        "Attendre obligatoirement son retour avant toute désignation.",
-        "Désigner au plus tôt un nouveau binôme de sécurité."
+        "D’un contrôleur et d’un chef",
+        "De deux équipiers",
+        "D’un chef et de deux équipiers",
+        "D’un chef et d’un équipier"
       ],
       "reponse": 3
     },
     {
-      "id": "gto-engagement-milieux-vicies-h01",
+      "id": "gto-engagement-milieux-vicies-f03",
       "document": "gto-engagement-milieux-vicies",
-      "niveau": "hardcore",
-      "enonce": "Quelle composition minimale le guide fixe-t-il pour un groupe d’exploration de longue durée, ou GELD ?",
-      "explication": "Le GELD doit comprendre au minimum un chef et deux binômes, soit cinq personnes. Le guide associe ce dispositif aux engagements nécessitant des équipements et des compétences adaptés, notamment lorsque les cheminements sont complexes ou les distances élevées.",
-      "source": "gto-engagement-milieux-vicies.pdf — pages PDF 26-27.",
+      "niveau": "facile",
+      "enonce": "Quel dispositif alerte lorsque le porteur reste immobile ou est en détresse ?",
+      "explication": "La balise de sécurité et de détresse intègre un détecteur d’immobilité : si le porteur ne bouge plus au-delà d’une durée donnée, elle émet simultanément des signaux sonores et lumineux.",
+      "source": "GTO Engagement Milieux Vicies — Pages PDF 21-22 — § 1.4.1 La balise de sécurité et de détresse",
       "type": "qcm-unique",
       "choix": [
-        "Un chef et deux binômes.",
-        "Un chef et un binôme.",
-        "Deux chefs et un binôme.",
-        "Un chef et trois binômes."
+        "Le sifflet de fin de charge de la bouteille",
+        "La liaison personnelle reliée à la ligne guide",
+        "La balise de sécurité et de détresse",
+        "La soupape à la demande du masque"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Dans quel ordre positionne-t-on les trois protections de la tête ?",
+      "explication": "Le GTO impose un positionnement successif : 1. le masque (nez, bouche, yeux), 2. la cagoule, 3. le casque.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 32 — § 1.1 L’équipement",
+      "type": "qcm-unique",
+      "choix": [
+        "La cagoule, le masque, puis le casque",
+        "Le masque, la cagoule, puis le casque",
+        "Le casque, la cagoule, puis le masque",
+        "La cagoule, le casque, puis le masque"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Le contrôle croisé est facultatif lorsque l’équipe est pressée.",
+      "explication": "Le contrôle croisé est obligatoire : il valide les étapes d’habillage et garantit le niveau de protection du binôme.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Que vérifie-t-on sur la bouteille lors du contrôle croisé ?",
+      "explication": "Sur le schéma du contrôle croisé, l’étape « bouteille » correspond à la vérification de la pression.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé",
+      "type": "qcm-unique",
+      "choix": [
+        "Sa date de fabrication",
+        "Son poids à vide",
+        "Sa couleur",
+        "Sa pression"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Que signifie le sigle ARI ?",
+      "explication": "L’annexe A du guide donne la définition : ARI = appareil respiratoire isolant.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 53 — Annexe A – Abréviations",
+      "type": "qcm-unique",
+      "choix": [
+        "Alarme de repli individuelle",
+        "Appareil respiratoire isolant",
+        "Assistance respiratoire intégrée",
+        "Appareil de reconnaissance incendie"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Que signifie le sigle GTO ?",
+      "explication": "GTO = guide de techniques opérationnelles, comme l’indique la couverture du document et l’annexe A.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 53 — Annexe A – Abréviations",
+      "type": "qcm-unique",
+      "choix": [
+        "Groupe tactique d’interventions opérationnelles",
+        "Groupe de travail technique opérationnel",
+        "Guide de techniques opérationnelles",
+        "Guide tactique d’orientation opérationnelle"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Que signifie le sigle COS ?",
+      "explication": "COS = commandant des opérations de secours. Le guide met à sa disposition des méthodes et techniques pour atteindre ses objectifs.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 53 — Annexe A – Abréviations",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "commandant des opérations de secours",
+        "commandant des operations de secours",
+        "commandant d’opérations de secours",
+        "commandant d'operations de secours"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Lorsque le sifflet de fin de charge se déclenche, le binôme doit rejoindre immédiatement le point de pénétration.",
+      "explication": "Le déclenchement du sifflet de fin de charge impose un retour systématique et immédiat du binôme au point de pénétration.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 2.1.2 L’autonomie du binôme",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f11",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Avant tout engagement, quel « sens » de reconnaissance doit être défini au sein du binôme ?",
+      "explication": "Le binôme choisit « main gauche » ou « main droite » et longe le mur de ce côté, afin de garder un repère et de limiter désorientation et stress.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 50 — § 2.2 La progression",
+      "type": "qcm-unique",
+      "choix": [
+        "Sens antihoraire",
+        "Un sens différent pour chaque porteur",
+        "Main gauche ou main droite",
+        "Sens des aiguilles d’une montre"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f12",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "À l’issue d’une reconnaissance, le binôme fait un compte rendu verbal ou graphique au contrôleur.",
+      "explication": "Le retour d’engagement donne lieu à un compte rendu, verbal ou graphique, établi auprès du contrôleur.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 4. Le retour d’engagement",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f13",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Pour assurer une recherche complète d’une pièce, on la quitte par la porte utilisée pour entrer.",
+      "explication": "Le GTO le précise : afin d’assurer une recherche complète, il convient de quitter la pièce par la porte utilisée pour y entrer.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 50 — § 2.1 Les déplacements",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f14",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Quelle position est à privilégier dès lors que les pièces sont envahies de fumées ?",
+      "explication": "Le déplacement à quatre pattes réduit le risque de chute de plain-pied ; il est à privilégier dès que les pièces sont envahies de fumées.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 50 — § 2.1 Les déplacements",
+      "type": "qcm-unique",
+      "choix": [
+        "Accroupi",
+        "Sur la pointe des pieds",
+        "À quatre pattes",
+        "Debout"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f15",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Pour descendre un escalier pendant une exploration, on se déplace en marche avant afin d’aller plus vite.",
+      "explication": "La descente d’un escalier se fait en marche arrière pour limiter les risques de chute.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 50 — § 2.1 Les déplacements",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f16",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Quel est le rôle principal du binôme de sécurité ?",
+      "explication": "Le rôle principal du binôme de sécurité est d’assister et de porter secours au(x) binôme(s) engagé(s).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 25 — § 2.3 Le binôme de sécurité",
+      "type": "qcm-unique",
+      "choix": [
+        "Remplacer le COS en cas de besoin",
+        "Enregistrer les binômes au point de pénétration",
+        "Établir la ligne d’attaque au plus près du foyer",
+        "Assister et porter secours aux binômes engagés"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f17",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Le port d’un ARI est obligatoire lorsque la qualité de l’air ambiant est inconnue.",
+      "explication": "Le port d’un appareil respiratoire isolant est notamment obligatoire si la qualité de l’air ambiant est inconnue.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 31 — Chapitre 2 – Les techniques d’engagement",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f18",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Après reconnaissance d’une pièce, on ferme la porte pour éviter que les fumées ou l’incendie ne l’envahissent.",
+      "explication": "Lors de la reconnaissance, les portes sont fermées après passage pour que les pièces ne soient pas envahies par les fumées ni impactées par la propagation de l’incendie.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 51 — § 2.3 Le marquage",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f19",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Comment appelle-t-on les repères de progression qui jalonnent une ligne guide et indiquent le sens de déplacement ?",
+      "explication": "La ligne guide comporte des repères de progression en forme d’olives. Leur nombre indique si l’on va vers la sortie ou vers le sinistre.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "olives",
+        "olive",
+        "les olives",
+        "des olives"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-f20",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "facile",
+      "enonce": "Selon le GTO, de quoi est composée la ligne de vie ?",
+      "explication": "Le GTO résume : ligne de vie = ligne guide + liaison personnelle. Elle offre au binôme un lien physique et continu avec le point de pénétration.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3 La ligne de vie",
+      "type": "qcm-unique",
+      "choix": [
+        "De la ligne guide et de la balise de détresse",
+        "Du harnais et de la ceinture ventrale",
+        "De la liaison personnelle et de la balise de détresse",
+        "De la ligne guide et de la liaison personnelle"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m01",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Une olive isolée en deuxième position sur la ligne guide indique…",
+      "explication": "Une olive isolée en deuxième position signifie « en direction de la sortie » (1 olive, 1 syllabe : « vie »).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "qcm-unique",
+      "choix": [
+        "La fin de la ligne guide",
+        "La direction de la sortie",
+        "La direction du sinistre",
+        "La présence d’une dérivation"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m02",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quel mot d’une seule syllabe permet de retenir qu’une olive isolée indique la sortie ?",
+      "explication": "Une olive = une syllabe = « vie » : direction de la sortie. Trois olives = trois syllabes = « in-cen-die » : direction du sinistre.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "vie",
+        "« vie »",
+        "la vie"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m03",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Combien d’olives successives en deuxième position correspondent aux trois syllabes « in-cen-die » ?",
+      "explication": "Trois olives successives en deuxième position indiquent la direction du sinistre (3 olives, 3 syllabes : « in-cen-die »).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "3",
+        "trois",
+        "3 olives",
+        "trois olives"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Entre quelles zones se situe le point de pénétration ?",
+      "explication": "Le contrôleur régule un point de pénétration, qui constitue la frontière entre la zone d’exclusion et la zone contrôlée.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — § 2.2 Le contrôleur",
+      "type": "qcm-unique",
+      "choix": [
+        "La zone d’exclusion et la zone contrôlée",
+        "La zone de regroupement et le poste de commandement",
+        "La zone d’exclusion et la zone de regroupement",
+        "La zone contrôlée et la zone de soutien"
       ],
       "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Qui peut tenir le rôle de contrôleur dans l’attente de la montée en puissance du dispositif ?",
+      "explication": "Le contrôleur est désigné si possible dès l’engagement d’un binôme. Ce rôle peut être tenu par un chef d’agrès ou un autre sapeur-pompier désigné par le COS, en attendant la montée en puissance.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — § 2.2 Le contrôleur",
+      "type": "qcm-unique",
+      "choix": [
+        "Un chef d’agrès ou tout autre sapeur-pompier désigné par le COS",
+        "Uniquement le COS en personne, sans possibilité de délégation",
+        "Le chef du binôme engagé, en plus de sa mission d’exploration",
+        "Obligatoirement un officier du CODIS dépêché sur les lieux"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "À la transmission du code général d’évacuation, où se rassemble l’ensemble du personnel ?",
+      "explication": "À ce signal, tout le personnel se désengage et se rassemble au point de regroupement prédéfini.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — § 2.1 Le binôme d’exploration",
+      "type": "qcm-unique",
+      "choix": [
+        "Au point de regroupement prédéfini",
+        "Devant le poste de commandement",
+        "Près de l’engin-pompe le plus proche",
+        "Au point de pénétration"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Comment est ordonné le repli de tous les binômes en cas d’évolution défavorable de la situation ?",
+      "explication": "Le repli de tous les binômes est ordonné par la transmission du code général d’évacuation préétabli (voir aussi le GTO « Sauvegarde opérationnelle »).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — § 2.1 Le binôme d’exploration",
+      "type": "qcm-unique",
+      "choix": [
+        "Par la transmission du code général d’évacuation préétabli",
+        "Par la coupure de l’éclairage de toute la zone d’exclusion",
+        "Par un ordre écrit remis au contrôleur par le chef d’agrès",
+        "Par un signal individuel adressé successivement à chaque binôme"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Le binôme de sécurité est placé sous la seule autorité du COS au niveau du point de pénétration.",
+      "explication": "Il est placé sous la seule autorité du contrôleur, au niveau du point de pénétration en zone contrôlée. Le COS le met en place dès que possible lors de l’engagement d’une équipe en zone d’exclusion.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 25 — § 2.3 Le binôme de sécurité",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "En dessous de quelle concentration en oxygène (en %) le port d’un ARI est-il obligatoire ?",
+      "explication": "Le port d’un ARI est obligatoire si la concentration en oxygène est inférieure à 17 %.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 31 — Chapitre 2 – Les techniques d’engagement",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "17",
+        "17 %",
+        "17%",
+        "17 pour cent",
+        "17 pourcent"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Lorsque la pression dans la bouteille descend sous quelle valeur (en bars, environ) le sifflet de fin de charge se déclenche-t-il ?",
+      "explication": "Sous environ 55 bars, le sifflet de fin de charge se déclenche : retour systématique et immédiat du binôme au point de pénétration.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 2.1.2 L’autonomie du binôme",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "55",
+        "55 bar",
+        "55 bars",
+        "environ 55 bars",
+        "environ 55"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m11",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quels sont les trois temps d’un engagement sous ARI ?",
+      "explication": "Un engagement sous ARI comprend trois temps : « aller », « mission » et « retour ». Le binôme garde assez d’autonomie pour revenir en sécurité.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 2.1.2 L’autonomie du binôme",
+      "type": "qcm-unique",
+      "choix": [
+        "Équipement, contrôle, entrée",
+        "Entrée, attente, sortie",
+        "Aller, récupération, réengagement",
+        "Aller, mission, retour"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m12",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "La phase de retour ne peut être enclenchée qu’après le déclenchement du sifflet de fin de charge.",
+      "explication": "Le binôme doit conserver assez d’autonomie pour revenir en sécurité : la phase de retour peut donc commencer avant que le sifflet ne se déclenche.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 2.1.2 L’autonomie du binôme",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m13",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Laquelle de ces techniques n’est PAS citée par le GTO comme technique d’engagement ?",
+      "explication": "Le GTO cite quatre techniques : l’engagement à vue, l’engagement sur ligne de vie (progression), la méthode latérale et la méthode circulaire.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 3. Les différentes techniques d’engagement",
+      "type": "qcm-unique",
+      "choix": [
+        "L’engagement sur ligne de vie « méthode circulaire »",
+        "L’engagement à vue",
+        "L’engagement sur ligne de vie « méthode latérale »",
+        "L’engagement en spirale"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m14",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Pour quel type de mission emploie-t-on l’engagement à vue ?",
+      "explication": "L’engagement à vue sert aux missions éloignées du feu ou post-incendie (ex. désenfumage d’une cage d’escalier), si la visibilité est bonne et le déplacement sûr.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 35 — § 3.1 Les engagements à vue",
+      "type": "qcm-unique",
+      "choix": [
+        "L’attaque directe du foyer",
+        "L’exploration d’un sous-sol au cheminement complexe",
+        "La recherche de victime dans un volume sans visibilité",
+        "Des missions éloignées du feu ou post-incendie"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m15",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Lors d’un engagement à vue, l’enregistrement des binômes n’est pas nécessaire.",
+      "explication": "Le GTO insiste : même lors d’un engagement à vue, l’enregistrement est systématique.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 36 — § 3.1.2 L’air n’est pas respirable, ou l’atmosphère se dégrade",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m16",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Lors d’un engagement à vue, même en extérieur, l’armement de la balise de détresse est obligatoire.",
+      "explication": "Le binôme ne se sépare pas et les balises sont armées, même en extérieur : un déclenchement facilite la recherche d’un porteur immobile, notamment en cas d’explosion.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 36 — § 3.1.1 L’air est respirable",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m17",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "En engagement à vue, que fait le binôme si l’air cesse d’être respirable ?",
+      "explication": "En cas de fumées, d’odeur particulière ou de changement de situation, le binôme coiffe son masque et rend compte ; le contrôleur ou le COS décide de la suite.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 36 — § 3.1.2 L’air n’est pas respirable, ou l’atmosphère se dégrade",
+      "type": "qcm-unique",
+      "choix": [
+        "Il quitte immédiatement la zone sans en rendre compte à personne",
+        "Il attend un ordre écrit du contrôleur avant de coiffer son masque",
+        "Il continue sans masque tant que la visibilité reste bonne",
+        "Il coiffe son masque et en rend compte au COS ou au contrôleur"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m18",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Que signifie l’acronyme AIDES ?",
+      "explication": "AIDES signifie « Accéder, Isoler, Désenfumer, Explorer, Sauver (ou Sortir) ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.5 La méthode AIDES",
+      "type": "qcm-unique",
+      "choix": [
+        "Accéder, Isoler, Désenfumer, Explorer, Sauver (ou Sortir)",
+        "Accéder, Identifier, Dégager, Explorer, Sauver (ou Sortir)",
+        "Alerter, Isoler, Dégager, Éteindre, Sécuriser (ou Sortir)",
+        "Alerter, Intervenir, Désenfumer, Évacuer, Sauver (ou Sortir)"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m19",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Dans la méthode AIDES, que signifie la lettre « I » ?",
+      "explication": "« Isoler » : avant de fermer la porte donnant sur les communications du volume, on explore immédiatement derrière elle, puis on la ferme. S’isoler protège le personnel engagé.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.5 La méthode AIDES",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "isoler",
+        "s’isoler",
+        "s'isoler",
+        "l’isolement",
+        "isolement"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m20",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Dans la méthode AIDES, la lettre « D » consiste à laisser l’ouvrant ouvert pour faciliter l’évacuation des fumées.",
+      "explication": "« Désenfumer » : on laisse l’ouvrant ouvert afin de faciliter l’évacuation des fumées.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.5 La méthode AIDES",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m21",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quelle sollicitation physique est recommandée pendant la récupération des personnels ?",
+      "explication": "La récupération consiste à poser l’ARI, retirer casque et masque, ouvrir la veste, s’hydrater et/ou s’alimenter, avec une faible sollicitation physique (assis ou à genoux).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 4.1 La récupération physique des personnels",
+      "type": "qcm-unique",
+      "choix": [
+        "Une station debout, ARI sur le dos",
+        "Le reconditionnement du matériel",
+        "Une faible sollicitation (assis ou à genoux)",
+        "Un footing léger pour relancer la circulation"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m22",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Qui définit la durée de récupération des binômes ?",
+      "explication": "La durée de récupération est définie par le chef d’agrès, en fonction de la sollicitation des binômes.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 4.1 La récupération physique des personnels",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "le chef d’agrès",
+        "chef d’agrès",
+        "le chef d'agrès",
+        "chef d'agrès",
+        "le chef d agres",
+        "chef d agres",
+        "le chef d'agres",
+        "chef d'agres"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m23",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Le réengagement d’un binôme exige un état physique satisfaisant validé par le CODIS.",
+      "explication": "L’état physique satisfaisant est validé par le chef d’agrès (et non par le CODIS). Le réengagement exige aussi une autonomie suffisante pour la mission (aller / travail / retour).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 44 — § 5. Le réengagement",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m24",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Dans un bâtiment à étages, par où commencent généralement les recherches ?",
+      "explication": "Les recherches commencent à l’étage du foyer, puis l’étage directement au-dessus, puis le dernier étage ; les étages intermédiaires et inférieurs viennent ensuite.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 49 — § 2. La conduite des recherches",
+      "type": "qcm-unique",
+      "choix": [
+        "Par le dernier étage du bâtiment",
+        "Par le rez-de-chaussée",
+        "Par l’étage situé directement sous le foyer",
+        "Par l’étage du foyer"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m25",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quand la recherche secondaire est-elle effectuée ?",
+      "explication": "La recherche secondaire est une recherche approfondie faite après la maîtrise du sinistre et la suppression des dangers, pour s’assurer que toutes les victimes ont été retrouvées.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 47 — § 1. Les temps de recherche",
+      "type": "qcm-unique",
+      "choix": [
+        "En même temps que l’attaque du foyer, par les mêmes binômes",
+        "Avant la recherche primaire, par des binômes spécialisés",
+        "Dès l’arrivée du premier engin, avant toute attaque du foyer",
+        "Après la maîtrise du sinistre et la suppression des dangers"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m26",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Que signifie le sigle EAS ?",
+      "explication": "EAS = espaces d’attente sécurisés, susceptibles d’être présents dans les ERP.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 48 — § 1. Les temps de recherche (espaces d’attente sécurisés)",
+      "type": "qcm-unique",
+      "choix": [
+        "Engagements en air sécurisé",
+        "Équipes d’assistance spécialisées",
+        "Espaces d’accueil des sinistrés",
+        "Espaces d’attente sécurisés"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m27",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Un espace d’attente sécurisé (EAS) est une zone à l’abri des fumées, des flammes et du rayonnement thermique.",
+      "explication": "Un EAS constitue une zone à l’abri des fumées, des flammes et du rayonnement thermique, où toute personne, quel que soit son handicap, peut attendre une évacuation différée.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 48 — § 1. Les temps de recherche (EAS)",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m28",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Quelle classe de filtre anti-aérosols est la plus efficace ?",
+      "explication": "Les filtres sont classés selon leur efficacité : P1 arrête 80 % des aérosols, P2 94 %, P3 99,95 %.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 16 — § 1.2.1 La filtration anti-aérosols",
+      "type": "qcm-unique",
+      "choix": [
+        "Elles ont toutes la même efficacité",
+        "La classe P2",
+        "La classe P3",
+        "La classe P1"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-m29",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "modere",
+      "enonce": "Dans l’exemple de marquage du GTO, quel signe indique qu’un local a été entièrement reconnu ?",
+      "explication": "Un trait à l’entrée (reconnaissance en cours), complété par un second trait à la sortie, forme une croix : reconnaissance effectuée.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 51 — § 2.3 Le marquage",
+      "type": "qcm-unique",
+      "choix": [
+        "Un seul trait, tracé à l’entrée",
+        "Une croix (deux traits)",
+        "Un triangle tracé sur la porte",
+        "Un cercle seul, sans aucun trait"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d03",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quelle longueur est indiquée pour une ligne guide ?",
+      "explication": "La ligne guide est enroulée sur un tambour ou lovée dans un sac ; elle mesure de 50 à 60 mètres.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "qcm-unique",
+      "choix": [
+        "50 à 60 mètres",
+        "20 à 30 mètres",
+        "80 à 100 mètres",
+        "30 à 40 mètres"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La ligne guide peut aussi être réalisée au moyen d’une lance d’incendie alimentée.",
+      "explication": "Le GTO le prévoit : la ligne guide peut être réalisée avec une lance d’incendie alimentée (l’établissement peut aussi faire office de ligne de vie dans certaines conditions).",
+      "source": "GTO Engagement Milieux Vicies — Pages PDF 19-20 — § 1.3 La ligne de vie / § 1.3.1 La ligne guide",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Jusqu’à combien de dérivations peut-on effectuer sur la ligne guide ?",
+      "explication": "Jusqu’à 3 dérivations peuvent être effectuées sur la ligne guide.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.3 Les dispositifs de dérivation",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "3",
+        "trois",
+        "3 dérivations",
+        "trois dérivations",
+        "jusqu’à 3",
+        "jusqu'à 3"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Dans quel cas utilise-t-on principalement les dispositifs de dérivation ?",
+      "explication": "Les dispositifs de dérivation créent des ramifications le long de la ligne guide principale ; ils servent principalement à la reconnaissance de grands volumes.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.3 Les dispositifs de dérivation",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour relier deux binômes entre eux",
+        "Lors de la reconnaissance de petites pièces",
+        "Lors de la reconnaissance de grands volumes",
+        "Pour remplacer la liaison personnelle"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur totale d’une liaison personnelle, en mètres ?",
+      "explication": "La liaison personnelle mesure 6 mètres au total ; elle s’utilise en version courte (1,25 m) ou longue (6 m).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.2 La liaison personnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "6",
+        "6 m",
+        "6m",
+        "6 mètres",
+        "6 metres"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur de la version courte d’une liaison personnelle, en mètres ?",
+      "explication": "La liaison personnelle s’utilise en version courte (1,25 mètre) ou en version longue (6 mètres).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.2 La liaison personnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1,25",
+        "1.25",
+        "1,25 m",
+        "1.25 m",
+        "1,25m",
+        "1,25 mètre",
+        "1,25 mètres",
+        "1,25 metre"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quels sont les deux types de dispositifs de dérivation présentés dans le GTO ?",
+      "explication": "Le GTO illustre des plaquettes de dérivation et des clés de dérivation.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.3 Les dispositifs de dérivation",
+      "type": "qcm-unique",
+      "choix": [
+        "Les plaquettes de dérivation et les clés de dérivation",
+        "Les mousquetons à vis et les sangles d’amarrage",
+        "Les nœuds de chaise doubles et les nœuds de cabestan",
+        "Les poulies de renvoi et les bloqueurs de corde"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Pour une bouteille de 300 bar, quelle est la pression minimale avant engagement (en bar) ?",
+      "explication": "La pression avant engagement ne doit pas être inférieure à la pression nominale moins 10 % : 270 bar pour une bouteille de 300 bar.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 34 — § 2.1 Les conditions minimales d’engagement",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "270",
+        "270 bar",
+        "270 bars"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d11",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Un engagement en dessous de la pression minimale est strictement interdit.",
+      "explication": "Il n’est pas interdit : il est restreint à des missions limitées et validé par le responsable du point de pénétration.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 34 — § 2.1 Les conditions minimales d’engagement",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d12",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "À quoi sert la sonde thermique de la balise de sécurité et de détresse ?",
+      "explication": "La sonde thermique contrôle la température et avertit le porteur lorsque la température limite d’exposition programmée est dépassée.",
+      "source": "GTO Engagement Milieux Vicies — Pages PDF 21-22 — § 1.4.1 La balise de sécurité et de détresse",
+      "type": "qcm-unique",
+      "choix": [
+        "À signaler la position du foyer au contrôleur lorsque le porteur est immobile",
+        "À mesurer la température de l’air comprimé dans la bouteille et à la transmettre au contrôleur",
+        "À avertir le porteur du dépassement de la température limite d’exposition programmée",
+        "À régler automatiquement le débit de la soupape à la demande selon l’effort"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d13",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quelles communications les systèmes de transmission doivent-ils permettre ?",
+      "explication": "Les systèmes de communication doivent permettre la communication propre au binôme, entre les binômes, et avec le contrôleur gestionnaire du point de pénétration.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 22 — § 1.4.2 Les moyens de communication",
+      "type": "qcm-unique",
+      "choix": [
+        "Au sein du binôme, entre les binômes et avec le contrôleur",
+        "Entre les binômes engagés et le CODIS, par l’intermédiaire du COS",
+        "Entre le contrôleur et le COS uniquement, en phase d’attente",
+        "Entre le chef du binôme et le COS exclusivement, par radio"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d14",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La première colonne du tableau de gestion des personnels peut être remplacée par un espace accueillant les plaquettes patronymiques des binômes.",
+      "explication": "Le GTO le prévoit : la colonne des noms peut être remplacée par un espace pour les plaquettes patronymiques. Une montre ou un chronomètre peuvent compléter le tableau.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 22 — § 1.4.3 Le tableau de gestion des personnels",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d15",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Pour rester disponible, le binôme de sécurité n’assiste pas aux briefings du chef d’agrès.",
+      "explication": "Au contraire : les binômes de sécurité assistent à tous les briefings afin de disposer du même niveau d’information sur les risques, le déroulement de l’intervention et la localisation des binômes engagés.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 26 — § 2.3.2 Les missions en phase « ACTION »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d16",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Lequel de ces éléments peut déclencher l’engagement du binôme de sécurité ?",
+      "explication": "Le binôme de sécurité est engagé, sur ordre du chef d’agrès ou du contrôleur, dès qu’un binôme rencontre des difficultés : compte rendu radio, signal sonore de difficulté, déclenchement de la balise de détresse…",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 26 — § 2.3.2 Les missions en phase « ACTION »",
+      "type": "qcm-unique",
+      "choix": [
+        "Le déclenchement du signal sonore d’une balise de détresse",
+        "L’arrivée du premier engin de renfort",
+        "Le changement de bouteilles d’un binôme au point de pénétration",
+        "La fin du briefing du chef d’agrès"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d17",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Dans quels cas peut-on recourir aux dispositifs d’exploration de longue durée (ELD) ?",
+      "explication": "Certains cas de figure (cheminements complexes, configurations architecturales particulières, distances élevées…) peuvent amener à recourir aux dispositifs d’exploration de longue durée.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 26 — § 3. Les engagements de longue durée",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour toutes les interventions en bâtiment, dès qu’un binôme est engagé sous ARI",
+        "Dès que la durée d’intervention prévisible dépasse une heure, quelle que soit la configuration",
+        "Lorsque la température mesurée dépasse un seuil défini par le fabricant des appareils",
+        "Cheminements complexes, configurations architecturales particulières, distances élevées"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d18",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Un GELD peut appuyer les binômes en mettant en place des lignes guides, des matériels d’éclairage et en balisant les obstacles.",
+      "explication": "Le GELD facilite l’engagement des binômes sous ARI : lignes guides, éclairage, balisage des obstacles, itinéraire de repli et de secours, ventilation. Il peut aussi mettre en place des binômes de sécurité ELD.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 27 — § 3. Les engagements de longue durée",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d19",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Quel type d’ARI est principalement utilisé pour les interventions nécessitant de grandes autonomies (explorations de longue durée, feux de navires…) ?",
+      "explication": "L’appareil à circuit fermé régénère l’air expiré pour le rendre à nouveau respirable ; il sert surtout aux interventions nécessitant des autonomies importantes.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 14 — § 1.1.2 L’appareil respiratoire isolant à circuit fermé",
+      "type": "qcm-unique",
+      "choix": [
+        "Le masque filtrant anti-gaz",
+        "L’ARI à circuit fermé",
+        "La cagoule d’évacuation",
+        "L’ARI à circuit ouvert mono-bouteille"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d20",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "À quelles hautes pressions sont généralement remplies les bouteilles d’un ARI à circuit ouvert ?",
+      "explication": "Haute pression : 200 ou 300 bar selon les bouteilles. Le détendeur HP/MP la ramène ensuite à une moyenne pression de 6 ou 8 bar.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 13 — § 1.1.1 L’appareil respiratoire isolant à circuit ouvert",
+      "type": "qcm-unique",
+      "choix": [
+        "6 ou 8 bar",
+        "200 ou 300 bar",
+        "100 ou 150 bar",
+        "250 ou 400 bar"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d21",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La soupape à la demande maintient une légère dépression dans la pièce faciale par rapport à la pression atmosphérique.",
+      "explication": "C’est une surpression : la soupape à la demande délivre une basse pression légèrement supérieure à la pression atmosphérique, pour maintenir une surpression dans la pièce faciale.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 13 — § 1.1.1 L’appareil respiratoire isolant à circuit ouvert",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d22",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Dans la méthode circulaire, comment se déplace le chef, attaché à l’équipier ?",
+      "explication": "Le chef réalise des allers et retours (va-et-vient) depuis la position de l’équipier et s’éloigne peu à peu pour couvrir toute la pièce.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 41 — § 3.4 Les engagements sur ligne de vie « méthode circulaire »",
+      "type": "qcm-unique",
+      "choix": [
+        "Il reste immobile à côté de l’équipier",
+        "En va-et-vient, à partir de la position de l’équipier",
+        "Le long des murs, sans jamais revenir vers l’équipier",
+        "Il se détache de l’équipier pour aller plus loin"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d23",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Pour quels espaces la méthode circulaire est-elle adaptée ?",
+      "explication": "La méthode circulaire permet de reconnaître des espaces plus restreints, sous forme de petites pièces, avec visibilité réduite ou nulle.",
+      "source": "GTO Engagement Milieux Vicies — Pages PDF 40-41 — § 3.4 Les engagements sur ligne de vie « méthode circulaire »",
+      "type": "qcm-unique",
+      "choix": [
+        "Les cages d’escalier et leurs paliers, quelle que soit la visibilité",
+        "Les grands volumes sans obstacle, de type entrepôt vide",
+        "Les longs couloirs rectilignes sans aucune pièce adjacente",
+        "Les espaces restreints, comme les petites pièces (chambre…)"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d24",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La méthode latérale consiste à explorer une zone située en parallèle de la ligne guide.",
+      "explication": "La méthode latérale explore une zone parallèle à la ligne guide, avec une amplitude maximale égale à la longueur cumulée d’une liaison personnelle déployée et d’une liaison courte.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 39 — § 3.3 Les engagements sur ligne de vie « méthode latérale »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d25",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Pour simplifier, quelle consommation « haute » d’un porteur d’ARICO lors d’un incendie (effort intense) le GTO retient-il ?",
+      "explication": "Le GTO retient environ 100 l/min pour un effort intense en incendie. (Le tableau de l’annexe B donne 105 l/min pour 15 min maximum d’effort élevé.)",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 14 — § 1.1.1 L’appareil respiratoire isolant à circuit ouvert",
+      "type": "qcm-unique",
+      "choix": [
+        "Environ 50 l/min",
+        "Environ 100 l/min",
+        "Environ 150 l/min",
+        "Environ 200 l/min"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d26",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Après l’étage du foyer, quel niveau est reconnu en deuxième temps ?",
+      "explication": "Ordre de recherche : l’étage du foyer, puis l’étage directement au-dessus, puis le dernier étage du bâtiment ; ensuite les étages intermédiaires et inférieurs.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 49 — § 2. La conduite des recherches",
+      "type": "qcm-unique",
+      "choix": [
+        "L’étage directement au-dessus",
+        "L’étage directement en dessous",
+        "Le rez-de-chaussée",
+        "Le dernier étage du bâtiment"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d27",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Après l’étage du foyer et l’étage directement au-dessus, quel niveau est reconnu ensuite ?",
+      "explication": "Ces niveaux présentent un danger croissant selon le développement de l’incendie ; les étages intermédiaires et inférieurs sont reconnus par la suite.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 49 — § 2. La conduite des recherches",
+      "type": "qcm-unique",
+      "choix": [
+        "Le dernier étage du bâtiment",
+        "Le rez-de-chaussée du bâtiment",
+        "Le sous-sol et les caves du bâtiment",
+        "Les étages intermédiaires et inférieurs"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d28",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La recherche secondaire est réalisée, si possible, par des binômes différents de ceux de la recherche primaire.",
+      "explication": "La recherche secondaire se fait si possible avec des binômes différents de ceux qui ont réalisé la recherche primaire, pour un regard neuf.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 47 — § 1. Les temps de recherche",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d29",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Lors d’une recherche de victimes menée en même temps que l’extinction, par où commence-t-on ?",
+      "explication": "La recherche commence à proximité immédiate du foyer, pour s’en écarter et atteindre la sortie du bâtiment.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 47 — § 1. Les temps de recherche",
+      "type": "qcm-unique",
+      "choix": [
+        "Par la sortie du bâtiment, pour remonter vers le foyer",
+        "Par les pièces les plus vastes, puis vers les plus petites",
+        "Par l’étage le plus éloigné du foyer, pour revenir vers lui",
+        "À proximité immédiate du foyer, pour s’en écarter jusqu’à la sortie"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d30",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Dans le résumé « J’ai vu / J’ai fait / Je propose / Je redoute », que recouvre « Je redoute » ?",
+      "explication": "« Je redoute » correspond au point f du compte rendu : l’évolution du sinistre et les conséquences.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 4. Le retour d’engagement",
+      "type": "qcm-unique",
+      "choix": [
+        "Les actions réalisées",
+        "Les accès, le parcours et les niveaux concernés",
+        "Les propositions d’actions à mettre en œuvre",
+        "L’évolution du sinistre et ses conséquences"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d31",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Dans ce même résumé, que recouvre « J’ai vu » ?",
+      "explication": "« J’ai vu » regroupe les points a-b-c : accès actuels et possibles, parcours (longueur, obstacles, particularités), niveaux et pièces impactés.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 4. Le retour d’engagement",
+      "type": "qcm-unique",
+      "choix": [
+        "Les propositions d’actions à mettre en œuvre rapidement",
+        "Les accès, le parcours, les niveaux et pièces concernés",
+        "Les actions réalisées et leurs résultats immédiats",
+        "L’évolution du sinistre et ses conséquences prévisibles"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d32",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "La sortie de la zone d’exclusion (zone rouge) entraîne nécessairement le désengagement du binôme.",
+      "explication": "Ce n’est pas nécessairement le cas : par exemple, un binôme peut sortir de la zone d’exclusion pour prendre en compte du matériel en zone contrôlée sans être désengagé.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 44 — § 5. Le réengagement",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d33",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Laquelle de ces conditions fait partie des conditions minimales d’engagement ?",
+      "explication": "Conditions minimales : pression suffisante, contrôle croisé satisfaisant, enregistrement réalisé, itinéraire de repli facilement identifiable, moyen de communication.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 34 — § 2.1 Les conditions minimales d’engagement",
+      "type": "qcm-unique",
+      "choix": [
+        "Le binôme dispose d’une ligne guide de 100 mètres au minimum",
+        "L’itinéraire de repli est facilement identifiable par le binôme",
+        "Un second binôme est déjà engagé à l’intérieur du volume",
+        "Le COS est présent en personne au point de pénétration"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d34",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Laquelle de ces informations ne fait PAS partie de l’enregistrement d’un binôme ?",
+      "explication": "L’enregistrement comprend l’identification des porteurs (noms) et la pression d’engagement, l’heure d’entrée, et la remise des clés des balises avec les plaquettes d’enregistrement.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 34 — § 2.1.1 L’enregistrement",
+      "type": "qcm-unique",
+      "choix": [
+        "Le groupe sanguin des porteurs",
+        "La pression d’engagement",
+        "L’heure d’entrée (autant que possible)",
+        "La remise des « clés » des balises de détresse"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d35",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Que contrôle-t-on sur la soupape à la demande (SAD) lors du contrôle croisé ?",
+      "explication": "Sur le schéma du contrôle croisé, l’étape « soupape à la demande » correspond à la vérification de l’encliquetage.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé",
+      "type": "qcm-unique",
+      "choix": [
+        "Son poids à vide en grammes",
+        "Son encliquetage correct",
+        "Son numéro de série gravé",
+        "Sa température de fonctionnement"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d36",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Pourquoi règle-t-on le harnais « moins serré » lors de l’engagement ?",
+      "explication": "Avant l’engagement, le harnais est ajusté moins serré afin de conserver une couche d’air dans la tenue.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour réduire la consommation d’air",
+        "Pour retirer l’ARI plus vite en cas de besoin",
+        "Pour conserver une couche d’air",
+        "Pour gagner du temps à l’équipement"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-d37",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "difficile",
+      "enonce": "Où se fait l’ajustement du harnais de l’ARI ?",
+      "explication": "L’ajustement du harnais se fait hors de l’engin. La mise en place de l’ARI dans l’engin n’est possible que si les sièges le permettent, et ne dispense pas de la ceinture de sécurité.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 32 — § 1.1 L’équipement",
+      "type": "qcm-unique",
+      "choix": [
+        "Au point de pénétration uniquement",
+        "Après l’enregistrement",
+        "Hors de l’engin",
+        "Dans l’engin, ceinture bouclée"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h02",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel diamètre est indiqué pour une ligne guide ?",
+      "explication": "La ligne guide mesure 50 à 60 mètres de long pour un diamètre de 6 à 8 millimètres.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 19 — § 1.3.1 La ligne guide",
+      "type": "qcm-unique",
+      "choix": [
+        "2 à 4 millimètres",
+        "10 à 12 millimètres",
+        "14 à 16 millimètres",
+        "6 à 8 millimètres"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h03",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel est le diamètre d’une liaison personnelle, en millimètres ?",
+      "explication": "La liaison personnelle mesure 6 mètres au total pour un diamètre de 4 millimètres (à ne pas confondre avec les 6 à 8 mm de la ligne guide).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.2 La liaison personnelle",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "4",
+        "4 mm",
+        "4mm",
+        "4 millimètres",
+        "4 millimetres"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quelle couleur de bande identifie le filtre anti-gaz de type K (ammoniac et dérivés organiques aminés) ?",
+      "explication": "Type K : bande verte, pour l’ammoniac et les dérivés organiques aminés.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "Vert",
+        "Marron",
+        "Jaune",
+        "Gris"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel type de filtre anti-gaz protège contre le dioxyde de soufre et les autres gaz et vapeurs acides ?",
+      "explication": "Type E : bande jaune, pour le dioxyde de soufre et les autres gaz et vapeurs acides.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "Le type E (bande jaune)",
+        "Le type A (bande marron)",
+        "Le type B (bande grise)",
+        "Le type K (bande verte)"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Contre quels gaz protège un filtre anti-gaz de type B (bande grise) ?",
+      "explication": "Type B : bande grise, pour les gaz et vapeurs inorganiques.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "L’ammoniac et ses dérivés organiques aminés",
+        "Les gaz et vapeurs inorganiques",
+        "Les gaz et vapeurs organiques dont le point d’ébullition dépasse 65 °C",
+        "Les vapeurs de mercure"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel pourcentage d’aérosols un filtre de classe P3 arrête-t-il ?",
+      "explication": "P1 arrête 80 % des aérosols, P2 94 % et P3 99,95 %.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 16 — § 1.2.1 La filtration anti-aérosols",
+      "type": "qcm-unique",
+      "choix": [
+        "99,5 %",
+        "99,95 %",
+        "94 %",
+        "80 %"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Que signifie le marquage « NR » sur un filtre anti-aérosols ?",
+      "explication": "Un marquage indique si le filtre est réutilisable (R) ou non réutilisable (NR) après une seule utilisation en ambiance de travail sur 8 heures.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 16 — § 1.2.1 La filtration anti-aérosols",
+      "type": "qcm-unique",
+      "choix": [
+        "Norme renforcée",
+        "Niveau de rétention",
+        "Nettoyage requis",
+        "Non réutilisable"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "À quel débit de ventilation (en L/min) les tests de saturation des filtres anti-gaz sont-ils réalisés ?",
+      "explication": "Les tests se font à 20 °C, 70 % d’humidité relative et un débit de ventilation de 30 L/min, bien inférieur à la moyenne d’un sapeur-pompier en activité : on ne peut pas les comparer aux conditions opérationnelles.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "30",
+        "30 l/min",
+        "30 L/min",
+        "30 litres par minute",
+        "30 litres/min"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Jusqu’à combien de fois la VLCT l’INRS limite-t-il l’emploi d’un filtre à cartouche (concentration connue) ?",
+      "explication": "L’INRS limite l’emploi de ces filtres à une concentration connue inférieure ou égale à 60 fois la valeur limite à court terme (VLCT) du toxique.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "60",
+        "60 fois",
+        "x60",
+        "60 x",
+        "60 fois la vlct"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h11",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quelle est la masse maximale (en kg) d’un ARI à circuit ouvert prêt à l’emploi selon la norme NF EN 137 ?",
+      "explication": "La norme NF EN 137 limite la masse de l’appareil prêt à l’emploi à 18 kg, en mono comme en multi-bouteilles.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 55 — Annexe B – § 1.1 Les facteurs physiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "18",
+        "18 kg",
+        "18kg"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h12",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quel est, environ, le volume de l’espace mort chez l’adulte, en ml ?",
+      "explication": "L’espace mort (voies respiratoires jusqu’à la jonction bronchioles/alvéoles) est d’environ 150 ml chez l’adulte. Le masque l’augmente artificiellement.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.1 Une augmentation de « l’espace mort »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "150",
+        "150 ml",
+        "environ 150 ml",
+        "150ml"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h13",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Entre quelles valeurs varient les débits de consommation identifiés, du repos au travail très intense ?",
+      "explication": "Les débits varient de 10 l/min au repos à 135 l/min pour un travail très intense. (314 l/min est le débit de pointe au-delà duquel la surpression n’est plus garantie.)",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.2 Une augmentation des résistances respiratoires",
+      "type": "qcm-unique",
+      "choix": [
+        "De 20 à 200 l/min",
+        "De 10 à 135 l/min",
+        "De 10 à 314 l/min",
+        "De 5 à 100 l/min"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h14",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans le tableau des consommations, quelle durée de travail continu maximale correspond à 105 l/min ?",
+      "explication": "À 105 l/min : travail continu de 15 min au maximum, sans pause (sauvetage et lutte contre l’incendie d’intensité élevée, recherche en espace contaminé, port d’une lance…).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 59 — Annexe B – Tableau des consommations",
+      "type": "qcm-unique",
+      "choix": [
+        "15 minutes",
+        "30 minutes",
+        "5 minutes",
+        "2 heures"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h15",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans le tableau des consommations, quelle durée correspond à 135 l/min ?",
+      "explication": "À 135 l/min : travail continu de moins de 5 min, sans pause (intensité maximale, transport de victimes, montée rapide d’escaliers…).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 59 — Annexe B – Tableau des consommations",
+      "type": "qcm-unique",
+      "choix": [
+        "15 minutes maximum",
+        "Moins de 5 minutes",
+        "Environ 1 heure",
+        "Environ 30 minutes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h16",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans la formule de calcul de la capacité (P × V) / (Z × Patm), que représente « V » ?",
+      "explication": "V est le volume en eau de la bouteille. Exemple du guide : 7 litres à 300 bar, soit (300 × 7) / (1,1 × 1) ≈ 1 909 litres.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 61 — Annexe C – Calcul théorique de l’autonomie",
+      "type": "qcm-unique",
+      "choix": [
+        "Le volume du masque",
+        "Le volume en eau de la bouteille",
+        "La vitesse de consommation du porteur",
+        "Le volume d’air disponible en litres"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h17",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans un ARI à circuit fermé alimenté par une réserve d’oxygène comprimé, quelle cartouche absorbe le dioxyde de carbone ?",
+      "explication": "Cet appareil fonctionne avec une réserve d’oxygène comprimé (principalement 200 bar) et une cartouche de chaux sodée, absorbeur de dioxyde de carbone.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 15 — § 1.1.2 L’appareil respiratoire isolant à circuit fermé",
+      "type": "qcm-unique",
+      "choix": [
+        "Une cartouche de chaux sodée",
+        "Un absorbeur à gel de silice",
+        "Un filtre de classe P3",
+        "Une cartouche de charbon actif"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h18",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Que peut regrouper le boîtier ICS (instrument de contrôle et de sécurité) d’un ARI à circuit ouvert ?",
+      "explication": "Le boîtier ICS, dispositif optionnel, comporte un manomètre et un afficheur d’autonomie et peut regrouper les autres dispositifs optionnels.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 13 — § 1.1.1 L’appareil respiratoire isolant à circuit ouvert",
+      "type": "qcm-unique",
+      "choix": [
+        "Un manomètre et une radio",
+        "Un manomètre et un afficheur d’autonomie",
+        "Un détecteur d’immobilité et une lampe",
+        "Un détendeur et un by-pass"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h19",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "À quoi sert le deuxième raccordement moyenne pression « de sortie » d’un ARI ?",
+      "explication": "Le raccordement de sortie alimente une cagoule ou un masque pour le sauvetage ; le raccordement d’entrée alimente le porteur depuis une autre source d’air moyenne pression ; le raccordement combiné fait les deux.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 13 — § 1.1.1 L’appareil respiratoire isolant à circuit ouvert",
+      "type": "qcm-unique",
+      "choix": [
+        "À purger le circuit de l’appareil après chaque utilisation",
+        "À alimenter le porteur depuis une source d’air extérieure",
+        "À brancher une caméra thermique sur l’alimentation de l’ARI",
+        "À alimenter en air une cagoule ou un masque à des fins de sauvetage"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h20",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "De combien de façons l’assistance respiratoire à une victime avec une cagoule d’évacuation peut-elle être assurée ?",
+      "explication": "Trois façons : cagoule sur la 2e sortie moyenne pression de l’ARI d’un membre du binôme, cagoule ou masque d’un lot d’assistance en air respirable, ou cagoule autonome avec cartouche filtrante.",
+      "source": "GTO Engagement Milieux Vicies — Pages PDF 15-16 — § 1.1.3 Les matériels d’assistance respiratoire",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "3",
+        "trois"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h21",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Que vérifie-t-on à propos du sifflet de fin de charge pendant la phase d’attente ?",
+      "explication": "Pendant la phase d’attente, le porteur ouvre la bouteille lentement et complètement, vérifie l’armement du sifflet de fin de charge (sifflement à la mise en pression) et la pression au manomètre.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 32 — § 1.1 L’équipement",
+      "type": "qcm-unique",
+      "choix": [
+        "Son remplacement par la balise de détresse",
+        "Sa tonalité à 55 bars",
+        "Son armement (sifflement à la mise en pression)",
+        "Son raccordement au manomètre électronique"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h22",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Comment vérifie-t-on la liaison entre la SAD et le masque lors du contrôle croisé ?",
+      "explication": "La liaison SAD-masque se vérifie en faisant pivoter la SAD avec une légère traction. Le test d’étanchéité du masque suit les préconisations du fabricant.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé",
+      "type": "qcm-unique",
+      "choix": [
+        "En fermant la bouteille puis en l’ouvrant lentement et complètement",
+        "En purgeant le circuit avec le by-pass pendant dix secondes",
+        "En faisant pivoter la SAD tout en exerçant une légère traction",
+        "En la démontant puis en la remontant devant le chef du binôme"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h23",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Où privilégie-t-on le marquage sur la porte d’une pièce reconnue ?",
+      "explication": "Le marquage est à privilégier en partie basse de la zone d’écriture, de façon à rester visible en cas d’envahissement éventuel des circulations par les fumées.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 51 — § 2.3 Le marquage",
+      "type": "qcm-unique",
+      "choix": [
+        "À hauteur des yeux, pour être lu plus vite par l’ensemble des équipes",
+        "En partie haute, pour être visible de plus loin en cas de fumées légères",
+        "Sur la poignée, pour être repéré au toucher même sans aucune visibilité",
+        "En partie basse, pour rester visible si les fumées envahissent la circulation"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h24",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans l’exemple de marquage du GTO, que signifie un cercle autour de la croix ?",
+      "explication": "Un trait à l’entrée, un second à la sortie (croix), puis un cercle autour de la croix : une seconde reconnaissance a été faite dans ce local.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 51 — § 2.3 Le marquage",
+      "type": "qcm-unique",
+      "choix": [
+        "Que la porte a été forcée puis refermée après reconnaissance",
+        "Que le local présente un danger particulier à signaler aux équipes",
+        "Qu’une victime a été découverte dans le local et mise en sécurité",
+        "Qu’une seconde reconnaissance a été effectuée dans le local"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h25",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Pourquoi le chef d’agrès est-il informé du sens de reconnaissance (main gauche ou main droite) choisi ?",
+      "explication": "Selon la note du guide, le chef d’agrès informé du sens choisi pourra localiser le binôme en cas de problème.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 50 — § 2.2 La progression (note 23)",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour choisir le matériel d’éclairage adapté",
+        "Pour réduire la consommation d’air du binôme",
+        "Pour déterminer la durée de récupération du binôme",
+        "Pour pouvoir localiser le binôme en cas de problème"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h26",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Le principe « 3T » combine…",
+      "explication": "Le choix des techniques repose sur l’idée de manœuvre du COS selon le principe 3T : tactique, technique, outil (Tool en anglais).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 9 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Une tactique, une technologie et un test",
+        "Une tactique, un tour et un tuyau",
+        "Un temps, un trajet et un tuyau",
+        "Une tactique, une technique et un outil"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h27",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Les photographies et schémas des documents de doctrine imposent aux SIS les matériels qui y sont représentés.",
+      "explication": "Ils n’ont pas vocation à imposer ou recommander aux SIS les matériels et équipements représentés.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 10 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h28",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Les appareils de protection respiratoire sont des EPI de quelle catégorie ?",
+      "explication": "Ce sont des EPI de catégorie III : ils protègent contre des risques pouvant entraîner des lésions irréversibles ou mortelles.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 12 — § 1. Les matériels",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "3",
+        "iii",
+        "III",
+        "catégorie 3",
+        "catégorie iii",
+        "categorie 3",
+        "categorie iii",
+        "catégorie III"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h29",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Que préconise-t-on pendant le gonflage des bouteilles d’air ?",
+      "explication": "Une analyse de l’air pendant le gonflage est préconisée ; un dispositif de surveillance couplé au compresseur, qui interdit la distribution d’un air non conforme, est souvent installé.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 29 — § 4.1.2 Le reconditionnement du matériel",
+      "type": "qcm-unique",
+      "choix": [
+        "Un contrôle de la température ambiante uniquement",
+        "Une analyse de l’air",
+        "Le débranchement du dispositif de surveillance",
+        "Un test de pression à 450 bar"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h30",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "La robinetterie des bouteilles d’air comprimé est particulièrement sensible aux chocs.",
+      "explication": "En intervention comme au CIS, la manipulation des bouteilles exige la plus grande vigilance, la robinetterie étant particulièrement sensible aux chocs.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 29 — § 4.1.2 Le reconditionnement du matériel",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h31",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "En méthode latérale « en mode associé », comment les deux porteurs sont-ils reliés ?",
+      "explication": "En mode associé, les deux porteurs sont reliés par la liaison courte du chef ; celle de l’équipier est liée à la ligne guide et déployée jusqu’à 6 m. Le binôme s’éloigne de la ligne guide mais reste en contact.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 39 — § 3.3 Les engagements sur ligne de vie « méthode latérale »",
+      "type": "qcm-unique",
+      "choix": [
+        "Via la liaison personnelle longue du chef",
+        "Ils ne sont pas reliés entre eux",
+        "Via la liaison personnelle courte de l’équipier",
+        "Via la liaison personnelle courte du chef"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h32",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "En méthode latérale « en mode dissocié », à quoi l’équipier est-il relié par sa liaison courte ?",
+      "explication": "En mode dissocié, l’équipier est relié à la ligne guide par sa liaison courte ; la liaison du chef est reliée à l’équipier et atteint 6 m. Le chef a plus d’amplitude mais s’éloigne physiquement de l’équipier.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 40 — § 3.3 Les engagements sur ligne de vie « méthode latérale »",
+      "type": "qcm-unique",
+      "choix": [
+        "À la balise du contrôleur",
+        "À la liaison longue du chef",
+        "Au tuyau d’attaque",
+        "À la ligne guide"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h33",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "En méthode latérale, les deux liaisons personnelles peuvent être déployées en version longue en même temps.",
+      "explication": "Quel que soit le mode (associé ou dissocié), les deux liaisons personnelles ne sont pas déployées en version longue en même temps.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 40 — § 3.3 Les engagements sur ligne de vie « méthode latérale »",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h34",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Quelle technique complète la méthode circulaire dans un espace comportant des obstacles ?",
+      "explication": "Dans un espace avec obstacles (angle mort d’un entrepôt, parking souterrain…), la méthode circulaire est complétée par la méthode latérale en mode associé.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 41 — § 3.4 Les engagements sur ligne de vie « méthode circulaire »",
+      "type": "qcm-unique",
+      "choix": [
+        "L’engagement à vue",
+        "La méthode latérale en mode dissocié",
+        "La méthode AIDES",
+        "La méthode latérale en mode associé"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h35",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "En cas de présence avérée d’une victime dans une pièce, les deux liaisons personnelles peuvent exceptionnellement être déployées en totalité.",
+      "explication": "C’est possible à titre exceptionnel, mais cela augmente le risque de zones non explorées (zones d’ombre).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.4 Les engagements sur ligne de vie « méthode circulaire »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h36",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Avec la méthode AIDES, le sapeur-pompier chargé de l’exploration ressort du bâtiment entre chaque exploration.",
+      "explication": "Dans AIDES, l’explorateur ressort entre chaque pièce ; l’autre reste à l’extérieur, dans l’encadrement de l’ouvrant, et le guide avec la caméra thermique.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.5 La méthode AIDES",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h37",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Pour quel type de pièce la méthode AIDES est-elle réservée ?",
+      "explication": "AIDES est réservée aux pièces de surface modérée (chambres à coucher n’ayant normalement qu’une porte intérieure). Le foyer ne doit pas se trouver dans le local.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 43 — § 3.5 La méthode AIDES",
+      "type": "qcm-unique",
+      "choix": [
+        "Les pièces de surface modérée, comme les chambres à coucher à une porte intérieure",
+        "Les couloirs de distribution comportant plusieurs portes intérieures",
+        "Les grands volumes de type entrepôt ou parking souterrain, avec obstacles",
+        "Les pièces où se situe le foyer, pour l’attaquer depuis l’extérieur"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-h38",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "hardcore",
+      "enonce": "Dans la méthode AIDES, comment le second sapeur-pompier guide-t-il l’explorateur ?",
+      "explication": "Le sapeur-pompier resté à l’extérieur, dans l’encadrement de l’ouvrant, guide son équipier au moyen de la caméra thermique.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 42 — § 3.5 La méthode AIDES",
+      "type": "qcm-unique",
+      "choix": [
+        "Avec un faisceau lumineux puissant dirigé depuis l’extérieur",
+        "Avec la caméra thermique, depuis l’encadrement de l’ouvrant",
+        "Avec la radio, depuis le point de pénétration du bâtiment",
+        "Avec la ligne guide tendue entre les deux sapeurs-pompiers"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c01",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "En quelle année ce guide a-t-il été réalisé pour la première fois ?",
+      "explication": "Le guide a été réalisé en 2019, puis actualisé en septembre 2023 (2e édition, février 2024).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 4 — Page des crédits",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "2019"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c02",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Sous la direction de qui l’actualisation de septembre 2023 a-t-elle été menée ?",
+      "explication": "L’actualisation de septembre 2023 a été menée sous la direction de Djamel Ferrand, de la DGSCGC.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 4 — Page des crédits",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "djamel ferrand",
+        "ferrand",
+        "djamel"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c03",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel est le nom du directeur général de la sécurité civile et de la gestion des crises qui signe la préface ?",
+      "explication": "La préface est signée par le directeur général de la sécurité civile et de la gestion des crises, Julien Marion.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 5 — Préface",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "julien marion",
+        "marion"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c04",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel point du chapitre III a été supprimé en version 2, suite à la création du GTO « Sauvegarde opérationnelle » ?",
+      "explication": "Le tableau des modifications indique, pour septembre 2023 (version 2), la suppression du point 7 du chapitre III suite à la création du GTO « Sauvegarde opérationnelle ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 67 — Principales modifications du guide",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "7",
+        "point 7",
+        "le point 7",
+        "le 7"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c05",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Un GTO a vocation à servir de document pédagogique.",
+      "explication": "Le guide précise qu’un GTO n’a pas vocation à servir de document pédagogique, ni à détailler des situations opérationnelles et leur stratégie de lutte.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 9 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c06",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Que n’a PAS vocation à faire un GTO ?",
+      "explication": "Un GTO met à disposition des SIS des méthodes et techniques utiles au COS, exploitables par tous. Il n’a pas vocation à proposer un dispositif opérationnel type.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 9 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Mettre à disposition des SIS des méthodes et techniques opérationnelles",
+        "Proposer un dispositif opérationnel type pour gérer les interventions",
+        "Rester exploitable par tous les services d’incendie et de secours",
+        "Aider le COS à atteindre ses objectifs selon les environnements rencontrés"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c07",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Sur le schéma du principe « 3T », quels sont les deux axes ?",
+      "explication": "Le schéma place l’observation en abscisse et l’analyse en ordonnée, avec une flèche « Décision » en diagonale ; tactique, technique et outils s’y répartissent.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 9 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Tactique (horizontal) et Technique (vertical)",
+        "Décision (horizontal) et Action (vertical)",
+        "Temps (horizontal) et Risque (vertical)",
+        "Observation (horizontal) et Analyse (vertical)"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c08",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Un SIS qui n’a pas acquis d’échelles à coulisse 3 plans doit tout de même intégrer ce matériel dans ses documents et enseigner sa mise en œuvre.",
+      "explication": "L’exemple du guide dit l’inverse : un SIS qui a choisi de ne pas acquérir ce matériel n’a pas à l’intégrer dans ses documents ni à enseigner sa mise en œuvre.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 10 — Note 1",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c09",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel document le GTO cite-t-il pour en savoir plus sur la doctrine à l’usage des services d’incendie et de secours ?",
+      "explication": "Le guide renvoie au vadémécum « Doctrine à l’usage des services d’incendie et de secours ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 10 — Comment utiliser un guide de techniques opérationnelles ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "vadémécum",
+        "vademecum",
+        "le vadémécum",
+        "le vademecum"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c10",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Les guides de doctrine sont diffusés sous forme papier.",
+      "explication": "La quatrième de couverture précise que ces guides ne sont pas diffusés sous forme papier ; les documents réactualisés sont consultables sur le site du ministère.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 68 — Quatrième de couverture",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c11",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Dans quelle norme sont définis les temps minimums de claquage des filtres anti-gaz ?",
+      "explication": "Les temps minimums de claquage sont définis par la norme NF EN 14387 + A1. (NF EN 137 et NF EN 145 concernent la masse des ARI ; 2016/425 est un règlement sur les EPI.)",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz (note 7)",
+      "type": "qcm-unique",
+      "choix": [
+        "La norme NF EN 137",
+        "La norme NF EN 14387 + A1",
+        "La norme NF EN 145",
+        "Le règlement 2016/425"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c12",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Dans le tableau d’exemple pour une cartouche « à spectre large », quel est le temps minimal de claquage (en minutes) d’un filtre A2 avec le cyclohexane ?",
+      "explication": "Filtre A2, cyclohexane, 5 000 ppm : temps minimal de claquage de 35 minutes (20 °C, 70 % d’humidité, 30 l/min).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "35",
+        "35 min",
+        "35 minutes"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c13",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Dans ce tableau, quel temps minimal de claquage est donné pour un filtre B2 face au sulfure d’hydrogène ?",
+      "explication": "Filtre B2 : chlore 20 min, sulfure d’hydrogène 40 min, cyanure d’hydrogène 25 min (5 000 ppm).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "40 minutes",
+        "35 minutes",
+        "25 minutes",
+        "20 minutes"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c14",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Dans ce tableau, quel temps minimal de claquage est donné pour un filtre E2 face au dioxyde de soufre ?",
+      "explication": "Filtre E2, dioxyde de soufre, 5 000 ppm : 20 minutes. (K2 face à l’ammoniac : 40 minutes.)",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "20 minutes",
+        "25 minutes",
+        "40 minutes",
+        "35 minutes"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c15",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quelle concentration de gaz d’essai (en ppm) est utilisée dans le tableau d’exemple des temps de claquage ?",
+      "explication": "Tous les gaz d’essai du tableau sont à 5 000 ppm.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "5000",
+        "5 000",
+        "5000 ppm",
+        "5 000 ppm"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c16",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Dans l’exemple du chlore (VLCT de 0,5 ppm), quelle concentration maximale permet d’utiliser un filtre à cartouche ?",
+      "explication": "Avec une limite de 60 fois la VLCT et une VLCT du chlore de 0,5 ppm, la concentration maximale est de 30 ppm.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 18 — § 1.2.2 La filtration anti-gaz (note 8)",
+      "type": "qcm-unique",
+      "choix": [
+        "30 ppm",
+        "5 ppm",
+        "20 ppm",
+        "60 ppm"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c17",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quelle humidité relative (en %) est utilisée pour les tests de saturation des filtres anti-gaz ?",
+      "explication": "Tests réalisés à 20 °C, 70 % d’humidité relative, avec un débit de ventilation de 30 L/min et une concentration connue du gaz d’essai.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "70",
+        "70 %",
+        "70%",
+        "70 pour cent"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c18",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quelle bande de couleur identifie un filtre contre les vapeurs de mercure (HgP3) ?",
+      "explication": "HgP3 : rouge et blanc (vapeurs de mercure). NOP3 : bleu et blanc (oxydes d’azote).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "Gris",
+        "Bleu et blanc",
+        "Violet",
+        "Rouge et blanc"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c19",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel filtre protège contre l’oxyde et le dioxyde d’azote ?",
+      "explication": "NOP3 : bande bleue et blanche, pour l’oxyde et le dioxyde d’azote.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "L’AX (marron)",
+        "Le NOP3 (bleu et blanc)",
+        "Le HgP3 (rouge et blanc)",
+        "Le SX (violet)"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c20",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quelle différence le GTO fait-il entre les filtres A et AX ?",
+      "explication": "Les deux ont une bande marron : A pour les gaz et vapeurs organiques dont le point d’ébullition est supérieur à 65 °C, AX pour ceux dont il est inférieur à 65 °C.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "La couleur de la bande : marron pour le type A, violet pour le type AX",
+        "La classe d’aérosols arrêtée : P2 pour le type A, P3 pour le type AX",
+        "Le point d’ébullition des composés : supérieur à 65 °C pour A, inférieur à 65 °C pour AX",
+        "Le gaz d’essai du tableau : cyclohexane pour le type A, chlore pour le type AX"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c21",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Que désigne le type de filtre SX (bande violette) ?",
+      "explication": "Type SX : bande violette, composés spécifiques désignés par le fabricant.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz",
+      "type": "qcm-unique",
+      "choix": [
+        "Les vapeurs de mercure et de ses composés",
+        "Les oxydes d’azote et leurs dérivés",
+        "Des composés spécifiques désignés par le fabricant",
+        "Les gaz et vapeurs inorganiques et acides"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c22",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel autre nom, en trois mots, le GTO donne-t-il au temps de saturation d’un filtre, en plus du temps de claquage ?",
+      "explication": "Le temps de saturation est aussi appelé temps de claquage ou temps de percée ; la courbe de la page 18 illustre ce « temps de percée ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 17 — § 1.2.2 La filtration anti-gaz (note 6)",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "temps de percée",
+        "temps de percee",
+        "le temps de percée"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c23",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel pourcentage d’aérosols arrête un filtre de classe P2 ?",
+      "explication": "P1 : 80 %, P2 : 94 %, P3 : 99,95 %.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 16 — § 1.2.1 La filtration anti-aérosols",
+      "type": "qcm-unique",
+      "choix": [
+        "94 %",
+        "99 %",
+        "99,95 %",
+        "80 %"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c24",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Les marquages R / NR des filtres anti-aérosols s’apprécient sur une période de travail de combien d’heures ?",
+      "explication": "Le marquage indique la réutilisation possible après une seule utilisation en ambiance de travail sur une période de 8 heures.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 16 — § 1.2.1 La filtration anti-aérosols",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "8",
+        "8 h",
+        "8h",
+        "8 heures"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c25",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quelle est la masse maximale (en kg) d’un ARI à circuit fermé selon la norme NF EN 145 ?",
+      "explication": "NF EN 145 : 16 kg pour les ARI à circuit fermé, contre 18 kg (NF EN 137) pour le circuit ouvert. Cette différence prend en compte leur autonomie plus longue.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 55 — Annexe B – § 1.1 Les facteurs physiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "16",
+        "16 kg",
+        "16kg"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c26",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "À partir de quel débit de pointe (en l/min) la surpression dans le masque n’est-elle plus garantie ?",
+      "explication": "La surpression n’est pas garantie au-delà de 314 l/min de débit de pointe ; elle ne peut donc pas être un argument de sécurité dans toutes les configurations.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.2",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "314",
+        "314 l/min",
+        "314 l/mn",
+        "314 litres par minute"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c27",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel dispositif réduit l’effet de ré-inspiration du CO₂ expiré ?",
+      "explication": "Pour limiter la ré-inspiration d’une partie du CO₂ expiré, la pièce faciale est équipée d’un ½ masque.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.1 Une augmentation de « l’espace mort »",
+      "type": "qcm-unique",
+      "choix": [
+        "Un filtre P3 intégré",
+        "Une soupape d’expiration supplémentaire",
+        "Un ½ masque dans la pièce faciale",
+        "Un flexible haute pression plus court"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c28",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Comment nomme-t-on le phénomène par lequel une partie du CO₂ expiré dans le masque est à nouveau inhalée ?",
+      "explication": "Plus l’espace mort du masque est grand, plus la concentration en CO₂ de l’air inspiré augmente : c’est la « ré-inspiration ».",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.1",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "réinspiration",
+        "ré-inspiration",
+        "ré inspiration",
+        "reinspiration",
+        "re-inspiration",
+        "re inspiration"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c29",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Le port d’un appareil de protection respiratoire facilite légèrement le travail expiratoire mais rend le travail inspiratoire plus difficile.",
+      "explication": "C’est l’inverse : il facilite légèrement le travail inspiratoire (air sous pression) mais rend plus difficile le travail expiratoire, ce qui peut être une contre-indication pour certaines pathologies pulmonaires.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 56 — Annexe B – § 1.2.2",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c30",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Laquelle de ces conséquences d’une fréquence cardiaque augmentée sous ARI est citée dans le guide ?",
+      "explication": "Outre un épuisement plus rapide, l’augmentation de la fréquence cardiaque entraîne déshydratation et hypoglycémie.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 57 — Annexe B – § 1.2.3 Une augmentation de la fréquence cardiaque",
+      "type": "qcm-unique",
+      "choix": [
+        "L’hypoglycémie",
+        "L’hyperglycémie",
+        "L’hypothermie",
+        "L’hypertension intracrânienne"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c31",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "L’acuité auditive du porteur d’un appareil de protection respiratoire est toujours perturbée et réduite.",
+      "explication": "Les bruits respiratoires, les bruits de l’environnement, le casque et la cagoule perturbent et réduisent toujours l’acuité auditive du porteur.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 58 — Annexe B – § 2. Les contraintes attribuables à l’équipement",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c32",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel débit de consommation correspond à un travail manuel léger en position assise ?",
+      "explication": "10 l/min correspond au repos ; 20 l/min à un travail léger (position assise, travail manuel léger, marche occasionnelle jusqu’à 2,5 km/h).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 59 — Annexe B – Tableau des consommations",
+      "type": "qcm-unique",
+      "choix": [
+        "10 l/min",
+        "20 l/min",
+        "35 l/min",
+        "50 l/min"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c33",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel débit de consommation correspond à une marche à une vitesse de 5,5 à 7 km/h ?",
+      "explication": "35 l/min : marche de 2,5 à 5,5 km/h ; 50 l/min : marche de 5,5 à 7 km/h ; 65 l/min : marche à plus de 7 km/h.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 59 — Annexe B – Tableau des consommations",
+      "type": "qcm-unique",
+      "choix": [
+        "35 l/min",
+        "50 l/min",
+        "65 l/min",
+        "85 l/min"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c34",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Les parcours d’accoutumance au port de l’ARI nécessitent une infrastructure particulière.",
+      "explication": "Ils ne nécessitent pas d’infrastructure particulière : ils utilisent les agrès de l’engin-pompe du centre de secours ou équivalent.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 63 — Annexe D – Parcours d’accoutumance et d’entraînement",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c35",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Parmi les éléments de préparation physique, le GTO cite une bonne nuit de sommeil avant de prendre la garde ou durant une période d’astreinte.",
+      "explication": "La préparation physique inclut un entraînement régulier, des exercices cardio-respiratoires, du renforcement musculaire et une bonne nuit de sommeil avant la garde ou l’astreinte.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 63 — Annexe D – Parcours d’accoutumance et d’entraînement",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c36",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Sur l’illustration de la liaison personnelle, quelle est la longueur de la partie qui s’ajoute à la version courte de 1,25 m pour atteindre 6 m ?",
+      "explication": "L’illustration montre 1,25 m (version courte) + 4,75 m = 6 m au total.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 20 — § 1.3.2 La liaison personnelle",
+      "type": "qcm-unique",
+      "choix": [
+        "5,25 m",
+        "5,75 m",
+        "4,75 m",
+        "3,75 m"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c37",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Laquelle de ces colonnes figure sur le modèle de tableau de gestion des personnels du GTO ?",
+      "explication": "Le modèle comporte notamment : radio, point d’accès, contrôleur, chef de secteur, engin, pression d’entrée, heure d’entrée, heure prévue et heure réelle de sortie, missions et sécurité.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 22 — § 1.4.3 Le tableau de gestion des personnels",
+      "type": "qcm-unique",
+      "choix": [
+        "Date de naissance du porteur",
+        "Marque de l’ARI",
+        "Heure prévue de sortie",
+        "Grade du porteur"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c38",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Pourquoi le GTO préfère-t-il « tableau de gestion des personnels » à « tableau de gestion des reconnaissances » ?",
+      "explication": "Selon la note du guide, l’outil peut être utilisé dans d’autres configurations : mise en place d’un sas, d’une zone de soutien de l’intervenant, etc.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 22 — § 1.4.3 (note 9)",
+      "type": "qcm-unique",
+      "choix": [
+        "Parce qu’il ne s’emploie plus que pour les engagements de longue durée en milieu clos",
+        "Parce que les reconnaissances ne sont plus enregistrées depuis la 2e édition du guide",
+        "Parce que l’outil peut servir dans d’autres configurations (sas, zone de soutien…)",
+        "Parce qu’il ne concerne plus que les sapeurs-pompiers professionnels"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c39",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Selon le GTO, l’exploration de longue durée relève des formations de spécialité au sens de l’arrêté du 22 août 2019.",
+      "explication": "Une note précise que l’exploration de longue durée ne relève pas des formations de spécialité au sens de l’article 3 de l’arrêté du 22/08/2019.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 27 — § 3. Les engagements de longue durée (note 11)",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c40",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel numéro de règlement européen est cité en note pour définir la catégorie III des EPI ?",
+      "explication": "La note renvoie au règlement 2016/425 et à l’arrêté du 19 mars 1993 : la catégorie III regroupe les risques aux conséquences très graves (mort, dommages irréversibles).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 12 — § 1. Les matériels (note 2)",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "2016/425",
+        "règlement 2016/425",
+        "reglement 2016/425",
+        "ue 2016/425"
+      ]
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c41",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Un espace d’attente sécurisé (EAS) peut être aménagé dans un local à risques particuliers.",
+      "explication": "Les EAS peuvent être aménagés dans tous les espaces accessibles au public ou au personnel, à l’exception des locaux à risques particuliers.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 48 — § 1. Les temps de recherche (EAS)",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c42",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel moyen le GTO cite-t-il pour que le contrôleur donne un signal d’urgence ?",
+      "explication": "Le contrôleur prend les mesures d’urgence nécessaires (signal par corne de brume, sifflet…) et rend compte à son supérieur hiérarchique.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 24 — § 2.2 Le contrôleur",
+      "type": "qcm-unique",
+      "choix": [
+        "La corne de brume",
+        "La sirène de l’engin",
+        "Le gyrophare",
+        "Le haut-parleur de l’engin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c43",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "L’armement de la balise de détresse peut se faire dès la descente de l’engin.",
+      "explication": "Une note du guide précise que l’armement de la balise (ou la vérification de son armement si le système est automatique) peut se faire dès la descente de l’engin.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 33 — § 1.2 Le contrôle croisé (note 17)",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c44",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Lors d’une intervention, la zone de remplissage des bouteilles d’air doit idéalement être située à proximité de la zone de soutien opérationnel.",
+      "explication": "Une note du guide précise que, lors des interventions, la zone de remplissage des bouteilles est idéalement placée près de la zone de soutien opérationnel.",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 29 — § 4.1.2 Le reconditionnement du matériel (note 14)",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-engagement-milieux-vicies-c45",
+      "document": "gto-engagement-milieux-vicies",
+      "niveau": "cauchemar",
+      "enonce": "Quel auteur a écrit l’ouvrage « Travailler en sécurité sous ARI » cité en bibliographie ?",
+      "explication": "L’annexe E cite « Travailler en sécurité sous ARI » de Thierry Guilbert (éditions Carlo Zaglia, 2018, 104 pages).",
+      "source": "GTO Engagement Milieux Vicies — Page PDF 65 — Annexe E – Références bibliographiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "thierry guilbert",
+        "guilbert"
+      ]
     }
   ]
 }
