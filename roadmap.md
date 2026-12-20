@@ -35,3 +35,8 @@
 - [x] Niveau Cauchemar et choix des chapitres dans le quiz (code).
 - [x] Nouvelles questions GOSSUAP difficile / hardcore / cauchemar intégrées par chapitre ; chaque citation retrouvée automatiquement dans la page indiquée.
 - [ ] Relecture humaine/éditoriale de ces questions (ambiguïtés, distracteurs) : interrompue faute de crédits.
+
+## Révision du 20 décembre 2026
+- [x] Marque « Révisions SP » et flamme appliquées à l'en-tête, à l'onglet et aux icônes d'écran d'accueil, sans mode hors ligne ajouté.
+- [x] Vrai/Faux, Plaques danger, Tri secouriste et Raccord mystère : 30 s initiales ; Bilan SSUAP : 45 s ; +3 s par bonne réponse.
+- [x] Établissement express : 3 manches de 45 s, −5 s par erreur ; règles et pénalités vérifiées sur écran mobile.

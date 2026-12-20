@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, Droplets, GitFork, Timer, Truck, Waves, Wrench } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { orderRoundScore } from "@/lib/games/scoring";
+import { ORDER_ERROR_PENALTY_SECONDS, ORDER_ROUND_SECONDS, orderDeadlineAfterError, orderRoundScore } from "@/lib/games/scoring";
 import { GameEnd, GameStart, type ReviewItem } from "./GameEnd";
 
 export type Family = "sources" | "tuyaux" | "distribution" | "projection" | "accessoires";
@@ -26,25 +26,39 @@ export function OrderGame({ game, rules, makeRounds }: { game: string; rules: st
   const [errors, setErrors] = useState(0);
   const [totalErr, setTotalErr] = useState(0);
   const [score, setScore] = useState(0);
-  const [elapsed, setElapsed] = useState(0);
+  const [left, setLeft] = useState(ORDER_ROUND_SECONDS);
   const [shake, setShake] = useState(false);
   const [review, setReview] = useState<ReviewItem[]>([]);
   const [drag, setDrag] = useState<{ id: string; label: string; x: number; y: number; moved: boolean } | null>(null);
   const t0 = useRef(0);
+  const endAt = useRef(0);
   const round = rounds[ri];
 
   useEffect(() => {
     if (phase !== "play") return;
-    const id = setInterval(() => setElapsed((performance.now() - t0.current) / 1000), 100);
+    const id = setInterval(() => {
+      const now = performance.now();
+      const remaining = Math.max(0, (endAt.current - now) / 1000);
+      setLeft(remaining);
+      if (remaining <= 0) setPhase("end");
+    }, 100);
     return () => clearInterval(id);
   }, [phase, ri]);
 
   const start = () => {
     const r = makeRounds(); setRounds(r); setRi(0); setPlaced([]); setAccessories([]); setErrors(0); setTotalErr(0); setScore(0); setReview([]);
-    t0.current = performance.now(); setElapsed(0); setPhase("play");
+    const now = performance.now();
+    t0.current = now; endAt.current = now + ORDER_ROUND_SECONDS * 1000;
+    setLeft(ORDER_ROUND_SECONDS); setPhase("play");
   };
   const label = (id: string) => round?.palette.find((p) => p.id === id)?.label ?? id;
-  const wrong = () => { setErrors((e) => e + 1); setTotalErr((e) => e + 1); setShake(true); setTimeout(() => setShake(false), 300); };
+  const wrong = () => {
+    endAt.current = orderDeadlineAfterError(endAt.current);
+    const remaining = Math.max(0, (endAt.current - performance.now()) / 1000);
+    setLeft(remaining);
+    if (remaining <= 0) setPhase("end");
+    setErrors((e) => e + 1); setTotalErr((e) => e + 1); setShake(true); setTimeout(() => setShake(false), 300);
+  };
   const complete = () => {
     if (!round) return;
     const secs = (performance.now() - t0.current) / 1000;
@@ -58,7 +72,9 @@ export function OrderGame({ game, rules, makeRounds }: { game: string; rules: st
       explanation: round.source,
     }]);
     if (ri + 1 >= rounds.length) { setPhase("end"); return; }
-    setRi(ri + 1); setPlaced([]); setAccessories([]); setErrors(0); t0.current = performance.now(); setElapsed(0);
+    const now = performance.now();
+    setRi(ri + 1); setPlaced([]); setAccessories([]); setErrors(0);
+    t0.current = now; endAt.current = now + ORDER_ROUND_SECONDS * 1000; setLeft(ORDER_ROUND_SECONDS);
   };
   const add = (id: string) => {
     if (!round) return;
@@ -103,9 +119,10 @@ export function OrderGame({ game, rules, makeRounds }: { game: string; rules: st
     <div className="space-y-3 select-none">
       <div className="grid grid-cols-3 gap-2 text-center text-sm font-bold">
         <span className="rounded-lg border bg-card py-2">Manche {ri + 1}/{rounds.length}</span>
-        <span className="flex items-center justify-center gap-1 rounded-lg border bg-card py-2 tabular-nums"><Timer className="h-4 w-4" aria-hidden />{elapsed.toFixed(1)} s</span>
+        <span className="flex items-center justify-center gap-1 rounded-lg border bg-card py-2 tabular-nums"><Timer className="h-4 w-4" aria-hidden />{Math.ceil(left)} s</span>
         <span className="rounded-lg border bg-card py-2 tabular-nums">{score} pts</span>
       </div>
+      {totalErr > 0 && <p role="status" className="text-center text-sm font-semibold text-destructive">{totalErr} erreur{totalErr > 1 ? "s" : ""} · −{ORDER_ERROR_PENALTY_SECONDS} s chacune</p>}
       <div className="text-center">
         <p className="text-lg font-extrabold">{round.titre}</p>
         <p className="mt-1 text-sm text-muted-foreground">{round.description}</p>

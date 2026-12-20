@@ -3,7 +3,7 @@ import type { QuickGameId } from "./content";
 export interface GameInfo { id: QuickGameId; titre: string; description: string }
 
 export const QUICK_GAMES: readonly GameInfo[] = [
-  { id: "vrai-faux", titre: "Vrai / Faux 60 s", description: "Affirmations tirées des consignes, bonus de série." },
+  { id: "vrai-faux", titre: "Vrai / Faux", description: "Affirmations tirées des consignes, bonus de série et de temps." },
   { id: "bilan-suap", titre: "Bilan SSUAP", description: "Classez chaque action dans le bilan correspondant, contre la montre." },
   { id: "plaques-danger", titre: "Plaques danger", description: "Associez codes ONU et pictogrammes à leurs risques." },
   { id: "etablissement-express", titre: "Établissement express", description: "Construisez une LDT ou une LDV en glissant les pièces." },

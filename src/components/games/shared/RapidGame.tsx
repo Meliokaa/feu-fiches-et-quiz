@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Flame, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { rafalePoints } from "@/lib/games/scoring";
+import { RAPID_CORRECT_BONUS_SECONDS, rafalePoints, rapidDeadlineAfterAnswer } from "@/lib/games/scoring";
 import { GameEnd, GameStart, type ReviewItem } from "./GameEnd";
 
 export interface RapidRound { prompt: ReactNode; options: string[]; answer: number; explication?: string; dragLabel?: string }
@@ -36,6 +36,7 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
   const pick = (i: number) => {
     if (!round || phase !== "play") return;
     const ok = i === round.answer;
+    endAt.current = rapidDeadlineAfterAnswer(endAt.current, ok);
     const pts = rafalePoints(ok, streak);
     const given = round.options[i] ?? "";
     const expected = round.options[round.answer] ?? "";
@@ -43,11 +44,11 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
     setStreak(ok ? streak + 1 : 0);
     setStats((s) => ({ ok: s.ok + (ok ? 1 : 0), ko: s.ko + (ok ? 0 : 1), best: Math.max(s.best, ok ? streak + 1 : 0) }));
     setReview((items) => [...items, { question: round.prompt, given, expected, correct: ok, explanation: round.explication ?? "" }]);
-    setFlash({ ok, text: ok ? `+${pts}` : `Réponse : ${expected}${round.explication ? ` — ${round.explication}` : ""}` });
+    setFlash({ ok, text: ok ? `+${pts} pts · +${RAPID_CORRECT_BONUS_SECONDS} s` : `Réponse : ${expected}${round.explication ? ` — ${round.explication}` : ""}` });
     setRound(nextRound());
   };
 
-  if (phase === "start") return <GameStart game={game} rules={rules} onStart={start} />;
+  if (phase === "start") return <GameStart game={game} rules={`${duree} secondes au départ. Chaque bonne réponse ajoute ${RAPID_CORRECT_BONUS_SECONDS} secondes. ${rules}`} onStart={start} />;
   if (phase === "end")
     return <GameEnd game={game} score={score} onReplay={start} review={review} details={[["Bonnes réponses", String(stats.ok)], ["Erreurs", String(stats.ko)], ["Meilleure série", String(stats.best)]]} />;
   return (
@@ -57,7 +58,7 @@ export function RapidGame({ game, duree, rules, nextRound, columns = 2 }: { game
         <span className="rounded-lg border bg-card py-2 tabular-nums" aria-label="Score">{score} pts</span>
         <span className="flex items-center justify-center gap-1 rounded-lg border bg-card py-2 tabular-nums" aria-label="Série"><Flame className="h-4 w-4 text-primary" aria-hidden />×{streak}</span>
       </div>
-      <div className="h-1.5 overflow-hidden rounded bg-muted"><div className="h-full bg-primary transition-[width]" style={{ width: `${(left / duree) * 100}%` }} /></div>
+      <div className="h-1.5 overflow-hidden rounded bg-muted"><div className="h-full bg-primary transition-[width]" style={{ width: `${Math.min(100, (left / duree) * 100)}%` }} /></div>
       <div className="min-h-40 rounded-lg border bg-card p-5 text-center text-lg font-bold" draggable={!!round?.dragLabel} onDragStart={(e) => { if (round?.dragLabel) e.dataTransfer.setData("text/plain", round.dragLabel); }}>{round?.prompt}</div>
       <div className={`grid gap-2 ${columns === 2 ? "grid-cols-2" : "grid-cols-1"}`}>
         {round?.options.map((o, i) => (

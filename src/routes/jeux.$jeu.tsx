@@ -13,7 +13,7 @@ export const Route = createFileRoute("/jeux/$jeu")({
     return g;
   },
   head: ({ loaderData }) => {
-    const t = loaderData ? `${loaderData.titre} – Révision SP` : "Mini-jeu – Révision SP";
+    const t = loaderData ? `${loaderData.titre} – Révisions SP` : "Mini-jeu – Révisions SP";
     const d = loaderData?.description ?? "Mini-jeu de révision pour sapeurs-pompiers.";
     return { meta: [{ title: t }, { name: "description", content: d }, { property: "og:title", content: t }, { property: "og:description", content: d }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
   },

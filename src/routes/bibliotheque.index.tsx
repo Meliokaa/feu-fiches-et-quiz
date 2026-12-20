@@ -18,9 +18,9 @@ export const Route = createFileRoute("/bibliotheque/")({
   loader: ({ context }) => context.queryClient.ensureQueryData(libraryQuery),
   head: () => ({
     meta: [
-      { title: "Bibliothèque – Révision SP" },
+      { title: "Bibliothèque – Révisions SP" },
       { name: "description", content: "Doctrines nationales, départementales, consignes opérationnelles et secourisme." },
-      { property: "og:title", content: "Bibliothèque – Révision SP" },
+      { property: "og:title", content: "Bibliothèque – Révisions SP" },
       { property: "og:description", content: "Doctrines nationales, départementales, consignes opérationnelles et secourisme." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

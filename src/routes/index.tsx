@@ -4,9 +4,9 @@ import { BookOpen, ChevronRight, Gamepad2, ListChecks } from "lucide-react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Révision SP – Accueil" },
+      { title: "Révisions SP – Accueil" },
       { name: "description", content: "Réviser les doctrines, consignes et le secourisme sapeurs-pompiers sur téléphone." },
-      { property: "og:title", content: "Révision SP – Accueil" },
+      { property: "og:title", content: "Révisions SP – Accueil" },
       { property: "og:description", content: "Réviser les doctrines, consignes et le secourisme sapeurs-pompiers sur téléphone." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

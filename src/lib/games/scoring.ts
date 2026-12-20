@@ -1,6 +1,25 @@
 // Shared rules for the quick games: pure functions, no React.
 export const STREAK_BONUS = 20;
 export const STREAK_CAP = 10;
+export const RAPID_CORRECT_BONUS_SECONDS = 3;
+export const ORDER_ROUND_COUNT = 3;
+export const ORDER_ROUND_SECONDS = 45;
+export const ORDER_ERROR_PENALTY_SECONDS = 5;
+
+/** A correct rapid-fire answer extends the current deadline by exactly three seconds. */
+export function rapidDeadlineAfterAnswer(deadline: number, correct: boolean): number {
+  return deadline + (correct ? RAPID_CORRECT_BONUS_SECONDS * 1000 : 0);
+}
+
+/** A wrong piece shortens the current ordering round by exactly five seconds. */
+export function orderDeadlineAfterError(deadline: number): number {
+  return deadline - ORDER_ERROR_PENALTY_SECONDS * 1000;
+}
+
+/** Draw three distinct missions while leaving the full editable content bank intact. */
+export function selectOrderRounds<T>(list: readonly T[], rand: () => number = Math.random): T[] {
+  return shuffle(list, rand).slice(0, ORDER_ROUND_COUNT);
+}
 
 /** Points for one answer in a rapid-fire game; `streak` = correct answers in a row before this one. */
 export function rafalePoints(correct: boolean, streak: number): number {

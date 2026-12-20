@@ -8,9 +8,9 @@ import { progressionQuery } from "@/lib/progression/content";
 export const Route = createFileRoute("/jeux/progression")({
   head: () => ({
     meta: [
-      { title: "Progression en milieu enfumé – Révision SP" },
+      { title: "Progression en milieu enfumé – Révisions SP" },
       { name: "description", content: "Simulez une recherche de victime en milieu vicié : préparation, progression à la paroi, sauvetage." },
-      { property: "og:title", content: "Progression en milieu enfumé – Révision SP" },
+      { property: "og:title", content: "Progression en milieu enfumé – Révisions SP" },
       { property: "og:description", content: "Simulez une recherche de victime en milieu vicié : préparation, progression à la paroi, sauvetage." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

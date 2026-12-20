@@ -5,9 +5,9 @@ import { QUICK_GAMES } from "@/lib/games/registry";
 export const Route = createFileRoute("/jeux/")({
   head: () => ({
     meta: [
-      { title: "Mini-jeux – Révision SP" },
+      { title: "Mini-jeux – Révisions SP" },
       { name: "description", content: "Mini-jeux de révision pour sapeurs-pompiers, avec scores." },
-      { property: "og:title", content: "Mini-jeux – Révision SP" },
+      { property: "og:title", content: "Mini-jeux – Révisions SP" },
       { property: "og:description", content: "Mini-jeux de révision pour sapeurs-pompiers, avec scores." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

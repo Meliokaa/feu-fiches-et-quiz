@@ -9,9 +9,9 @@ const desc = "Quiz sur un ou plusieurs documents opérationnels : niveau, types 
 export const Route = createFileRoute("/quiz")({
   head: () => ({
     meta: [
-      { title: "Quiz – Révision SP" },
+      { title: "Quiz – Révisions SP" },
       { name: "description", content: desc },
-      { property: "og:title", content: "Quiz – Révision SP" },
+      { property: "og:title", content: "Quiz – Révisions SP" },
       { property: "og:description", content: desc },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

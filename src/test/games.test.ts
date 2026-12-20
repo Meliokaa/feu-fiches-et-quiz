@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { buildOptions, orderRoundScore, rafalePoints } from "@/lib/games/scoring";
+import { ORDER_ERROR_PENALTY_SECONDS, ORDER_ROUND_COUNT, ORDER_ROUND_SECONDS, RAPID_CORRECT_BONUS_SECONDS, buildOptions, orderDeadlineAfterError, orderRoundScore, rafalePoints, rapidDeadlineAfterAnswer, selectOrderRounds } from "@/lib/games/scoring";
 import { gameSchemas, parseGame, type QuickGameId } from "@/lib/games/content";
 import { TUNING, createSim, stressRate, talkRelief, generateMap, startRecon, talk } from "@/lib/progression/engine";
 import { bilanCategoryIndex } from "@/lib/games/bilan";
@@ -60,6 +60,23 @@ describe("quick game scoring", () => {
   });
   it("rejects actions referring to a nonexistent bilan", () => {
     expect(() => parseGame("bilan-suap", "bilan-suap.json", { ...bilan, actions: [{ id: "x", label: "x", source: "GO SSUAP III-B", categorie: "inconnu" }] })).toThrow("actions.0.categorie");
+  });
+  it("rapid games start short and every correct answer adds exactly three seconds", () => {
+    for (const [id, duree] of [["vrai-faux", 30], ["bilan-suap", 45], ["plaques-danger", 30], ["triage", 30], ["raccord-mystere", 30]] as const) {
+      const data = parseGame(id, `${id}.json`, JSON.parse(readFileSync(`public/data/games/${id}.json`, "utf8")));
+      expect(data.duree).toBe(duree);
+    }
+    expect(RAPID_CORRECT_BONUS_SECONDS).toBe(3);
+    expect(rapidDeadlineAfterAnswer(10_000, true)).toBe(13_000);
+    expect(rapidDeadlineAfterAnswer(10_000, false)).toBe(10_000);
+  });
+  it("établissement express draws three rounds and each mistake removes five seconds", () => {
+    const data = parseGame("etablissement-express", "etablissement-express.json", JSON.parse(readFileSync("public/data/games/etablissement-express.json", "utf8")));
+    expect(ORDER_ROUND_COUNT).toBe(3);
+    expect(ORDER_ROUND_SECONDS).toBe(45);
+    expect(ORDER_ERROR_PENALTY_SECONDS).toBe(5);
+    expect(selectOrderRounds(data.etablissements, () => 0.5)).toHaveLength(3);
+    expect(orderDeadlineAfterError(45_000)).toBe(40_000);
   });
   it("streak bonus grows with consecutive answers, wrong answers score 0", () => {
     expect(rafalePoints(true, 0)).toBe(100);

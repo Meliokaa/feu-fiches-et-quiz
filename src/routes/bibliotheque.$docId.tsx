@@ -19,14 +19,14 @@ export const Route = createFileRoute("/bibliotheque/$docId")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `${loaderData.titre} – Révision SP` },
+          { title: `${loaderData.titre} – Révisions SP` },
           { name: "description", content: `Fiche de révision : ${loaderData.titre}` },
-          { property: "og:title", content: `${loaderData.titre} – Révision SP` },
+          { property: "og:title", content: `${loaderData.titre} – Révisions SP` },
           { property: "og:description", content: `Fiche de révision : ${loaderData.titre}` },
           { property: "og:type", content: "article" },
           { name: "twitter:card", content: "summary_large_image" },
         ]
-      : [{ title: "Document – Révision SP" }, { name: "robots", content: "noindex" }],
+      : [{ title: "Document – Révisions SP" }, { name: "robots", content: "noindex" }],
   }),
   errorComponent: ContentError,
   notFoundComponent: () => (

@@ -18,7 +18,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <Flame className="h-5 w-5" aria-hidden />
           </span>
           <Link to="/" className="font-extrabold tracking-tight">
-            Révision SP
+            Révisions SP
           </Link>
         </div>
       </header>

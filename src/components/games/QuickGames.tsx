@@ -3,7 +3,7 @@ import { useRef } from "react";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
 import { assetUrl } from "@/lib/content";
 import { gameQuery, triageCategories, type QuickGameId } from "@/lib/games/content";
-import { buildOptions, shuffle } from "@/lib/games/scoring";
+import { ORDER_ERROR_PENALTY_SECONDS, ORDER_ROUND_COUNT, ORDER_ROUND_SECONDS, buildOptions, selectOrderRounds, shuffle } from "@/lib/games/scoring";
 import { bilanCategoryIndex } from "@/lib/games/bilan";
 import { MediaBox } from "./shared/GameEnd";
 import { OrderGame } from "./shared/OrderGame";
@@ -25,7 +25,7 @@ function useDeck<T>(items: readonly T[]) {
 function VraiFaux() {
   const { data } = useSuspenseQuery(gameQuery("vrai-faux"));
   const draw = useDeck(data.affirmations);
-  return <Wrap exemple={data.exemple}><RapidGame game="vrai-faux" duree={data.duree} rules={`${data.duree} secondes pour répondre à un maximum d'affirmations. Chaque bonne réponse d'affilée augmente le bonus de série ; une erreur le remet à zéro.`} nextRound={(): RapidRound => { const a = draw(); return { prompt: a.texte, options: ["Vrai", "Faux"], answer: a.reponse ? 0 : 1, explication: a.explication }; }} /></Wrap>;
+  return <Wrap exemple={data.exemple}><RapidGame game="vrai-faux" duree={data.duree} rules="Répondez à un maximum d'affirmations. Chaque bonne réponse d'affilée augmente le bonus de série ; une erreur le remet à zéro." nextRound={(): RapidRound => { const a = draw(); return { prompt: a.texte, options: ["Vrai", "Faux"], answer: a.reponse ? 0 : 1, explication: a.explication }; }} /></Wrap>;
 }
 
 function Raccord() {
@@ -57,7 +57,7 @@ function Triage() {
 function Bilan() {
   const { data } = useSuspenseQuery(gameQuery("bilan-suap"));
   const draw = useDeck(data.actions);
-  return <Wrap exemple={data.exemple}><RapidGame game="bilan-suap" duree={data.duree} columns={1} rules={`${data.duree} secondes : classez chaque action dans le bilan correspondant en touchant sa catégorie ou en y glissant l'action. La surveillance et la transmission peuvent intervenir dès l'urgence vitale.`} nextRound={() => {
+  return <Wrap exemple={data.exemple}><RapidGame game="bilan-suap" duree={data.duree} columns={1} rules="Classez chaque action dans le bilan correspondant en touchant sa catégorie ou en y glissant l'action. La surveillance et la transmission peuvent intervenir dès l'urgence vitale." nextRound={() => {
     const action = draw();
     return { prompt: action.label, dragLabel: action.id, options: data.categories.map((c) => c.label), answer: bilanCategoryIndex(data, action), explication: action.source };
   }} /></Wrap>;
@@ -65,7 +65,7 @@ function Bilan() {
 
 function Etablissement() {
   const { data } = useSuspenseQuery(gameQuery("etablissement-express"));
-  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules="Reconstituez le chemin hydraulique, de la prise d’eau à la lance, puis ajoutez les accessoires explicitement demandés par la mission. Le matériel est regroupé par famille. Ce n’est pas l’ordre des gestes de déploiement. Chaque erreur coûte des points." makeRounds={() => shuffle(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, description: e.description, source: e.source, reuse: true, target: e.sequence, accessoires: e.accessoires, palette: shuffle(data.pieces) }))} /></Wrap>;
+  return <Wrap exemple={data.exemple}><OrderGame game="etablissement-express" rules={`${ORDER_ROUND_COUNT} manches de ${ORDER_ROUND_SECONDS} secondes. Chaque erreur retire ${ORDER_ERROR_PENALTY_SECONDS} secondes et coûte des points. Reconstituez le chemin hydraulique, de la prise d’eau à la lance, puis ajoutez les accessoires explicitement demandés par la mission. Le matériel est regroupé par famille. Ce n’est pas l’ordre des gestes de déploiement.`} makeRounds={() => selectOrderRounds(data.etablissements).map((e) => ({ titre: `${e.type} · ${e.nom}`, description: e.description, source: e.source, reuse: true, target: e.sequence, accessoires: e.accessoires, palette: shuffle(data.pieces) }))} /></Wrap>;
 }
 
 function Wrap({ exemple, children }: { exemple: boolean; children: React.ReactNode }) {
