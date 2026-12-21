@@ -6,6 +6,7 @@ import Markdown from "react-markdown";
 
 import { ContentError } from "@/components/app/ContentError";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
+import { GossuapFiche } from "@/components/app/GossuapFiche";
 import { assetUrl, ficheQuery, libraryQuery, pdfUrl as buildPdfUrl } from "@/lib/content";
 import { pushRecent, useStoredList } from "@/lib/history";
 
@@ -89,12 +90,12 @@ function DocPage() {
         </div>
       </header>
       {doc.exemple && <ExempleBanner />}
-      <div className="fiche rounded-2xl border bg-card p-5">
+      {docId === "go-ssuap" && fiche.data ? <GossuapFiche text={fiche.data} pdfUrl={pdfUrl} /> : <div className="fiche rounded-2xl border bg-card p-5">
         {!doc.fiche && <p className="text-muted-foreground">La fiche de lecture de ce document n'est pas encore rédigée. Ouvrez le PDF ci-dessus.</p>}
         {doc.fiche && fiche.isPending && <p className="text-muted-foreground">Chargement de la fiche…</p>}
         {fiche.isError && <p className="text-destructive">Fiche introuvable : documents/{doc.fiche}</p>}
         {fiche.data && <Markdown urlTransform={(u) => resolveImages(u) ?? ""}>{fiche.data}</Markdown>}
-      </div>
+      </div>}
     </article>
   );
 }

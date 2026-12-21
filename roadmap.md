@@ -14,7 +14,7 @@
 - [x] Jeu de progression en milieu enfumé (briefing, préparation, exploration, sauvetage)
 - [x] Bibliothèque remplie avec les 35 PDF Cloudflare (bucket pdf-firefight)
 - [x] Accès public r2.dev vérifié lors de la récupération des PDF
-- [ ] Rédiger les fiches texte des documents (attend le contenu de l utilisateur)
+- [ ] Rédiger les fiches texte des autres documents (GOSSUAP terminé ; autres ouvrages hors de la demande actuelle).
 
 ## Révision demandée
 - [x] Réviser et enrichir les questions précises, difficulté terrain, bouton Je ne sais pas : 465 questions / 27 documents.
@@ -40,3 +40,6 @@
 - [x] Marque « Révisions SP » et flamme appliquées à l'en-tête, à l'onglet et aux icônes d'écran d'accueil, sans mode hors ligne ajouté.
 - [x] Vrai/Faux, Plaques danger, Tri secouriste et Raccord mystère : 30 s initiales ; Bilan SSUAP : 45 s ; +3 s par bonne réponse.
 - [x] Établissement express : 3 manches de 45 s, −5 s par erreur ; règles et pénalités vérifiées sur écran mobile.
+
+## Fiche GOSSUAP (21 décembre 2026)
+- [x] Fiche GOSSUAP : vingt sections fondées sur le PDF, accès direct aux chapitres, retour au sommaire et références vers le PDF ; navigation desktop et téléphone vérifiée.

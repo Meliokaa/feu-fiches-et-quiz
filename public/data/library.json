@@ -168,6 +168,7 @@
         "SUAP",
         "secourisme"
       ],
+      "fiche": "go-ssuap.md",
       "pdf": "GO SSUAP.pdf",
       "dateMaj": "2026-12-03",
       "exemple": false
