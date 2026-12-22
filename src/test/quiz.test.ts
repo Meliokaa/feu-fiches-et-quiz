@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
-import { correctLabel, isCorrect, parseQuizFile, quizIndexSchema, selectQuestions } from "@/lib/quiz";
+import { buildCustomQuestion, customQuestionError, emptyCustomDraft, redrawQuestion, correctLabel, isCorrect, parseQuizFile, quizIndexSchema, selectQuestions } from "@/lib/quiz";
 import type { Question } from "@/lib/quiz-schema";
 
 const dir = "public/data/quiz";
@@ -97,5 +97,24 @@ describe("quiz rules", () => {
   it("a file that declares chapters rejects a question outside them", () => {
     const file = { document: "g", themes: [{ id: "iv-b", titre: "IV-B" }], questions: [{ ...base, document: "g", type: "vrai-faux", reponse: true, theme: "zz" }] };
     expect(() => parseQuizFile("g.json", file)).toThrow(/theme/);
+  });
+  it("redrawing swaps one question for an unused one from the same settings", () => {
+    const mk = (id: string): Question => ({ ...base, id, type: "vrai-faux", reponse: true });
+    const pool = ["a", "b", "c"].map(mk);
+    const r = redrawQuestion(pool, [mk("a"), mk("b")], 0);
+    expect(r?.map((q) => q.id)).toEqual(["c", "b"]);
+    expect(redrawQuestion(pool, pool, 0)).toBeNull();
+  });
+  it("an added question needs its answer and a justification before joining the quiz", () => {
+    const d = { ...emptyCustomDraft, enonce: "Pression ?", choix: ["200 bar", " ", "300 bar"] };
+    expect(customQuestionError({ ...d, enonce: " " }, "question")).not.toBeNull();
+    expect(customQuestionError(d, "question")).toBeNull();
+    expect(customQuestionError(d, "corrige")).toMatch(/bonne réponse/);
+    expect(customQuestionError({ ...d, bonnes: [1] }, "corrige")).toMatch(/justification/);
+    const ok = { ...d, bonnes: [1], explication: "Voir la notice." };
+    expect(customQuestionError(ok, "corrige")).toBeNull();
+    const q = buildCustomQuestion(ok, "perso-1", "doc");
+    expect(correctLabel(q)).toBe("300 bar");
+    expect(q.explication).toBe("Voir la notice.");
   });
 });

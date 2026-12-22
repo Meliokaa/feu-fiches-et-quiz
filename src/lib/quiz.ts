@@ -98,3 +98,39 @@ export function correctLabel(q: Question): string {
     case "reponse-courte": return q.reponsesAcceptees[0] ?? "";
   }
 }
+
+// Print-sheet editing: swap one question for another unused one drawn from the pool built with the sheet's own settings.
+export function redrawQuestion(pool: readonly Question[], current: readonly Question[], index: number, rand: () => number = Math.random): Question[] | null {
+  const used = new Set(current.map((q) => q.id));
+  const next = shuffle(pool.filter((q) => !used.has(q.id)), rand)[0];
+  if (!next || !current[index]) return null;
+  return current.map((q, i) => (i === index ? next : q));
+}
+
+// A question written by the user in the print sheet: first the question, then its answer and justification in the answer key.
+export interface CustomDraft { type: QuestionType; enonce: string; choix: string[]; bonnes: number[]; vrai: boolean; reponseCourte: string; explication: string }
+export const emptyCustomDraft: CustomDraft = { type: "qcm-unique", enonce: "", choix: ["", "", ""], bonnes: [], vrai: true, reponseCourte: "", explication: "" };
+const isQcm = (t: QuestionType) => t === "qcm-unique" || t === "qcm-multiple";
+export const cleanChoices = (d: CustomDraft): string[] => d.choix.map((c) => c.trim()).filter((c) => c !== "");
+
+export function customQuestionError(d: CustomDraft, step: "question" | "corrige"): string | null {
+  if (d.enonce.trim() === "") return "Écrivez l'énoncé de la question.";
+  if (isQcm(d.type) && cleanChoices(d).length < 2) return "Indiquez au moins deux choix.";
+  if (step === "question") return null;
+  if (d.type === "qcm-unique" && d.bonnes.length !== 1) return "Sélectionnez la bonne réponse.";
+  if (d.type === "qcm-multiple" && d.bonnes.length < 1) return "Sélectionnez la ou les bonnes réponses.";
+  if (d.type === "reponse-courte" && d.reponseCourte.trim() === "") return "Indiquez la réponse attendue.";
+  if (d.explication.trim() === "") return "Ajoutez une justification.";
+  return null;
+}
+
+// Expects a draft that passed customQuestionError(d, "corrige") with `bonnes` indexing cleanChoices(d).
+export function buildCustomQuestion(d: CustomDraft, id: string, document: string): Question {
+  const base = { id, document, niveau: "modere" as const, enonce: d.enonce.trim(), explication: d.explication.trim(), source: "" };
+  switch (d.type) {
+    case "qcm-unique": return { ...base, type: d.type, choix: cleanChoices(d), reponse: d.bonnes[0] ?? 0 };
+    case "qcm-multiple": return { ...base, type: d.type, choix: cleanChoices(d), reponses: [...d.bonnes].sort((a, b) => a - b) };
+    case "vrai-faux": return { ...base, type: d.type, reponse: d.vrai };
+    case "reponse-courte": return { ...base, type: d.type, reponsesAcceptees: [d.reponseCourte.trim()] };
+  }
+}

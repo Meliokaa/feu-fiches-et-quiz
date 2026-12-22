@@ -1,13 +1,13 @@
-import { useMemo, useState } from "react";
-import { CheckCircle2, Printer, XCircle } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { CheckCircle2, Pencil, Plus, Printer, RefreshCw, Trash2, XCircle } from "lucide-react";
 import { ExempleBanner } from "@/components/app/ExempleBanner";
 import { Button } from "@/components/ui/button";
 import type { Library } from "@/lib/content";
 import type { Question } from "@/lib/quiz-schema";
 import { niveaux } from "@/lib/quiz-schema";
-import { correctLabel, isCorrect, matchesOptions, niveauLabels, selectQuestions, typeLabels, types, type Answer, type Niveau, type QuestionType, type QuizTheme } from "@/lib/quiz";
+import { buildCustomQuestion, correctLabel, customQuestionError, emptyCustomDraft, isCorrect, redrawQuestion, type CustomDraft, matchesOptions, niveauLabels, selectQuestions, typeLabels, types, type Answer, type Niveau, type QuestionType, type QuizTheme } from "@/lib/quiz";
 
-type Phase = { name: "setup" } | { name: "play"; qs: Question[]; i: number; answers: Answer[]; checked: boolean } | { name: "result"; qs: Question[]; answers: Answer[] } | { name: "print"; qs: Question[]; corrige: boolean };
+type Phase = { name: "setup" } | { name: "play"; qs: Question[]; i: number; answers: Answer[]; checked: boolean } | { name: "result"; qs: Question[]; answers: Answer[] } | { name: "print"; qs: Question[]; corrige: boolean; pool: Question[] };
 
 const chip = "rounded-full border px-3 py-1.5 text-sm font-medium aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground";
 const btn = "w-full rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50";
@@ -32,7 +32,7 @@ export function Quiz({ library, questions, exemple, themes }: { library: Library
   const titre = (id: string) => library.documents.find((d) => d.id === id)?.titre ?? id;
   const currentQuestion = phase.name === "play" ? phase.qs[phase.i] : undefined;
 
-  if (phase.name === "print") return <PrintSheet qs={phase.qs} corrige={phase.corrige} titre={titre} onBack={() => setPhase({ name: "setup" })} onToggle={() => setPhase({ ...phase, corrige: !phase.corrige })} />;
+  if (phase.name === "print") return <PrintSheet qs={phase.qs} corrige={phase.corrige} pool={phase.pool} document={phase.pool[0]?.document ?? ""} titre={titre} onChange={(qs) => setPhase({ ...phase, qs })} onBack={() => setPhase({ name: "setup" })} onToggle={() => setPhase({ ...phase, corrige: !phase.corrige })} />;
   if (phase.name === "play" && currentQuestion) return <Play key={phase.i} q={currentQuestion} index={phase.i} total={phase.qs.length} titre={titre} checked={phase.checked} answer={phase.answers[phase.i] ?? null}
     onAnswer={(a) => { const answers = [...phase.answers]; answers[phase.i] = a; setPhase({ ...phase, answers }); }}
     onCheck={() => setPhase({ ...phase, checked: true })}
@@ -102,7 +102,7 @@ export function Quiz({ library, questions, exemple, themes }: { library: Library
       </section>
       <p className="text-center text-sm text-muted-foreground">{available} question{available > 1 ? "s" : ""} disponible{available > 1 ? "s" : ""} avec ces réglages</p>
       <button className={btn} disabled={available === 0} onClick={() => setPhase({ name: "play", qs: make(), i: 0, answers: [], checked: false })}>Commencer le quiz</button>
-      <button className="flex w-full items-center justify-center gap-2 rounded-lg border py-3 font-semibold disabled:opacity-50" disabled={available === 0} onClick={() => setPhase({ name: "print", qs: make(), corrige: true })}><Printer className="h-4 w-4" aria-hidden />Version à imprimer (PDF)</button>
+      <button className="flex w-full items-center justify-center gap-2 rounded-lg border py-3 font-semibold disabled:opacity-50" disabled={available === 0} onClick={() => setPhase({ name: "print", qs: make(), corrige: true, pool: questions.filter((q) => matchesOptions(q, filters)) })}><Printer className="h-4 w-4" aria-hidden />Version à imprimer (PDF)</button>
     </div>
   );
 }
@@ -149,36 +149,99 @@ function Play({ q, index, total, titre, answer, checked, onAnswer, onCheck, onSk
   );
 }
 
-function PrintSheet({ qs, corrige, titre, onBack, onToggle }: { qs: Question[]; corrige: boolean; titre: (id: string) => string; onBack: () => void; onToggle: () => void }) {
+const field = "mt-1 w-full rounded-lg border bg-background px-3 py-2 font-normal";
+
+function PrintSheet({ qs, corrige, pool, document, titre, onBack, onToggle, onChange }: { qs: Question[]; corrige: boolean; pool: Question[]; document: string; titre: (id: string) => string; onBack: () => void; onToggle: () => void; onChange: (qs: Question[]) => void }) {
   const docs = [...new Set(qs.map((q) => titre(q.document)))];
+  const [editing, setEditing] = useState(false);
+  // A question being written: first the question itself, then its answer and justification in the answer key.
+  const [draft, setDraft] = useState<{ step: "question" | "corrige"; d: CustomDraft } | null>(null);
+  const corrigeRef = useRef<HTMLDivElement>(null);
+  const step = draft?.step;
+  useEffect(() => { if (step === "corrige") corrigeRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); }, [step]);
+  const canRedraw = pool.some((q) => !qs.some((x) => x.id === q.id));
+  const d = draft?.d;
+  const set = (patch: Partial<CustomDraft>) => { if (draft) setDraft({ ...draft, d: { ...draft.d, ...patch } }); };
+  const error = draft ? customQuestionError(draft.d, draft.step) : null;
+  const qcm = d?.type === "qcm-unique" || d?.type === "qcm-multiple";
+  const small = "flex items-center gap-1 rounded-md border px-2 py-1 text-xs font-semibold disabled:opacity-50";
   return (
     <div className="space-y-4">
       <div className="space-y-2 print:hidden">
-        <p className="text-sm text-muted-foreground">Touchez « Imprimer », puis choisissez « Enregistrer en PDF » comme imprimante pour obtenir le fichier.</p>
-        <div className="grid grid-cols-2 gap-2">
-          <button className="rounded-lg border py-3 font-semibold" onClick={onBack}>Retour</button>
-          <button className="flex items-center justify-center gap-2 rounded-lg bg-primary py-3 font-semibold text-primary-foreground" onClick={() => window.print()}><Printer className="h-4 w-4" aria-hidden />Imprimer</button>
-        </div>
-        <label className="flex items-center gap-2 text-sm font-medium"><input type="checkbox" checked={corrige} onChange={onToggle} className="accent-primary" />Ajouter le corrigé en fin de document</label>
+        {editing ? <>
+          <p className="text-sm text-muted-foreground">Mode modification : retirez une question, repiochez-en une autre avec les mêmes réglages ou ajoutez la vôtre, puis terminez pour imprimer.</p>
+          <button className={btn} disabled={draft !== null} onClick={() => setEditing(false)}>Terminer la modification</button>
+          {draft && <p className="text-sm text-muted-foreground">Terminez ou annulez la nouvelle question pour continuer.</p>}
+        </> : <>
+          <p className="text-sm text-muted-foreground">Touchez « Imprimer », puis choisissez « Enregistrer en PDF » comme imprimante pour obtenir le fichier.</p>
+          <div className="grid grid-cols-2 gap-2">
+            <button className="rounded-lg border py-3 font-semibold" onClick={onBack}>Retour</button>
+            <button className="flex items-center justify-center gap-2 rounded-lg bg-primary py-3 font-semibold text-primary-foreground disabled:opacity-50" disabled={qs.length === 0} onClick={() => window.print()}><Printer className="h-4 w-4" aria-hidden />Imprimer</button>
+          </div>
+          <button className="flex w-full items-center justify-center gap-2 rounded-lg border py-3 font-semibold" onClick={() => setEditing(true)}><Pencil className="h-4 w-4" aria-hidden />Modifier</button>
+          <label className="flex items-center gap-2 text-sm font-medium"><input type="checkbox" checked={corrige} onChange={onToggle} className="accent-primary" />Ajouter le corrigé en fin de document</label>
+        </>}
       </div>
       <article className="quiz-print rounded-xl border bg-card p-5 text-sm print:border-0 print:p-0">
         <h2 className="text-xl font-extrabold">Quiz de révision</h2>
         <p className="mt-1 text-muted-foreground">{docs.join(" · ")}</p>
         <p className="mt-1">Nom : ________________________ Date : ____________</p>
+        {qs.length === 0 && <p className="mt-4 text-muted-foreground print:hidden">Aucune question : ajoutez-en une pour pouvoir imprimer.</p>}
         <ol className="mt-4 list-decimal space-y-4 pl-5">
-          {qs.map((q) => (
+          {qs.map((q, i) => (
             <li key={q.id} className="break-inside-avoid">
               <p className="font-semibold">{q.enonce} <span className="font-normal text-muted-foreground">({typeLabels[q.type]})</span></p>
-              {(q.type === "qcm-unique" || q.type === "qcm-multiple") && <ul className="mt-1 space-y-0.5">{q.choix.map((c, i) => <li key={i}>☐ {c}</li>)}</ul>}
+              {(q.type === "qcm-unique" || q.type === "qcm-multiple") && <ul className="mt-1 space-y-0.5">{q.choix.map((c, j) => <li key={j}>☐ {c}</li>)}</ul>}
               {q.type === "vrai-faux" && <p className="mt-1">☐ Vrai &nbsp;&nbsp; ☐ Faux</p>}
               {q.type === "reponse-courte" && <p className="mt-2">______________________________________________</p>}
+              {editing && (
+                <div className="mt-2 flex flex-wrap gap-2 print:hidden">
+                  <button className={small} disabled={!canRedraw} aria-label={`Repiocher la question ${i + 1}`} onClick={() => { const next = redrawQuestion(pool, qs, i); if (next) onChange(next); }}><RefreshCw className="h-3.5 w-3.5" aria-hidden />Repiocher</button>
+                  <button className={`${small} text-destructive`} aria-label={`Retirer la question ${i + 1}`} onClick={() => onChange(qs.filter((_, j) => j !== i))}><Trash2 className="h-3.5 w-3.5" aria-hidden />Retirer</button>
+                </div>
+              )}
             </li>
           ))}
         </ol>
-        {corrige && (
-          <section className="mt-6 break-before-page">
+        {editing && !draft && <button className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg border border-dashed border-primary py-3 font-semibold text-primary print:hidden" onClick={() => setDraft({ step: "question", d: emptyCustomDraft })}><Plus className="h-4 w-4" aria-hidden />Ajouter une question</button>}
+        {d && draft.step === "question" && (
+          <div className="mt-4 space-y-3 rounded-lg border border-primary p-3 print:hidden">
+            <p className="font-bold">Nouvelle question</p>
+            <div className="flex flex-wrap gap-2">{types.map((t) => <button key={t} aria-pressed={d.type === t} className={chip} onClick={() => set({ type: t, bonnes: [] })}>{typeLabels[t]}</button>)}</div>
+            <label className="block font-medium">Énoncé<textarea rows={2} value={d.enonce} onChange={(e) => set({ enonce: e.target.value })} className={field} /></label>
+            {qcm && <>
+              {d.choix.map((c, i) => <input key={i} aria-label={`Choix ${i + 1}`} placeholder={`Choix ${i + 1}`} value={c} onChange={(e) => set({ choix: d.choix.map((x, j) => (j === i ? e.target.value : x)), bonnes: [] })} className={field} />)}
+              {d.choix.length < 6 && <button className={small} onClick={() => set({ choix: [...d.choix, ""] })}><Plus className="h-3.5 w-3.5" aria-hidden />Ajouter un choix</button>}
+            </>}
+            {error && <p className="text-muted-foreground">{error}</p>}
+            <div className="grid grid-cols-2 gap-2">
+              <button className="rounded-lg border py-2.5 font-semibold" onClick={() => setDraft(null)}>Annuler</button>
+              <button className="rounded-lg bg-primary py-2.5 font-semibold text-primary-foreground disabled:opacity-50" disabled={error !== null} onClick={() => setDraft({ step: "corrige", d: { ...d, choix: qcm ? d.choix.map((c) => c.trim()).filter((c) => c !== "") : d.choix, bonnes: [] } })}>Passer au corrigé</button>
+            </div>
+          </div>
+        )}
+        {(corrige || editing) && (
+          <section className={`mt-6 break-before-page ${corrige ? "" : "print:hidden"}`}>
             <h3 className="text-lg font-bold">Corrigé</h3>
             <ol className="mt-2 list-decimal space-y-1 pl-5">{qs.map((q) => <li key={q.id}><strong>{correctLabel(q)}</strong>{q.explication ? ` — ${q.explication}` : ""}</li>)}</ol>
+            {d && draft.step === "corrige" && (
+              <div ref={corrigeRef} className="mt-4 scroll-mt-20 space-y-3 rounded-lg border border-primary p-3 print:hidden">
+                <p className="font-bold">Corrigé de la nouvelle question</p>
+                <p>{d.enonce}</p>
+                {qcm && <div className="space-y-2">
+                  <p className="font-medium">{d.type === "qcm-unique" ? "Touchez la bonne réponse" : "Touchez les bonnes réponses"}</p>
+                  {d.choix.map((c, i) => <button key={i} aria-pressed={d.bonnes.includes(i)} className="block w-full rounded-lg border px-3 py-2 text-left font-medium aria-pressed:border-primary aria-pressed:bg-accent" onClick={() => set({ bonnes: d.type === "qcm-unique" ? [i] : toggle(d.bonnes, i) })}>{c}</button>)}
+                </div>}
+                {d.type === "vrai-faux" && <div className="grid grid-cols-2 gap-2">{[true, false].map((v) => <button key={String(v)} aria-pressed={d.vrai === v} className="rounded-lg border py-2 font-medium aria-pressed:border-primary aria-pressed:bg-accent" onClick={() => set({ vrai: v })}>{v ? "Vrai" : "Faux"}</button>)}</div>}
+                {d.type === "reponse-courte" && <label className="block font-medium">Réponse attendue<input value={d.reponseCourte} onChange={(e) => set({ reponseCourte: e.target.value })} className={field} /></label>}
+                <label className="block font-medium">Justification<textarea rows={3} value={d.explication} onChange={(e) => set({ explication: e.target.value })} className={field} /></label>
+                {error && <p className="text-muted-foreground">{error}</p>}
+                <div className="grid grid-cols-2 gap-2">
+                  <button className="rounded-lg border py-2.5 font-semibold" onClick={() => setDraft({ ...draft, step: "question" })}>Revenir à la question</button>
+                  <button className="rounded-lg bg-primary py-2.5 font-semibold text-primary-foreground disabled:opacity-50" disabled={error !== null} onClick={() => { onChange([...qs, buildCustomQuestion(d, `perso-${Date.now()}`, document)]); setDraft(null); }}>Ajouter au quiz</button>
+                </div>
+              </div>
+            )}
           </section>
         )}
       </article>
