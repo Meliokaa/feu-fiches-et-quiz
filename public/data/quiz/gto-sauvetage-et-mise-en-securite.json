@@ -2361,22 +2361,6 @@
       ]
     },
     {
-      "id": "gto-sauvetage-mises-en-securite-c31",
-      "document": "gto-sauvetage-mises-en-securite",
-      "niveau": "cauchemar",
-      "enonce": "De combien de mètres John W. Nance a-t-il chuté à travers le plancher ?",
-      "explication": "Il a chuté de 4 mètres au travers d’un trou dans le plancher et s’est retrouvé piégé, mais conscient, dans le sous-sol.",
-      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "4",
-        "4 m",
-        "4 mètres",
-        "quatre",
-        "quatre mètres"
-      ]
-    },
-    {
       "id": "gto-sauvetage-mises-en-securite-c32",
       "document": "gto-sauvetage-mises-en-securite",
       "niveau": "cauchemar",
