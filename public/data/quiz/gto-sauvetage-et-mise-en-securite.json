@@ -1,265 +1,2488 @@
 {
-  "document": "gto-sauvetage-et-mise-en-securite",
+  "document": "gto-sauvetage-mises-en-securite",
   "exemple": false,
   "questions": [
     {
-      "id": "gto-sauvetage-et-mise-en-securite-q01",
-      "document": "gto-sauvetage-et-mise-en-securite",
+      "id": "gto-sauvetage-mises-en-securite-f01",
+      "document": "gto-sauvetage-mises-en-securite",
       "niveau": "facile",
-      "enonce": "L’échelle à crochets s’utilise en binôme mais se manipule seul.",
-      "explication": "Le document précise : « l’échelle à crochets s’utilise en binôme mais se manipule seul ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « l’échelle à crochets s’utilise en binôme mais se manipule seul »",
-      "type": "vrai-faux",
-      "reponse": true
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q02",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Comment l’échelle à crochets doit-elle être utilisée ?",
-      "explication": "Le document précise : « elle doit être utilisée suspendue par ses crochets ou en appui sur les pointes ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle doit être utilisée suspendue par ses crochets ou en appui sur les pointes »",
+      "enonce": "Dans la conduite des opérations, quelle est la priorité de l’engagement des sapeurs-pompiers ?",
+      "explication": "Le chapitre 2 le rappelle : les actions de sauvetage et de mise en sécurité restent la priorité de l’engagement des sapeurs-pompiers.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 53 — Chapitre 2 – Introduction",
       "type": "qcm-unique",
-      "reponse": 2,
       "choix": [
-        "À plat comme passerelle",
-        "En appui sur un seul montant",
-        "Suspendue par ses crochets ou en appui sur les pointes",
-        "Uniquement appuyée par ses échelons"
-      ]
+        "Les actions de sauvetage et de mise en sécurité",
+        "L’extinction complète du sinistre en cours",
+        "La reconnaissance exhaustive des risques",
+        "La protection des biens et de l’environnement"
+      ],
+      "reponse": 0
     },
     {
-      "id": "gto-sauvetage-et-mise-en-securite-q03",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Il est inutile de tester l’échelle à crochets avant l’engagement.",
-      "explication": "Le document précise : « elle doit être testée avant l’engagement d’un sapeur-pompier ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle doit être testée avant l’engagement d’un sapeur-pompier »",
+      "id": "gto-sauvetage-mises-en-securite-f02",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Toutes les missions des sapeurs-pompiers peuvent justifier une prise de risque réfléchie.",
+      "explication": "Seuls les sauvetages ou mises en sécurité des personnes peuvent justifier une prise de risque réfléchie.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 53 — Chapitre 2 – § 1. Les principes fondamentaux",
       "type": "vrai-faux",
       "reponse": false
     },
     {
-      "id": "gto-sauvetage-et-mise-en-securite-q04",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Quelle charge humaine est prévue sur l’échelle à crochets ?",
-      "explication": "Le document précise : « elle supporte un sapeur-pompier, exceptionnellement accompagné d’une autre personne dans le cas d’un sauvetage ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 18 — « elle supporte un sapeur-pompier, exceptionnellement accompagné d’une autre personne dans le cas d’un sauvetage »",
-      "type": "qcm-unique",
-      "reponse": 0,
-      "choix": [
-        "Un sapeur-pompier, exceptionnellement accompagné en sauvetage",
-        "Trois sauveteurs en permanence",
-        "Deux binômes sans restriction",
-        "Aucune personne en sauvetage"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q05",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Une fois l’échelle à crochets posée à terre, vers quoi orienter ses crochets pour éviter les accidents ?",
-      "explication": "Le document précise : « les crochets de l’échelle sont posés contre le sol pour éviter les accidents ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 20 — « les crochets de l’échelle sont posés contre le sol pour éviter les accidents »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "le sol",
-        "sol",
-        "vers le sol",
-        "contre le sol"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q06",
-      "document": "gto-sauvetage-et-mise-en-securite",
+      "id": "gto-sauvetage-mises-en-securite-f03",
+      "document": "gto-sauvetage-mises-en-securite",
       "niveau": "facile",
-      "enonce": "Quel dispositif maintient l’échelle à coulisse développée ?",
-      "explication": "Le document précise : « un parachute qui maintien l’échelle développée ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « un parachute qui maintien l’échelle développée »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "le parachute",
-        "parachute",
-        "les parachutes",
-        "parachutes"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q07",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Hors sauvetage, la précaution d’emploi de l’échelle à coulisse est d’une personne par plan.",
-      "explication": "Le document précise : « une personne par plan sauf dans le cas de sauvetage ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « une personne par plan sauf dans le cas de sauvetage »",
-      "type": "vrai-faux",
-      "reponse": true
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q08",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Lors du déploiement ou du reploiement d’une échelle à coulisse, sur quelles pièces reposent les mains ?",
-      "explication": "Le document précise : « lors du déploiement ou du reploiement les mains reposent sur les montants ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « lors du déploiement ou du reploiement les mains reposent sur les montants »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "les montants",
-        "montants",
-        "sur les montants"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q09",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Sur quel type de plan les pieds de l’échelle à coulisse doivent-ils être placés dans la mesure du possible ?",
-      "explication": "Le document précise : « les pieds devront être dans la mesure du possible sur un plan horizontal stable ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 21 — « les pieds devront être dans la mesure du possible sur un plan horizontal stable »",
-      "type": "qcm-unique",
-      "reponse": 3,
-      "choix": [
-        "Un plan meuble et pentu",
-        "Un support mobile",
-        "Une marche non calée",
-        "Un plan horizontal stable"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q10",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Hors cas particulier de l’itinéraire de secours, à quelle fraction approximative de sa longueur développée éloigner le pied de l’échelle du mur ?",
-      "explication": "Le document précise : « le pied de l’échelle doit être éloigné du mur d’environ 1/3 de la longueur développée ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 22 — « le pied de l’échelle doit être éloigné du mur d’environ 1/3 de la longueur développée »",
-      "type": "reponse-courte",
-      "reponsesAcceptees": [
-        "1/3",
-        "un tiers",
-        "tiers",
-        "environ un tiers"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q11",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "difficile",
-      "enonce": "Pour une échelle placée en itinéraire de secours au 1er étage, quel piétage indique la note du GTO ?",
-      "explication": "Le document précise : « le piétage est de 4 grands pas depuis la façade pour le 1er étage ».",
-      "source": "GTO Sauvetage Et Mise En Securite — p. PDF 22 — « le piétage est de 4 grands pas depuis la façade pour le 1er étage »",
-      "type": "qcm-unique",
-      "reponse": 1,
-      "choix": [
-        "Deux petits pas",
-        "Quatre grands pas depuis la façade",
-        "Un demi-pas",
-        "Dix grands pas"
-      ]
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-q12",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "modere",
-      "enonce": "Lors de la montée de l’échelle à coulisse grand modèle, on peut poser les deux pieds sur le même échelon.",
-      "explication": "Le document précise : « Ne jamais mettre les deux pieds sur le même échelon ».",
-      "source": "GTO Sauvetage Et Mise En Securite — Page PDF 23 — « Ne jamais mettre les deux pieds sur le même échelon »",
-      "type": "vrai-faux",
-      "reponse": false
-    },
-    {
-      "id": "gto-sauvetage-lspcc-diametre",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "difficile",
-      "enonce": "Quel est le diamètre de la corde semi-statique du LSPCC selon le GTO Sauvetage et mise en sécurité ?",
+      "enonce": "Quelle action le GTO appelle-t-il un « sauvetage » ?",
+      "explication": "Le sauvetage vise à soustraire une personne d’un danger imminent qui, sans aide extérieure, la vouerait à une mort certaine.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 54 — § 1.1.1 Le sauvetage",
       "type": "qcm-unique",
       "choix": [
-        "7 mm",
-        "9 mm",
-        "12 à 13 mm",
-        "18 à 20 mm"
-      ],
-      "reponse": 2,
-      "explication": "La corde du LSPCC a un diamètre de 12 à 13 mm. Il s’agit du diamètre de la corde complète, composée d’une gaine et d’une âme, et non de l’épaisseur de la seule gaine.",
-      "source": "GTO Sauvetage et mise en sécurité, p. PDF 45 ; même valeur dans le RDP Sauvetages et mises en sécurité, p. PDF 58."
-    },
-    {
-      "id": "gto-sauvetage-lspcc-lot-echelle-hardcore",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "hardcore",
-      "enonce": "Quelle longueur de corde LSPCC le GTO attribue-t-il au lot échelle ?",
-      "type": "qcm-unique",
-      "choix": [
-        "20 m",
-        "30 m",
-        "50 m",
-        "60 m"
-      ],
-      "reponse": 3,
-      "explication": "Le lot engin comporte une corde de 30 m et le lot échelle une corde de 60 m ; leur diamètre est de 12 à 13 mm.",
-      "source": "GTO Sauvetage et mise en sécurité, p. PDF 45."
-    },
-    {
-      "id": "gto-sauvetage-noeud-autobloquant-hardcore",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "hardcore",
-      "enonce": "Combien de tours au minimum le GTO exige-t-il pour un nœud autobloquant réalisé avec les cordelettes du LSPCC ?",
-      "type": "qcm-unique",
-      "choix": [
-        "Un tour",
-        "Deux tours",
-        "Trois tours",
-        "Cinq tours"
-      ],
-      "reponse": 2,
-      "explication": "Le GTO demande trois tours minimum, avec des brins parallèles. Les cordelettes de 50 à 60 cm ne doivent pas servir à confectionner des amarrages.",
-      "source": "GTO Sauvetage et mise en sécurité, p. PDF 48."
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-d01",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "difficile",
-      "enonce": "Après l’accident d’un sapeur-pompier en intervention, quelle mesure concernant les équipes déjà engagées le guide envisage-t-il selon la nature de l’événement et la gravité des blessures ?",
-      "explication": "L’accident peut provoquer des réactions inappropriées ou une sidération compromettant la sécurité et la poursuite de l’intervention. Le guide envisage donc de relever tout ou partie du personnel, de le mettre au repos et d’assurer un suivi psychologique individuel et collectif.",
-      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 110.",
-      "type": "qcm-unique",
-      "choix": [
-        "Maintenir obligatoirement toutes les équipes à leur poste jusqu’à la fin.",
-        "Interdire tout remplacement avant l’évacuation complète du matériel.",
-        "Remplacer uniquement le chef d’agrès, sans autre mesure.",
-        "Faire relever tout ou partie du personnel, avec repos et suivi psychologique."
-      ],
-      "reponse": 3
-    },
-    {
-      "id": "gto-sauvetage-et-mise-en-securite-d02",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "difficile",
-      "enonce": "En situation dégradée, quel usage d’un espace d’attente sécurisé le guide prévoit-il pour les sapeurs-pompiers ?",
-      "explication": "Les EAS sont initialement destinés à protéger le public ne pouvant utiliser les dégagements pour évacuer. Compte tenu de leur protection vis-à-vis d’un feu extérieur à l’espace, le guide prévoit aussi que des sapeurs-pompiers puissent s’y réfugier et y attendre une aide extérieure.",
-      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 110.",
-      "type": "qcm-unique",
-      "choix": [
-        "Y établir systématiquement le foyer d’entraînement.",
-        "S’y réfugier et y attendre une aide extérieure.",
-        "Les utiliser uniquement comme stockage des bouteilles vides.",
-        "Les exclure de toute solution de refuge pour les intervenants."
+        "Accompagner une personne valide hors de la zone sinistrée par les communications existantes",
+        "Soustraire une personne à un danger imminent qui la vouerait sans aide à une mort certaine",
+        "Déplacer une victime après la réalisation d’un bilan complet de ses lésions",
+        "Protéger une personne d’une menace plus ou moins différée, par un déplacement accompagné"
       ],
       "reponse": 1
     },
     {
-      "id": "gto-sauvetage-et-mise-en-securite-h01",
-      "document": "gto-sauvetage-et-mise-en-securite",
-      "niveau": "hardcore",
-      "enonce": "Dans la manœuvre de Denver décrite par le guide, comment le deuxième sauveteur place-t-il ses mains lorsqu’il pousse la victime vers le haut ?",
-      "explication": "Dans la séquence illustrée, le premier sauveteur pousse vers l’avant et le deuxième vers le haut. Ce dernier garde les mains en poings afin d’éviter une blessure au poignet. Il s’agit d’un détail propre à la gestuelle de cette manœuvre.",
-      "source": "gto-sauvetage-et-mise-en-securite.pdf — page PDF 127.",
+      "id": "gto-sauvetage-mises-en-securite-f04",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Que vise la mise en sécurité ?",
+      "explication": "La mise en sécurité protège une personne d’une menace plus ou moins différée, en priorité par un déplacement accompagné vers une zone sécurisée ou, à défaut, par un confinement sur place.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 54 — § 1.1.2 La mise en sécurité",
       "type": "qcm-unique",
       "choix": [
-        "Les mains à plat, poignets en extension maximale.",
-        "Les doigts entrelacés derrière la nuque de la victime.",
-        "Les mains fermées en poings.",
-        "Les mains ouvertes sur la visière du masque."
+        "Soustraire une personne à une mort certaine et imminente",
+        "Évacuer systématiquement l’ensemble du bâtiment",
+        "Protéger une personne d’une menace plus ou moins différée",
+        "Remplacer les consignes de l’opérateur de salle opérationnelle"
       ],
       "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f05",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Le sauvetage doit être opéré, de préférence, par l’extérieur au moyen d’échelles ou de MEA.",
+      "explication": "Le sauvetage s’opère de préférence par les communications existantes (voies les plus rapides, commodes et sûres) ; ce n’est qu’en cas d’impraticabilité qu’il se fait par l’extérieur.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 54 — § 1.1.1 Le sauvetage",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f06",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "En quoi consiste le confinement ?",
+      "explication": "Le confinement laisse les personnes où elles sont pour les protéger des effets du danger ; l’évacuation, elle, les déplace hors de la zone de danger.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 54 — § 1.1.2 La mise en sécurité",
+      "type": "qcm-unique",
+      "choix": [
+        "Enfermer les personnes dans un véhicule de secours à l’écart du danger",
+        "Regrouper toutes les personnes dans la cage d’escalier la plus proche",
+        "Ordonner préventivement aux personnes de quitter une zone de danger évolutif",
+        "Laisser des personnes où elles se trouvent pour les maintenir à l’abri du danger"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f07",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Que signifie le sigle LSPCC ?",
+      "explication": "LSPCC = lot de sauvetage et de protection contre les chutes (annexe A).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 133 — Annexe A – Abréviations",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "lot de sauvetage et de protection contre les chutes",
+        "lot de sauvetage et protection contre les chutes"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f08",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Quelle échelle permet de progresser en façade, par l’extérieur, d’étage en étage ?",
+      "explication": "Les échelles à crochets permettent de progresser en façade pour atteindre des niveaux inaccessibles aux échelles à coulisse ou aériennes.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1.1 L’échelle à crochets",
+      "type": "qcm-unique",
+      "choix": [
+        "L’échelle à crochets",
+        "L’échelle à coulisse trois plans",
+        "La planche de sauvetage",
+        "L’échelle remorquable"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f09",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Sur une échelle à coulisse deux plans, il faut une personne par plan, sauf dans le cas d’un sauvetage.",
+      "explication": "Précaution d’emploi du GTO : une personne par plan, sauf dans le cas de sauvetage.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 21 — § 1.2.1 Description",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f10",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Comment appelle-t-on la cordelette qui permet de développer et de replier une échelle à coulisse ?",
+      "explication": "La cordelette de développement et de reploiement est aussi appelée « trait ».",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 21 — § 1.2.1 Description",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "trait",
+        "le trait",
+        "un trait"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f11",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Une victime valide mise en sécurité peut être laissée seule le temps d’aller chercher du renfort.",
+      "explication": "Dans tous les cas, la victime déplacée ne doit jamais être laissée seule : le sauveteur l’accompagne, l’aide et la conseille.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 65 — Chapitre 3 – § 1. La mise en sécurité d’une personne valide",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f12",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Par quelles voies la mise en sécurité s’effectue-t-elle prioritairement ?",
+      "explication": "La mise en sécurité s’effectue prioritairement par les communications existantes ; en cas d’impraticabilité ou de mises en sécurité multiples, les MEA sont à privilégier.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 65 — Chapitre 3 – § 1. La mise en sécurité d’une personne valide",
+      "type": "qcm-unique",
+      "choix": [
+        "Les échelles à crochets",
+        "Les communications existantes",
+        "Le lot de sauvetage",
+        "Les moyens élévateurs aériens"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f13",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Un dégagement d’urgence est…",
+      "explication": "La réalisation d’un sauvetage sans matériel est considérée comme un dégagement d’urgence : déplacer la victime en quelques secondes jusqu’à un lieu sûr.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 67 — Chapitre 3 – § 2. Les dégagements d’urgence",
+      "type": "qcm-unique",
+      "choix": [
+        "Un sauvetage réalisé avec le lot de sauvetage",
+        "Une mise en sécurité d’une personne valide",
+        "Un sauvetage réalisé sans matériel",
+        "Un sauvetage réservé aux moyens élévateurs aériens"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f14",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Un dégagement d’urgence ne se réalise que si le danger est réel, immédiat, vital et non contrôlable.",
+      "explication": "C’est la condition posée par le GTO pour recourir à un dégagement d’urgence.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 67 — Chapitre 3 – § 2. Les dégagements d’urgence",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f15",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "La prise de décision lors d’un sauvetage doit s’appuyer uniquement sur la rapidité d’exécution.",
+      "explication": "Elle s’appuie sur l’analyse bénéfices/risques, guidée par les enjeux, la mission (est-elle réalisable ?) et le degré d’exposition au danger.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 55 — Chapitre 2 – § 1.1 (prise de décision)",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f16",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Pour un arrêt cardiaque chez un enfant, combien de mains le requérant utilise-t-il pour comprimer le thorax selon les consignes de l’opérateur ?",
+      "explication": "Adulte : deux mains l’une sur l’autre. Enfant : une seule main. Nourrisson : deux doigts au centre de la poitrine.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 60 — § 2.1 Le secours d’urgence à personne",
+      "type": "qcm-unique",
+      "choix": [
+        "Trois doigts",
+        "Les deux pouces",
+        "Deux mains superposées",
+        "Une seule main"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f17",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Face à un adulte qui s’étouffe, combien de fortes claques dans le dos l’opérateur fait-il donner au requérant avant la manœuvre de compression abdominale ?",
+      "explication": "Adulte : 5 fortes claques dans le dos entre les omoplates ; si elles sont inefficaces, compression abdominale au moins 5 fois.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 61 — § 2.1 Le secours d’urgence à personne",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "5",
+        "cinq",
+        "5 claques",
+        "cinq claques"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f18",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "À quoi sert le matelas de sauvetage ?",
+      "explication": "Le matelas de sauvetage (coussin de saut) permet de sauver une personne menaçant de se jeter d’une hauteur ou une victime sans autre itinéraire de repli.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 49 — § 4.1 Le matelas de sauvetage",
+      "type": "qcm-unique",
+      "choix": [
+        "À sauver une personne menaçant de se jeter d’une hauteur",
+        "À descendre une victime inconsciente le long d’une façade",
+        "À remplacer la corde du lot de sauvetage",
+        "À évacuer une personne à mobilité réduite par l’escalier"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f19",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "On positionne le matelas de sauvetage à l’aplomb de la victime seulement une fois qu’il est complètement gonflé.",
+      "explication": "Il faut attendre le gonflage complet, et mettre en œuvre le matelas à bonne distance pour que la victime ne saute pas avant.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 49 — § 4.1 Le matelas de sauvetage",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f20",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "Le débriefing ou défusing est déconseillé après un sauvetage éprouvant.",
+      "explication": "Au contraire : le débriefing ou défusing figure parmi les actions de remise en condition du personnel, pour faciliter le retour à la normale, avec l’hydratation, l’hygiène et le repos.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 132 — Chapitre 5 – § 1. La remise en condition du personnel",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f21",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "L’opérateur peut interrompre l’échange avec le requérant dès que les secours sont partis.",
+      "explication": "Le contact doit rester permanent, au moins jusqu’à l’arrivée des primo-intervenants, pour guider le requérant dans ses gestes.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 59 — Chapitre 2 – § 2. L’opérateur de salle opérationnelle",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-f22",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "facile",
+      "enonce": "La réalisation d’un sauvetage dépend de l’environnement, de la victime, du sauveteur/matériel et du temps.",
+      "explication": "Ce sont les quatre éléments qui conditionnent les sauvetages et mises en sécurité (principes d’exécution).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 55 — § 1.2 Les principes d’exécution",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m01",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "À quelle distance du mur place-t-on le pied d’une échelle à coulisse (piétage) ?",
+      "explication": "Pour être stable, l’échelle ne doit être ni trop développée ni trop inclinée : le pied est éloigné du mur d’environ 1/3 de la longueur développée.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 22 — § 1.2.1 Description",
+      "type": "qcm-unique",
+      "choix": [
+        "Environ 1/5 de la longueur développée",
+        "Environ 1/3 de la longueur développée",
+        "Environ 1/2 de la longueur développée",
+        "Environ la hauteur du premier étage"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m02",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Jusqu’à quel étage une échelle à coulisse deux plans permet-elle d’accéder ?",
+      "explication": "Les échelles à coulisse deux plans permettent d’atteindre le 1er et le 2ème étage d’un bâtiment.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 21 — § 1.2 Les échelles à coulisse deux plans",
+      "type": "qcm-unique",
+      "choix": [
+        "Au rez-de-chaussée uniquement",
+        "Jusqu’au 6ème étage",
+        "Au 1er et au 2ème étage",
+        "Au 3ème et au 4ème étage"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m03",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Jusqu’à quel étage l’échelle à coulisse trois plans permet-elle d’accéder ?",
+      "explication": "L’échelle trois plans, utilisée quand les niveaux ne sont pas accessibles aux échelles deux plans ou aux MEA (courette intérieure), permet d’accéder au 4ème étage.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 30 — § 1.3.1 Description",
+      "type": "qcm-unique",
+      "choix": [
+        "Au 6ème étage",
+        "Au 2ème étage",
+        "Au 8ème étage",
+        "Au 4ème étage"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m04",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Combien de sapeurs-pompiers faut-il au minimum pour manœuvrer une échelle à coulisse trois plans ?",
+      "explication": "L’échelle trois plans se manœuvre a minima à deux binômes, sous la direction d’un chef d’agrès.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 31 — § 1.3.1 Description",
+      "type": "qcm-unique",
+      "choix": [
+        "Quatre (deux binômes)",
+        "Six",
+        "Trois",
+        "Deux (un binôme)"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m05",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Lors de l’ascension d’une échelle, il est recommandé de mettre les deux pieds sur le même échelon avant de poursuivre.",
+      "explication": "Il ne faut jamais mettre les deux pieds sur le même échelon ; on monte en cadence et sans saccades, dans un mouvement dissymétrique (bras droit avec jambe gauche, puis inversement).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 23 — § 1.2.2 Les manœuvres de base de l’échelle à coulisse grand modèle",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m06",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Laquelle de ces techniques de déplacement rapide d’une échelle n’est PAS citée par le GTO ?",
+      "explication": "Les trois possibilités sont : reploiement–transport–déploiement, port (courte distance, même hauteur) et rotation sur la façade.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 24 — § 1.2.3 Effectuer un déplacement rapide",
+      "type": "qcm-unique",
+      "choix": [
+        "Le port",
+        "Le traînage au sol",
+        "La rotation",
+        "Le reploiement – transport – déploiement"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m07",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Une plaque d’égout est un sol…",
+      "explication": "Sol interdit : il est formellement interdit d’y stabiliser l’échelle (plaque d’égout, bordure de trottoir, cave sous trottoir, parking sur dalle inférieur à 15 tonnes).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 41 — § 2.3.1 La surface portante",
+      "type": "qcm-unique",
+      "choix": [
+        "Autorisé avec cales",
+        "Instable",
+        "Interdit",
+        "Stable"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m08",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Un sol stable est un sol sur lequel peuvent circuler des véhicules poids lourd.",
+      "explication": "C’est la définition du GTO : route, parking, béton armé, voie échelle. L’échelle y est toujours stabilisée.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 40 — § 2.3.1 La surface portante",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m09",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Avec une ligne à forte tension, le risque électrique n’existe qu’en cas de contact direct avec les fils.",
+      "explication": "Le choc peut aussi avoir lieu en s’approchant des fils (amorçage ou arc électrique, favorisé par l’ionisation du milieu : pluie, brouillard, fumées).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m10",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "La distance de sécurité par rapport aux lignes électriques doit être augmentée s’il pleut ou si une lance est établie à proximité.",
+      "explication": "Le GTO l’indique expressément ; il recommande aussi, si possible, de choisir un positionnement très largement dégagé de toute ligne haute tension.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m11",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "À quoi servent les cônes de Lubeck dans la mise en œuvre d’un MEA ?",
+      "explication": "Il est important de matérialiser, au moyen de cônes de Lubeck, l’espace dans lequel évoluera la tourelle.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 39 — § 2.3 L’environnement échelle",
+      "type": "qcm-unique",
+      "choix": [
+        "À baliser l’itinéraire de repli des victimes",
+        "À signaler la présence d’une ligne électrique aérienne",
+        "À caler les stabilisateurs sur sol instable",
+        "À matérialiser l’espace dans lequel évoluera la tourelle"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m12",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Lequel de ces éléments ne fait PAS partie de ceux qui conditionnent la réalisation des sauvetages ?",
+      "explication": "Les éléments sont : l’environnement, la victime, le sauveteur/matériel et le temps.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 55 — § 1.2 Les principes d’exécution",
+      "type": "qcm-unique",
+      "choix": [
+        "Le coût du matériel",
+        "L’environnement",
+        "La victime",
+        "Le temps"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m13",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Qui décide des évacuations, sur proposition du COS ?",
+      "explication": "Les décisions d’évacuation relèvent du DOS, sur proposition du COS ; leur réalisation peut être confiée aux forces de l’ordre.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 55 — Chapitre 2 – § 1.1 (décisions d’évacuation)",
+      "type": "qcm-unique",
+      "choix": [
+        "Le chef d’agrès du premier engin arrivé",
+        "Le directeur des opérations de secours",
+        "Le maire de la commune concernée, seul",
+        "Le chef du CODIS ou son représentant"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m14",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Le COS peut agir sur la source et sur le flux de danger, mais aussi sur…",
+      "explication": "Actions possibles : sur la source (couper le gaz, attaquer le foyer), sur le flux de danger (désenfumage, moyen hydraulique) et/ou sur la cible (évacuation, confinement).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 56-57 — § 1.2.2 L’analyse des facteurs « moyens disponibles »",
+      "type": "qcm-unique",
+      "choix": [
+        "L’environnement",
+        "Le sauveteur",
+        "La cible",
+        "Le temps"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m15",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Lors d’un feu de forêt, que doit demeurer la règle pour les structures en dur ?",
+      "explication": "Lors des feux de forêts et d’espaces naturels, le confinement doit demeurer la règle pour les structures en dur ; l’évacuation limitée et accompagnée reste l’exception.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 54 — § 1.1.3 Le cas des feux de forêts",
+      "type": "qcm-unique",
+      "choix": [
+        "L’évacuation générale",
+        "L’évacuation par les forces de l’ordre",
+        "Le repli vers un ERP voisin",
+        "Le confinement"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m16",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Les équipements du LSPCC sont principalement des EPI de quelle catégorie ?",
+      "explication": "Le lot de sauvetage est composé principalement d’EPI de catégorie III, destinés à la protection contre les chutes de hauteur.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 45 — § 3.1 La composition du lot de sauvetage",
+      "type": "qcm-unique",
+      "choix": [
+        "La catégorie III",
+        "La catégorie I",
+        "La catégorie II",
+        "La catégorie IV"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m17",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Le facteur de chute est le rapport entre la hauteur de chute et la longueur de quoi, qui amortit la chute ?",
+      "explication": "Fc = hauteur de chute (H) / longueur de corde qui amortit la chute (L).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 69 — § 3.1.1 Le facteur de chute",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "corde",
+        "la corde",
+        "longueur de corde",
+        "la longueur de corde"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m18",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Un facteur de chute supérieur à 1 est simplement à éviter.",
+      "explication": "Les facteurs supérieurs à 1 sont interdits ; seuls les facteurs égaux à 1 sont à éviter.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 69 — § 3.1.1 Le facteur de chute",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m19",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel phénomène risque-t-on si l’on n’est pas exactement sous le point d’ancrage lors d’une chute ?",
+      "explication": "Si l’utilisateur est décalé par rapport au point d’ancrage, il risque un effet pendulaire ; les lésions par collision peuvent être graves.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 70 — § 3.1.2 L’effet pendulaire",
+      "type": "qcm-unique",
+      "choix": [
+        "Un syndrome du harnais immédiat",
+        "Un effet pendulaire",
+        "Un facteur de chute nul",
+        "Un frottement corde sur corde"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m20",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Le syndrome de suspension peut aboutir, en quelques minutes, à une perte de connaissance puis au décès sans prise en charge.",
+      "explication": "Une suspension inerte et prolongée dans un harnais peut réduire voire arrêter le retour veineux : perte de connaissance en quelques minutes, décès en l’absence de prise en charge.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 70 — § 3.1.3 Le syndrome de suspension",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m21",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Une échelle à main ou un outil de forcement constitue un ancrage de type…",
+      "explication": "Ancrage naturel : arbres, rocher. Structurel : poutre, pilier, engin, mobilier urbain. Artificiel : tout ce qui est mis par l’homme (échelle à main, outil de forcement, étais).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 73 — § 3.2.1 L’ancrage",
+      "type": "qcm-unique",
+      "choix": [
+        "Naturel",
+        "Mobile",
+        "Artificiel",
+        "Structurel"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m22",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "En cas de doute sur la fiabilité d’un ancrage, on se contente d’en vérifier visuellement la solidité.",
+      "explication": "Quelle que soit la nature de l’ancrage, en cas de doute celui-ci doit être multiplié, en répartissant l’effort sur l’ensemble des points.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 73 — § 3.2.1 L’ancrage",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m23",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel agrès du lot de sauvetage doit toujours être utilisé en point fixe ?",
+      "explication": "Parmi les règles de mise en œuvre : toujours utiliser le huit descendeur en point fixe.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 76 — § 3.4 Les techniques de mise en œuvre",
+      "type": "qcm-unique",
+      "choix": [
+        "La poulie mobile",
+        "Le harnais cuissard",
+        "Le triangle d’évacuation",
+        "Le huit descendeur"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m24",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel agrès permet d’écarter la victime de la façade lors d’un sauvetage par l’extérieur ?",
+      "explication": "La commande (30 m, diamètre 7 mm) permet d’écarter la victime de la façade ; elle est accrochée à l’anneau dorsal du harnais.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.11 La commande",
+      "type": "qcm-unique",
+      "choix": [
+        "La commande",
+        "La liaison personnelle",
+        "Le trait",
+        "La cordelette"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m25",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Dans une excavation, quand le port de l’ARI est-il obligatoire ?",
+      "explication": "Le port de l’ARI est obligatoire lorsqu’on redoute une atmosphère viciée ; le contrôle préalable se fait au détecteur de gaz.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 81 — § 3.4.3 Le sauvetage dans les puits, fosses ou en excavation",
+      "type": "qcm-unique",
+      "choix": [
+        "Dès que la profondeur de l’excavation dépasse deux mètres de profondeur",
+        "Quand on redoute une atmosphère viciée, après contrôle au détecteur de gaz",
+        "Uniquement lorsque la victime est inconsciente et ne répond plus",
+        "Jamais, le détecteur de gaz suffit à garantir l’absence de danger"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m26",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "L’échelle à crochets peut s’utiliser appuyée sur les pieds des montants, comme une échelle à coulisse.",
+      "explication": "Elle s’utilise généralement suspendue par ses crochets, jamais appuyée ou posée sur les pieds des montants (le GTO l’indique au début du § 4).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 82 — Chapitre 3 – § 4. L’utilisation de l’échelle à crochets",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m27",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Si l’échelle à crochets ne tient plus que sur une pointe, que doit faire le sapeur-pompier ?",
+      "explication": "Il est plus dangereux de quitter l’échelle à crochets que de terminer la progression (ascension ou descente) sur une seule pointe.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 84 — § 4.1.3 Situation où l’échelle est sur une pointe",
+      "type": "qcm-unique",
+      "choix": [
+        "Redescendre brutalement en glissant le long des montants",
+        "Sauter sur le balcon voisin pour rejoindre la victime",
+        "Terminer sa progression sans sauter ni se rattraper",
+        "Se rattraper à un élément de façade pour se stabiliser"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m28",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel agrès permet de hisser du matériel complémentaire (lance, ARI…) lors de l’ascension sur échelle à crochets ?",
+      "explication": "La commande peut servir à hisser le LSPCC dans un second temps, ainsi qu’un matériel complémentaire (lance, ARI…).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 86 — § 4.2.3 La victime est invalide ou inconsciente",
+      "type": "qcm-unique",
+      "choix": [
+        "La liaison personnelle",
+        "Le frein de charge",
+        "Le trait",
+        "La commande"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m29",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Que fait-on en premier sur un équipier allongé sur le ventre lors de l’abordage ?",
+      "explication": "L’abordage commence par retourner le sauveteur s’il est sur le ventre, puis stopper l’alarme du détecteur d’immobilité, vérifier la conscience, l’air dans le masque et la pression.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 111 — Chapitre 4 – § 2. L’abordage du sauveteur",
+      "type": "qcm-unique",
+      "choix": [
+        "On le retourne",
+        "On le déplace immédiatement vers la sortie",
+        "On lui retire le harnais de son ARI",
+        "On lui retire son casque"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m30",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Pourquoi stoppe-t-on l’alarme du détecteur d’immobilité d’un équipier à terre ?",
+      "explication": "L’alarme est stoppée afin d’écouter ce que l’équipier pourrait dire ou de passer un message de détresse à la radio.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 111 — Chapitre 4 – § 2. L’abordage du sauveteur",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour désactiver le by-pass de son appareil respiratoire",
+        "Pour l’écouter ou passer un message de détresse radio",
+        "Pour économiser la réserve d’air de l’équipier à terre",
+        "Pour éviter de déclencher la sonde thermique de sa balise"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m31",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Dans le message de détresse « NELAR », que signifie la lettre A ?",
+      "explication": "NELAR : Nom (du binôme), Engin d’affectation, Localisation, Air restant, Renfort.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 115 — Chapitre 4 – § 3.1 L’évaluation et la stabilisation d’un équipier",
+      "type": "qcm-unique",
+      "choix": [
+        "Alerte",
+        "Accès",
+        "Air restant",
+        "Assistance"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m32",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Le sapeur-pompier devenu victime est une « victime particulière » qui ne peut pas être prise en charge comme une victime traditionnelle.",
+      "explication": "Son équipement (ARI, tenue de feu, ceinturon), sa localisation et sa formation imposent des techniques et procédures spécifiques d’extraction.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 110 — Chapitre 4 – § 1. Généralités",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m33",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Quel est le but du « packaging » d’un équipier blessé ou inconscient ?",
+      "explication": "On passe la sangle ventrale de l’ARI sous la cuisse et on serre les bretelles dorsales : le harnais de l’ARI fait corps avec la victime, ce qui facilite l’extraction.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 112 — Chapitre 4 – § 2. L’abordage du sauveteur",
+      "type": "qcm-unique",
+      "choix": [
+        "Le protéger des projections d’eau pendant l’extraction",
+        "Immobiliser sa colonne vertébrale avant tout déplacement",
+        "Lui retirer son ARI et sa tenue avant de l’extraire",
+        "Le préparer au déplacement si l’extraction est complexe"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-m34",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "modere",
+      "enonce": "Lequel de ces outils est le plus complet et fait progresser les doctrines et les techniques ?",
+      "explication": "Le PEX rend compte succinctement d’une intervention (faits, difficultés, enseignements) ; le RETEX, plus complet, permet de faire progresser les doctrines et techniques.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 132 — Chapitre 5 – § 3. Les partages d’expérience et les retours d’expérience",
+      "type": "qcm-unique",
+      "choix": [
+        "Le retour d’expérience (RETEX)",
+        "Le débriefing à chaud",
+        "Le partage d’expérience (PEX)",
+        "Le défusing"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d01",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur déployée d’une échelle à coulisse grand modèle ?",
+      "explication": "Tableau des échelles à mains : coulisse grand modèle = 5 m reployée, 9 m déployée, 33 kg, manœuvre par une équipe.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "14,30 mètres",
+        "9 mètres",
+        "4,25 mètres",
+        "5,60 mètres"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d02",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel poids est indiqué pour une échelle à coulisse trois plans ?",
+      "explication": "Coulisse trois plans : 5,60 m reployée, 14,30 m déployée, 75 kg, manœuvre par deux équipes.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "20 kg",
+        "33 kg",
+        "75 kg",
+        "55 kg"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d03",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel poids est indiqué pour une échelle à coulisse grand modèle ?",
+      "explication": "Coulisse grand modèle : 33 kg (petit modèle : 20 kg ; trois plans : 75 kg).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "75 kg",
+        "45 kg",
+        "20 kg",
+        "33 kg"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d04",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur reployée d’une échelle à crochets pliable ?",
+      "explication": "Crochets pliables : 2,40 m reployée, 4,25 m déployée, 9 kg.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "2,40 mètres",
+        "5 mètres",
+        "3,60 mètres",
+        "4,25 mètres"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d05",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur déployée d’une échelle à crochets, en mètres ?",
+      "explication": "Échelle à crochets : 4,25 m déployée pour 8 kg (la version pliable pèse 9 kg).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "4,25",
+        "4.25",
+        "4,25 m",
+        "4,25 mètres",
+        "4,25m"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d06",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Pour une échelle placée en itinéraire de secours, combien de grands pas depuis la façade faut-il pour le 1er étage ?",
+      "explication": "En itinéraire de secours, le piétage est de 4 grands pas pour le 1er étage et de 5 grands pas pour le 2ème étage.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 22 — § 1.2.1 Description (note 4)",
+      "type": "qcm-unique",
+      "choix": [
+        "2 grands pas",
+        "4 grands pas",
+        "6 grands pas",
+        "3 grands pas"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d07",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle distance de sécurité minimale doit-on respecter d’une ligne basse tension (BT) ?",
+      "explication": "Distances impératives : 1 m (BT), 3 m (tramway, caténaires SNCF, HTA), 5 m (HTB).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "5 mètres",
+        "3 mètres",
+        "1 mètre",
+        "10 mètres"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d08",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle distance de sécurité minimale doit-on respecter d’une ligne HTA ?",
+      "explication": "Lignes HTA : 3 mètres au minimum (comme pour les lignes de tramway et les caténaires SNCF).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "10 mètres",
+        "5 mètres",
+        "1 mètre",
+        "3 mètres"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d09",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle distance de sécurité minimale doit-on respecter d’une ligne HTB ?",
+      "explication": "Lignes HTB (plus de 50 000 V) : 5 mètres au minimum.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "5 mètres",
+        "8 mètres",
+        "3 mètres",
+        "1 mètre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d10",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle distance de sécurité minimale doit-on respecter des caténaires SNCF ?",
+      "explication": "Caténaires SNCF : 3 mètres, comme pour les lignes aériennes de contact des tramways.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "2 mètres",
+        "3 mètres",
+        "5 mètres",
+        "1 mètre"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d11",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel mode de travail d’une échelle aérienne donne la portée maximale, sans risque de chute d’objets sur la cabine ?",
+      "explication": "Axe arrière : portée maximale et pas de risque de chute sur la cabine, mais stationnement en marche arrière et temps de pivotement maximum.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 43 — § 2.4.2 Le travail en axe arrière",
+      "type": "qcm-unique",
+      "choix": [
+        "Le travail en axe avant",
+        "Le travail en pivotement à 45°",
+        "Le travail en axe arrière",
+        "Le travail en pivotement à 90°"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d12",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel est l’inconvénient du travail en axe avant ?",
+      "explication": "En axe avant, la portée est réduite, l’angle de dressage inférieur à 20° est impossible (sauf dernier plan articulé) et la cabine est exposée aux chutes de gravats.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 43 — § 2.4.1 Le travail en axe avant",
+      "type": "qcm-unique",
+      "choix": [
+        "Le temps de pivotement est maximal (perte de temps)",
+        "Le stationnement se fait obligatoirement en marche arrière",
+        "Le travail se fait toujours sur un seul stabilisateur",
+        "La portée est diminuée par la longueur cabine-tourelle"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d13",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle est la longueur minimale de corde du lot de sauvetage « échelle » ?",
+      "explication": "Corde semi-statique de 30 m pour le lot engin et de 60 m pour le lot échelle.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 45 — § 3.1.2 La corde",
+      "type": "qcm-unique",
+      "choix": [
+        "60 mètres",
+        "45 mètres",
+        "100 mètres",
+        "30 mètres"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d14",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel est le rôle de la poulie de mouflage ?",
+      "explication": "La poulie fixe dévie la corde ; la poulie mobile (mouflage) démultiplie la force motrice en divisant le poids de la charge par deux.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 47 — § 3.1.6 La poulie",
+      "type": "qcm-unique",
+      "choix": [
+        "Réguler la descente par augmentation de la friction",
+        "Démultiplier la force en divisant la charge par deux",
+        "Dévier la corde sans démultiplier l’effort de traction",
+        "Stopper la descente de la charge en bloquant la corde"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d15",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "À quoi sert le frein de charge ?",
+      "explication": "Le frein de charge régule la descente par augmentation de la force de friction et permet d’assurer une personne lors des progressions avec risque de chute.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 46 — § 3.1.3 Le frein de charge",
+      "type": "qcm-unique",
+      "choix": [
+        "À relier deux anneaux de sangle cousus entre eux",
+        "À écarter la victime de la façade pendant la descente",
+        "À réguler la descente par augmentation de la friction",
+        "À dévier la corde sur un angle vif ou une arête"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d16",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Qu’appelle-t-on le « brin dormant » ?",
+      "explication": "La vigilance doit porter sur les frottements, notamment sur le brin qui n’est pas en mouvement, appelé « brin dormant ».",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 46 — § 3.1.2 La corde",
+      "type": "qcm-unique",
+      "choix": [
+        "L’extrémité de corde terminée par un nœud de huit double",
+        "Le brin de corde tendu par la charge",
+        "Le brin passant dans la poulie",
+        "Le brin de corde qui n’est pas en mouvement"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d17",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Les protections de corde ne sont nécessaires que lorsque des arêtes vives sont avérées.",
+      "explication": "Le GTO impose des protections de corde systématiques, avec une attention particulière au conditionnement de la corde pour son bon déroulement.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 46 — § 3.1.2 La corde",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d18",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel matériel permet l’évacuation rapide d’une victime, à la montée comme à la descente, et peut équiper une victime inconsciente en urgence absolue ?",
+      "explication": "Le triangle d’évacuation (un par lot engin, optionnel mais recommandé dans le lot échelle) permet une évacuation rapide ; en urgence absolue il peut équiper une victime inconsciente.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 47 — § 3.1.8 Le triangle d’évacuation à bretelles",
+      "type": "qcm-unique",
+      "choix": [
+        "Le triangle d’évacuation à bretelles",
+        "La planche de sauvetage et ses sangles",
+        "Le harnais cuissard de sauvetage",
+        "Le brancard souple de transport"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d19",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Un mousqueton à verrouillage automatique doit être employé lors de l’encordement sternal du triangle d’évacuation.",
+      "explication": "Précaution du GTO : mousqueton à verrouillage automatique pour l’encordement sternal ; les attaches sont utilisées de façon symétrique selon la corpulence.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 47 — § 3.1.8 Le triangle d’évacuation à bretelles",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d20",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Les cordelettes peuvent servir à confectionner des amarrages.",
+      "explication": "Elles ne doivent pas être utilisées pour les amarrages : elles servent à réaliser des poignées de préhension avec un nœud autobloquant.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.9 Les cordelettes",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d21",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Lequel de ces signes impose une attention particulière à la corde ?",
+      "explication": "Sont cités : exposition à une atmosphère corrosive, souillure, brûlure, coupure de gaine, réduction de diamètre, perte de souplesse localisée, hernie de l’âme.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 49 — § 3.2.3 Les causes de réformes immédiates",
+      "type": "qcm-unique",
+      "choix": [
+        "Un retournement de la corde lors de sa remise dans le sac",
+        "Une perte de souplesse localisée ou une hernie de l’âme",
+        "Un séchage à l’ombre et à plat après un lavage à l’eau douce",
+        "Un lavage à l’eau douce à 30 °C maximum, sans détergent"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d22",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Que contrôle-t-on lors des vérifications tactiles avant l’emploi ?",
+      "explication": "Vérifications tactiles : corps étrangers dans les fibres synthétiques, écrasement de l’âme de la corde, abrasion ou usure de la gaine.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.2.1 Avant l’emploi",
+      "type": "qcm-unique",
+      "choix": [
+        "La couleur de la gaine et celle du sac de transport",
+        "Les marquages gravés sur la poulie et les connecteurs",
+        "Corps étrangers, écrasement de l’âme et usure de la gaine",
+        "La longueur exacte de la corde, mesurée au centimètre"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d23",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "L’amortissement de la chute d’une personne, quelle que soit la hauteur, peut entraîner après contrôle la réforme de la corde, du harnais ou des anneaux cousus.",
+      "explication": "Le GTO le précise dans les causes de réforme immédiate des agrès en fibres synthétiques.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 49 — § 3.2.3 Les causes de réformes immédiates",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d24",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelles conditions doit remplir un véhicule pour être considéré comme point d’ancrage ?",
+      "explication": "Un véhicule est un ancrage si le moteur est arrêté (clé enlevée), une vitesse engagée, le frein de parc serré et les roues calées.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 73 — § 3.2.1 L’ancrage",
+      "type": "qcm-unique",
+      "choix": [
+        "Moteur au ralenti, point mort, frein de parc serré, roues calées",
+        "Moteur arrêté, point mort, frein de parc desserré, roues libres",
+        "Moteur arrêté et clé retirée, vitesse engagée, frein de parc desserré, roues calées",
+        "Moteur arrêté et clé retirée, vitesse engagée, frein de parc serré, roues calées"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d25",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Dans quel cas l’équipier peut-il servir de point fixe ?",
+      "explication": "Cette manœuvre spécifique est garante de rapidité : le chef d’agrès doit alors participer à la mise au vide de la victime.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 73, 78 — § 3.2.1 L’ancrage / § 3.4.2",
+      "type": "qcm-unique",
+      "choix": [
+        "Sans ancrage disponible, ou si l’urgence rend tout amarrage impossible",
+        "Uniquement lorsqu’un harnais cuissard de rechange est disponible",
+        "Dès que la hauteur de chute potentielle dépasse dix mètres",
+        "Jamais, cette manœuvre est strictement interdite par le GTO"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d26",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "La technique la plus simple et la plus sécuritaire est à rechercher ; il suffit parfois de descendre la victime de quelques mètres.",
+      "explication": "Le GTO le rappelle avant de présenter les techniques de mise en œuvre du LSPCC.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 76 — § 3.4 Les techniques de mise en œuvre",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d27",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Une fois la charge en tension sur le dispositif, que fait-on avant de poursuivre la descente ?",
+      "explication": "Vérification obligatoire : comportement des amarrages, des agrès sous tension, zones de frottement et test du frein de charge sur quelques centimètres.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 76 — § 3.4 Les techniques de mise en œuvre",
+      "type": "qcm-unique",
+      "choix": [
+        "On relâche la charge pour tester la résistance de la corde au sol",
+        "On observe les amarrages et on teste le frein sur quelques centimètres",
+        "On démonte l’amarrage pour le contrôler visuellement de près",
+        "On double la corde par précaution sans autre vérification"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d28",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Laquelle de ces techniques n’est PAS citée pour la mise en sécurité des personnes à mobilité réduite ?",
+      "explication": "Le GTO présente : le « porter », le « fauteuil », la « chaise d’évacuation » et le « plan dur, sangle araignée ».",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 104-106 — § 7.1 Les personnes à mobilité réduite",
+      "type": "qcm-unique",
+      "choix": [
+        "La technique du « porter »",
+        "La technique de la « chaise d’évacuation »",
+        "La technique du « berceau »",
+        "La technique du « fauteuil »"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d29",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Il est important de verrouiller les roues du fauteuil lors de la manipulation de la victime dans la cage d’escalier.",
+      "explication": "Précaution du GTO pour la mise en sécurité des PMR ; le binôme doit aussi adapter sa posture pour limiter les troubles musculo-squelettiques.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 104 — § 7.1 Les personnes à mobilité réduite",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d30",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Comment s’effectuent les évacuations de personnes à caractère bariatrique ?",
+      "explication": "En fonction des ressources des SIS : techniques spécifiques des unités spécialisées comme le SMPM, ou MEA doté d’une civière bariatrique.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 107 — § 7.2 Les interventions à caractère bariatrique",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement par le lot de sauvetage et de protection contre les chutes",
+        "Uniquement par l’échelle à coulisse trois plans et des sangles de brancard",
+        "Uniquement par un portage à quatre mains, sans aucun matériel spécifique",
+        "Par des techniques d’unités spécialisées (SMPM) ou un MEA à civière bariatrique"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d31",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "La technique avec la hache Halligan tool est très efficace dans la montée ou la descente d’un escalier.",
+      "explication": "Le manche de la hache est engagé dans les bretelles du dossard : traction avec un support rigide.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 5.1 La technique avec la hache Halligan tool",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d32",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Dans la technique du « tirer-pousser », quels mots prononcent les sauveteurs ?",
+      "explication": "Le premier sauveteur (à la tête) tire et dit « Prêt » ; le second (à l’arrière) pousse sur la cuisse en disant « Go ».",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 124 — § 5.3 La technique du « tirer-pousser »",
+      "type": "qcm-unique",
+      "choix": [
+        "« Prêt » pour le premier, « Go » pour le second",
+        "« Un, deux, trois » en chœur",
+        "« Prêt » pour le second, « Go » pour le premier",
+        "« Attention » puis « Tirez »"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d33",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Dans la traction parallèle, comment chaque sauveteur saisit-il la bretelle de l’ARI ?",
+      "explication": "Les deux sauveteurs se placent en parallèle au niveau de la tête ; chacun agrippe une bretelle du côté de sa main.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 123 — § 5.2 La technique de la traction parallèle",
+      "type": "qcm-unique",
+      "choix": [
+        "Les deux avec la main gauche",
+        "Celui de gauche avec la main gauche, celui de droite avec la main droite",
+        "Chacun avec ses deux mains sur la même bretelle",
+        "Celui de gauche avec la main droite, celui de droite avec la main gauche"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d34",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quel est l’avantage du « tirer-pousser » ?",
+      "explication": "Ces techniques sont utiles lorsqu’il faut rester en position basse (structure basse, plafond de fumées, etc.).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 124 — § 5.3 La technique du « tirer-pousser »",
+      "type": "qcm-unique",
+      "choix": [
+        "Il permet de descendre un escalier à quatre sauveteurs sans effort",
+        "Il évite tout contact avec le harnais de l’ARI de la victime",
+        "Il s’utilise quand il faut rester en position basse (plafond de fumées…)",
+        "Il ne nécessite qu’un seul sauveteur pour tracter la victime"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-d35",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "difficile",
+      "enonce": "Quelle échelle utilise-t-on, avec les mêmes techniques que pour un MEA sans panier, pour sauver une victime ?",
+      "explication": "Les sauvetages réalisés avec l’échelle à coulisse trois plans relèvent des mêmes techniques que celles du MEA sans panier de secours.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 98 — § 6. L’utilisation de moyens élévateurs aériens ou échelle 3 plans",
+      "type": "qcm-unique",
+      "choix": [
+        "L’échelle à crochets",
+        "L’échelle à coulisse petit modèle",
+        "L’échelle remorquable",
+        "L’échelle à coulisse trois plans"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h01",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Entre quelles valeurs se situe le piétage d’une échelle à coulisse trois plans ?",
+      "explication": "Le chef d’agrès détermine le piétage, égal à 1/3 de la longueur développée, soit un piétage compris entre 2 m et 5 m.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 32 — § 1.3.2 Les manœuvres de base de l’échelle 3 plans",
+      "type": "qcm-unique",
+      "choix": [
+        "Entre 2 m et 5 m",
+        "Entre 5 m et 8 m",
+        "Entre 3 m et 4 m",
+        "Entre 1 m et 2 m"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h02",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Pour une échelle en itinéraire de secours au 2ème étage, combien de grands pas faut-il depuis la façade ?",
+      "explication": "4 grands pas pour le 1er étage, 5 grands pas pour le 2ème étage.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 22 — § 1.2.1 Description (note 4)",
+      "type": "qcm-unique",
+      "choix": [
+        "3 grands pas",
+        "5 grands pas",
+        "7 grands pas",
+        "4 grands pas"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h03",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Laquelle de ces méthodes de vérification du piétage est citée par le GTO ?",
+      "explication": "On peut retenir la notion d’un pas par étage, le test du coude ou la technique des bras tendus.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 22 — § 1.2.1 Description",
+      "type": "qcm-unique",
+      "choix": [
+        "Le test du talon",
+        "Le test du genou",
+        "Le test du coude",
+        "Le test de la jugulaire"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h04",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quel poids est indiqué pour une échelle à crochets pliable ?",
+      "explication": "Échelle à crochets : 8 kg ; crochets pliables : 9 kg.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "20 kg",
+        "12 kg",
+        "8 kg",
+        "9 kg"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h05",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle est la longueur déployée d’une échelle à coulisse trois plans ?",
+      "explication": "Coulisse trois plans : 5,60 m reployée, 14,30 m déployée.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "14,30 mètres",
+        "12 mètres",
+        "5,60 mètres",
+        "9 mètres"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h06",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle est la longueur reployée d’une échelle à coulisse petit modèle ?",
+      "explication": "Coulisse petit modèle : 3,60 m reployée, 5,60 m déployée, 20 kg.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 18 — § 1. Les échelles à mains",
+      "type": "qcm-unique",
+      "choix": [
+        "2,40 mètres",
+        "3,60 mètres",
+        "5,60 mètres",
+        "5 mètres"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h07",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Sur combien de mètres au minimum le premier chef développe-t-il le 2ème plan d’une échelle trois plans avec le 1er trait ?",
+      "explication": "Au commandement « DÉVELOPPEZ » : le 1er chef développe le 2ème plan au moyen du 1er trait sur au moins 3 mètres, verrouille les parachutes puis amarre le trait à un échelon.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 33 — § 1.3.2 Les manœuvres de base de l’échelle 3 plans",
+      "type": "qcm-unique",
+      "choix": [
+        "Au moins 5 mètres",
+        "Au moins 1 mètre",
+        "Au moins 3 mètres",
+        "Exactement 2 mètres"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h08",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle atteinte maximale normalisée correspond à une échelle aérienne EPS 24 m ?",
+      "explication": "EPS 18 m : 18 m / 3 m ; EPS 24 m : 23,50 m / 6 m ; EPS 30 m : 28 m / 10 m (hauteur verticale / portée).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 35 — § 2.1 Les différents engins",
+      "type": "qcm-unique",
+      "choix": [
+        "23,50 m de hauteur verticale pour 10 m de portée",
+        "24 m de hauteur verticale pour 3 m de portée",
+        "28 m de hauteur verticale pour 6 m de portée",
+        "23,50 m de hauteur verticale pour 6 m de portée"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h09",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle atteinte maximale normalisée correspond à une échelle aérienne EPS 30 m ?",
+      "explication": "EPS 30 m : 28 m de hauteur verticale et 10 m de portée.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 35 — § 2.1 Les différents engins",
+      "type": "qcm-unique",
+      "choix": [
+        "28 m de hauteur verticale pour 10 m de portée",
+        "30 m de hauteur verticale pour 6 m de portée",
+        "28 m de hauteur verticale pour 3 m de portée",
+        "30 m de hauteur verticale pour 10 m de portée"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h10",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle atteinte maximale normalisée correspond à une échelle aérienne EPS 18 m ?",
+      "explication": "EPS 18 m : 18 m de hauteur verticale et 3 m de portée.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 35 — § 2.1 Les différents engins",
+      "type": "qcm-unique",
+      "choix": [
+        "16 m de hauteur verticale pour 3 m de portée",
+        "18 m de hauteur verticale pour 3 m de portée",
+        "20 m de hauteur verticale pour 3 m de portée",
+        "18 m de hauteur verticale pour 6 m de portée"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h11",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quel PTAC maximal la norme actuelle fixe-t-elle pour les échelles de 30 m ?",
+      "explication": "PTAC limité à 16 t pour les 30 m, 14 t pour les 24 m et 13 t pour les 18 m.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 41 — § 2.3.1 La surface portante",
+      "type": "qcm-unique",
+      "choix": [
+        "14 tonnes",
+        "18 tonnes",
+        "16 tonnes",
+        "13 tonnes"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h12",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Un parking sur dalle inférieure à quelle charge est un sol interdit pour stabiliser une échelle ?",
+      "explication": "Parmi les sols interdits : plaque d’égout, bordure de trottoir, cave sous trottoir, parking sur dalle inférieur à 15 tonnes.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 41 — § 2.3.1 La surface portante",
+      "type": "qcm-unique",
+      "choix": [
+        "10 tonnes",
+        "20 tonnes",
+        "30 tonnes",
+        "15 tonnes"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h13",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle plage de tension correspond à la basse tension (BT) dans le GTO ?",
+      "explication": "BT = 240 / 400 V ; HTA = 1 000 à 20 000 V ; HTB > 50 000 V.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "240 / 400 volts",
+        "25 000 volts",
+        "Plus de 50 000 volts",
+        "1 000 à 20 000 volts"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h14",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle masse suppose-t-on par personne pour la charge d’un MEA ?",
+      "explication": "La charge par personne résulte d’une masse supposée de 90 kg par personne.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 38 — § 2.2 La terminologie commune",
+      "type": "qcm-unique",
+      "choix": [
+        "75 kg",
+        "90 kg",
+        "80 kg",
+        "100 kg"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h15",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Pourquoi le pivotement en angle intermédiaire à 45° est-il une position défavorable ?",
+      "explication": "En pivotement à 45° : temps de pivotement variable et travail sur un seul stabilisateur.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 44 — § 2.4.4 Les positions défavorables",
+      "type": "qcm-unique",
+      "choix": [
+        "Le stationnement se fait obligatoirement en marche arrière et lentement",
+        "La portée est minimale et la cabine est exposée aux chutes de gravats",
+        "Le temps de pivotement est variable et un seul stabilisateur travaille",
+        "L’échelle ne peut plus pivoter du tout dans cette position précise"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h16",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quel diamètre a la corde du lot de sauvetage ?",
+      "explication": "Corde semi-statique d’un diamètre de 12 à 13 mm, gaine + âme, terminée par un nœud de huit double.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 45 — § 3.1.2 La corde",
+      "type": "qcm-unique",
+      "choix": [
+        "14 à 16 mm",
+        "8 à 9 mm",
+        "10 à 11 mm",
+        "12 à 13 mm"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h17",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien d’anneaux de sangle cousus de 80 cm comporte le lot « échelle » ?",
+      "explication": "Anneaux de 80 cm : 3 par lot engin, 6 par lot échelle. Anneaux de 150 cm : 3 par lot engin et 3 par lot échelle.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 46 — § 3.1.4 Les anneaux de sangle cousus",
+      "type": "qcm-unique",
+      "choix": [
+        "6",
+        "3",
+        "4",
+        "9"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h18",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien de mousquetons à vis comporte le lot « engin » ?",
+      "explication": "Lot engin : 6 mousquetons à vis + 1 automatique. Lot échelle : 9 à vis + 1 automatique.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 46 — § 3.1.5 Les connecteurs",
+      "type": "qcm-unique",
+      "choix": [
+        "3 (plus 1 à fermeture automatique)",
+        "6 (plus 1 à fermeture automatique)",
+        "9 (plus 1 à fermeture automatique)",
+        "12 (plus 2 à fermeture automatique)"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h19",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien de harnais comporte le lot « échelle » ?",
+      "explication": "Un harnais par lot engin et deux par lot échelle.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 47 — § 3.1.7 Le harnais",
+      "type": "qcm-unique",
+      "choix": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h20",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle est la longueur des cordelettes optionnelles du lot de sauvetage ?",
+      "explication": "Les cordelettes ont un diamètre inférieur à celui de la corde et mesurent de 50 à 60 cm.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.9 Les cordelettes",
+      "type": "qcm-unique",
+      "choix": [
+        "80 cm",
+        "1 à 1,50 m",
+        "20 à 30 cm",
+        "50 à 60 cm"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h21",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien de tours minimum faut-il autour de la corde de travail pour un nœud autobloquant efficace ?",
+      "explication": "Trois tours (minimum), brins parallèles, sont nécessaires pour un nœud autobloquant efficace.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.9 Les cordelettes",
+      "type": "qcm-unique",
+      "choix": [
+        "Trois",
+        "Cinq",
+        "Un seul",
+        "Deux"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h22",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelles sont les dimensions de la commande ?",
+      "explication": "La commande, tressée, mesure 30 m pour 7 mm et porte un mousqueton à chaque extrémité ; elle peut aussi servir d’appareil de mesure pour estimer une hauteur.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.11 La commande",
+      "type": "qcm-unique",
+      "choix": [
+        "60 mètres de longueur pour 10 mm de diamètre",
+        "30 mètres de longueur pour 7 mm de diamètre",
+        "15 mètres de longueur pour 7 mm de diamètre",
+        "30 mètres de longueur pour 12 mm de diamètre"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h23",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle face d’un tuyau utilisé en protection de corde doit être au contact de la corde ?",
+      "explication": "La corde doit être en contact avec la face toilée : la paroi interne lisse s’échauffe vite et fond, altérant les fibres.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 48 — § 3.1.10 La protection de corde",
+      "type": "qcm-unique",
+      "choix": [
+        "La paroi interne lisse",
+        "Peu importe, les deux sont équivalentes",
+        "La face toilée",
+        "La face caoutchoutée"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h24",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "À quelle température maximale peut-on laver une corde souillée ?",
+      "explication": "Lavage à l’eau douce à 30 °C maxi, sans détergent, puis séchage à plat et à l’ombre.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 49 — § 3.2.2 Après l’emploi",
+      "type": "qcm-unique",
+      "choix": [
+        "20 °C avec un détergent neutre dilué",
+        "40 °C avec un détergent doux (type savon)",
+        "60 °C sans détergent, séchage au soleil",
+        "30 °C maximum, à l’eau douce et sans détergent"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h25",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quel est le temps de gonflage généralement indiqué pour un matelas de sauvetage ?",
+      "explication": "Le temps de gonflage complet dépend du volume du matelas : il est généralement compris entre 40 secondes et quelques minutes.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 50 — § 4.1 Le matelas de sauvetage",
+      "type": "qcm-unique",
+      "choix": [
+        "De 40 secondes à quelques minutes",
+        "Environ dix minutes au minimum",
+        "Moins de dix secondes au total",
+        "Exactement deux minutes trente"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h26",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle durée de conditionnement est donnée pour la planche de sauvetage ?",
+      "explication": "Le conditionnement est relativement rapide (environ 1 min 20), mais la poignée d’extraction de l’ARI reste la technique à privilégier pour soustraire une victime d’un danger immédiat.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 51 — § 4.2 La planche de sauvetage",
+      "type": "qcm-unique",
+      "choix": [
+        "Environ 30 secondes",
+        "Environ 1 min 20",
+        "Environ 5 minutes",
+        "Environ 3 minutes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h27",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Le matériel électro-secours permet d’opérer en présence de courants pouvant atteindre…",
+      "explication": "Le matériel isolant (tabouret, chaussons ou bottes, gants, perche isolante, pince coupante) permet d’opérer jusqu’à 25 000 V.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 52 — § 4.4 Le matériel électro-secours",
+      "type": "qcm-unique",
+      "choix": [
+        "400 V",
+        "50 000 V",
+        "25 000 V",
+        "1 000 V"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h28",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quel angle maximal est préconisé entre les deux anneaux de sangle d’un amarrage sur plusieurs ancrages ?",
+      "explication": "L’angle entre les deux anneaux influe sur la sollicitation des points d’ancrage : il est préconisé de ne pas dépasser 90°.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 74 — § 3.2.2 L’amarrage",
+      "type": "qcm-unique",
+      "choix": [
+        "45°",
+        "150°",
+        "120°",
+        "90°"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h29",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quelle hauteur minimale doit séparer le frein de charge du point d’appui au passage dans le vide ?",
+      "explication": "Cette hauteur doit obligatoirement être supérieure ou égale à 20 cm.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 78 — § 3.4.2 Le sauvetage ou la mise en sécurité d’une personne par l’extérieur",
+      "type": "qcm-unique",
+      "choix": [
+        "Supérieure ou égale à 20 centimètres",
+        "Inférieure à 20 centimètres",
+        "Supérieure ou égale à 50 centimètres",
+        "Exactement 1 mètre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h30",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Quand l’équipier sert de point fixe pour la descente, dans quelle position se place-t-il ?",
+      "explication": "L’équipier, muni du harnais équipé du descendeur, est allongé, les jambes à 90° contre le mur, et contrôle la descente.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 78 — § 3.4.2 Le sauvetage ou la mise en sécurité d’une personne par l’extérieur",
+      "type": "qcm-unique",
+      "choix": [
+        "Debout, accroché à la rambarde",
+        "Allongé, les jambes à 90° contre le mur",
+        "Assis dos au mur, jambes tendues",
+        "À genoux, penché vers le vide"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h31",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Lors de la mise au vide, une victime inconsciente est portée par un seul sauveteur, tête en avant, face vers le haut.",
+      "explication": "Elle est portée, dans la mesure du possible, par 2 sauveteurs, pieds en avant, face vers le sol. Le frein de charge doit être sécurisé en anticipant le mou nécessaire.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 76 — § 3.4 Les techniques de mise en œuvre",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h32",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans la technique à trois sapeurs-pompiers sur échelle, qui tient les chevilles de la victime ?",
+      "explication": "Le binôme près de la victime la saisit sous les épaules et à la ceinture ; le sapeur-pompier sur l’échelle tient les chevilles.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 90-91 — § 5.2.1 La technique à trois sapeurs-pompiers",
+      "type": "qcm-unique",
+      "choix": [
+        "Le chef d’agrès depuis la cour",
+        "Le quatrième sapeur-pompier au sol",
+        "Le sapeur-pompier situé sur l’échelle",
+        "Le sapeur-pompier proche de l’ouvrant"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h33",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Pour l’évacuation d’un équipier sur échelle « pieds en avant », que fait-on au préalable ?",
+      "explication": "Dans la technique pieds en avant (trois sauveteurs), l’ARI de l’équipier à descendre est préalablement retiré.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 125 — § 5.4.1 La technique : pieds en avant",
+      "type": "qcm-unique",
+      "choix": [
+        "On le sangle sur un plan dur horizontal",
+        "On retire sa tenue de feu et son casque",
+        "On le place en PLS sur l’échelle de coulisse",
+        "On retire l’ARI de l’équipier à descendre"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h34",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Combien de pompiers au minimum faut-il pour la remontée dans la technique du « Nance drill » ?",
+      "explication": "Il faut tirer chaque brin du tuyau de façon coordonnée ; un minimum de 4 pompiers est nécessaire.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "qcm-unique",
+      "choix": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h35",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans le « Nance drill », où place-t-on la boucle du tuyau en eau ?",
+      "explication": "On serre la sangle ventrale sous la cuisse, on place la boucle du tuyau sous le robinet de l’ARI, puis on amarre la sangle sur les deux brins du tuyau.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "qcm-unique",
+      "choix": [
+        "Dans les bretelles dorsales uniquement",
+        "Sous le robinet de l’ARI de la victime",
+        "Autour de la taille de la victime",
+        "Autour du casque de la victime"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h36",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans le « Nance drill », un sauveteur doit descendre au niveau de la victime pour réaliser les amarrages.",
+      "explication": "La technique n’exige qu’un tuyau, une sangle et des « bras », mais un sauveteur doit descendre réaliser les amarrages.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h37",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Lors de la traction avec un équipier, pourquoi faut-il choisir avec soin le côté par lequel on le saisit ?",
+      "explication": "Le GTO demande de veiller au côté de saisie afin de ne pas fermer le robinet lors de la traction au sol.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 115 — § 3.2 La traction au sol sans matériel",
+      "type": "qcm-unique",
+      "choix": [
+        "Pour ne pas arracher la balise de détresse",
+        "Pour garder la sonde thermique visible",
+        "Pour éviter de fermer le robinet de la bouteille",
+        "Pour éviter de bloquer le by-pass"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h38",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans quels cas retire-t-on le harnais de l’ARI pour faciliter l’extraction d’une victime ?",
+      "explication": "Le retrait du harnais allège l’ensemble ; il est envisageable dans ces trois cas.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 113 — Chapitre 4 – § 2. L’abordage du sauveteur",
+      "type": "qcm-unique",
+      "choix": [
+        "Uniquement si la victime est de forte corpulence ou lourde",
+        "Dès que la victime est inconsciente, par principe de précaution",
+        "Systématiquement avant tout déplacement, quelle que soit la situation",
+        "Plus d’air, passages étroits ou extraction par un ouvrant à l’air libre"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-h39",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "hardcore",
+      "enonce": "Dans un escalier, comment est installé l’équipier lors de la traction avec sangle ?",
+      "explication": "On saisit le haut des bretelles du dossard, on installe l’équipier assis, présenté dos aux escaliers, puis on évacue en marche arrière ou avant en cherchant des points d’appui.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 119-120 — § 3.3.2 La traction dans un escalier avec sangle",
+      "type": "qcm-unique",
+      "choix": [
+        "En position assise, dos aux escaliers",
+        "Sur le côté gauche, jambes repliées",
+        "Debout, soutenu sous les aisselles",
+        "Allongé sur le ventre, tête en avant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c01",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "En quelle année ce guide a-t-il été réalisé ?",
+      "explication": "Ce guide de techniques opérationnelles a été réalisé en 2020 (1ère édition, version 1.1 de novembre 2020).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 4 — Page des crédits",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "2020"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c02",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Lequel de ces noms ne figure PAS parmi les personnes sous la direction desquelles ce guide a été réalisé en 2020 ?",
+      "explication": "Le guide a été réalisé sous la direction de Nicolas Comes, Djamel Ferrand et Nicolas Seffray du bureau de la doctrine, de la formation et des équipements.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 4 — Page des crédits",
+      "type": "qcm-unique",
+      "choix": [
+        "Nicolas Seffray",
+        "Julien Marion",
+        "Djamel Ferrand",
+        "Nicolas Comes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c03",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "À quelle date la version 1.1 du guide a-t-elle été publiée ?",
+      "explication": "Le tableau des modifications indique la version V 1.1 au 30/11/2020.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 141 — Principales modifications du guide de doctrine",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "30/11/2020",
+        "30 novembre 2020",
+        "30-11-2020"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c04",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Que prévoit la version 1.1 parmi ses modifications ?",
+      "explication": "Version 1.1 : mise en cohérence chapitre 1 partie 3 / annexes B et C, remplacement d’un schéma, note de bas de page sur les moyens de protection lors des exercices, correction orthographique.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 141 — Principales modifications du guide de doctrine",
+      "type": "qcm-unique",
+      "choix": [
+        "L’ajout d’une annexe sur le matériel de sauvetage bariatrique",
+        "L’ajout d’un chapitre complet consacré aux feux de forêt",
+        "Une mise en cohérence du chapitre 1 partie 3 avec les annexes B et C",
+        "La suppression de la technique du « Nance drill » du chapitre 4"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c05",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel article du code de la sécurité intérieure dispose que l’État définit la doctrine et coordonne ses moyens ?",
+      "explication": "En application de l’article L112-2 du code de la sécurité intérieure, l’État est garant de la cohérence de la sécurité civile ; il en définit la doctrine.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 13 — Comment utiliser le corpus doctrinal ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "L112-2",
+        "L. 112-2",
+        "L 112-2",
+        "l112-2",
+        "l.112-2"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c06",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel numéro de décret (du 25 septembre 1990) est cité pour les dispositions communes à l’ensemble des sapeurs-pompiers professionnels ?",
+      "explication": "Le guide cite l’article 3 du décret 90-850 du 25 septembre 1990, avec l’article L. 723-6 du code de la sécurité intérieure.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 13 — Comment utiliser le corpus doctrinal ?",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "90-850",
+        "decret 90-850",
+        "décret 90-850",
+        "n° 90-850",
+        "90 850"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c07",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "La doctrine opérationnelle fait partie des actes de…",
+      "explication": "Élaborée par la DGSCGC avec le concours des SIS et d’experts, elle fait partie des actes de droit souple, ce qui permet de la remettre à jour régulièrement.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 13-14 — Comment utiliser le corpus doctrinal ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Droit coutumier",
+        "Droit réglementaire",
+        "Droit dur",
+        "Droit souple"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c08",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Que sont les « PIO » dans le corpus doctrinal ?",
+      "explication": "Les PIO offrent rapidement des éléments opérationnels synthétiques (ex. self stockage, isolation par l’extérieur), à côté des GDO et des GTO.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 15 — Comment utiliser le corpus doctrinal ?",
+      "type": "qcm-unique",
+      "choix": [
+        "Des partages d’information opérationnelle sur une problématique nouvelle ou ponctuelle",
+        "Des protocoles d’identification des ouvrants et des itinéraires de secours",
+        "Des plans d’intervention opérationnelle propres à chaque service départemental",
+        "Des procédures d’instruction obligatoire pour la formation des sapeurs-pompiers"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c09",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Les photographies et schémas des documents de doctrine ont vocation à imposer aux SIS les matériels représentés.",
+      "explication": "Ils n’ont pas vocation à imposer ou recommander aux services d’incendie et de secours les matériels et équipements qui peuvent y être représentés.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 15 — Comment utiliser le corpus doctrinal ?",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c10",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "L’utilisation des illustrations du guide est soumise à une autorisation de l’auteur.",
+      "explication": "La reproduction des textes est autorisée pour les SIS dans le cadre de la doctrine et de la formation, mais l’utilisation des illustrations est soumise à l’autorisation de l’auteur.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 4 — Page des crédits",
+      "type": "vrai-faux",
+      "reponse": true
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c11",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Que signifie le sigle CSLMT ?",
+      "explication": "CSLMT = ceinturon de sécurité avec longe de maintien au travail (EPI utilisé en évolution sur la structure ou avec panier sans action postée).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 133 — Annexe A – Abréviations",
+      "type": "qcm-unique",
+      "choix": [
+        "Corde de sécurité à longe multiple tendue",
+        "Ceinturon de sécurité avec longe de maintien au travail",
+        "Ceinture de sécurité à liens multi-points tendus",
+        "Cordelette de sécurité pour lot de matériel technique"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c12",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Que signifie le sigle NIT ?",
+      "explication": "NIT = note d’information technique (annexe A).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 133 — Annexe A – Abréviations",
+      "type": "qcm-unique",
+      "choix": [
+        "Nomenclature d’identification des tenues",
+        "Notice d’intervention technique",
+        "Note d’information technique",
+        "Norme internationale de terrain"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c13",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Que désigne un ERP de type J ?",
+      "explication": "Type J : structure d’accueil pour personnes âgées ou handicapées. Type U : établissement de santé public ou privé, clinique, hôpital, pouponnière, cure thermale.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 133 — Annexe A – Abréviations",
+      "type": "qcm-unique",
+      "choix": [
+        "Un établissement d’enseignement et de formation professionnelle",
+        "Une salle de spectacle, de réunion ou de projection",
+        "Un établissement de santé public ou privé, ou une clinique",
+        "Une structure d’accueil pour personnes âgées ou handicapées"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c14",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne la corde statique du lot de sauvetage ?",
+      "explication": "Corde statique de type A, allongement maximal 4 %, diamètre 12 à 13 mm : NF EN 1891.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 1891",
+        "NF EN 1497",
+        "NF EN 12278",
+        "NF EN 341"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c15",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne le descendeur pour sauvetage ?",
+      "explication": "Descendeur en « 8 », de type 2 et de classe A : NF EN 341.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 362",
+        "NF EN 341",
+        "NF EN 566",
+        "NF EN 1498"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c16",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne le harnais de sauvetage (cuissard) ?",
+      "explication": "Harnais cuissard équipé d’un connecteur rapide : NF EN 1497.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 1498",
+        "NF EN 1891",
+        "NF EN 1497",
+        "NF EN 795"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c17",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne le triangle d’évacuation ?",
+      "explication": "Triangle d’évacuation équipé de bretelles et d’un anneau au milieu du dos : NF EN 1498.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 12278",
+        "NF EN 1497",
+        "NF EN 341",
+        "NF EN 1498"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c18",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne la poulie du lot de sauvetage ?",
+      "explication": "Poulie à joue fixe (ou mobile pour le lot engin), diamètre de gorge 12 à 13 mm : NF EN 12278.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 12278",
+        "NF EN 566",
+        "NF EN 362",
+        "NF EN 341"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c19",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne les connecteurs (mousquetons) ?",
+      "explication": "Connecteurs symétriques à vis et à verrouillage automatique : NF EN 362.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 12278",
+        "NF EN 362",
+        "NF EN 566",
+        "NF EN 341"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c20",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle résistance à la rupture est indiquée pour la corde statique ?",
+      "explication": "Corde : 3 000 daN ; anneaux cousus, poulie, descendeur, harnais, triangle : 2 000 daN ; connecteurs : 2 000 daN (grand axe) et 750 daN (petit axe).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "750 daN",
+        "1 500 daN",
+        "3 000 daN",
+        "2 000 daN"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c21",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle résistance à la rupture est indiquée pour un connecteur selon son petit axe ?",
+      "explication": "Connecteurs : 2 000 daN dans le sens du grand axe, 750 daN dans le sens du petit axe.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "3 000 daN",
+        "500 daN",
+        "2 000 daN",
+        "750 daN"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c22",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelles caractéristiques le GTO donne-t-il pour le descendeur de sauvetage ?",
+      "explication": "Descendeur pour sauvetage, norme NF EN 341 : modèle en « 8 », de type 2 et de classe A.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "Modèle en « 8 », de type 2 et de classe A",
+        "Modèle en « 8 », de type 1 et de classe B",
+        "Modèle en « H », de type 2 et de classe A",
+        "Modèle en « 8 », de type 3 et de classe C"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c23",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle norme de référence concerne les anneaux cousus ?",
+      "explication": "Anneaux cousus bleus (80 cm) et rouges (150 cm), largeur 18 à 25 mm : NF EN 566 (les rouges aussi NF EN 795).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 135 — Annexe B – Lot engin",
+      "type": "qcm-unique",
+      "choix": [
+        "NF EN 362",
+        "NF EN 566",
+        "NF EN 1891",
+        "NF EN 1497"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c24",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel nœud termine chaque extrémité de la corde du lot de sauvetage ?",
+      "explication": "Chaque extrémité se termine par un nœud de huit double muni d’une gaine thermo rétractable ou d’un sertissage indémontable.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 45 — § 3.1.2 La corde",
+      "type": "qcm-unique",
+      "choix": [
+        "Un nœud de chaise",
+        "Un nœud plat",
+        "Un nœud de huit double",
+        "Un nœud de cabestan"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c25",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel nœud est qualifié d’autobloquant et réalisé avec une cordelette ou une sangle ?",
+      "explication": "Le nœud français (autobloquant) se réalise avec une cordelette ou une sangle.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 75 — § 3.3 L’école des nœuds",
+      "type": "qcm-unique",
+      "choix": [
+        "Le nœud de cabestan",
+        "Le nœud en huit double",
+        "Le nœud en tête d’alouette",
+        "Le nœud français"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c26",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Le nœud en tête d’alouette augmente la résistance à la rupture de l’anneau de sangle.",
+      "explication": "Il la diminue (tout nœud réduit la résistance de la corde) ; le GTO rappelle de bien respecter le sens de travail du nœud.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 75 — § 3.3 L’école des nœuds",
+      "type": "vrai-faux",
+      "reponse": false
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c27",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle plage de tension correspond aux lignes HTA dans le GTO ?",
+      "explication": "BT : 240/400 V ; HTA : 1 000 à 20 000 V ; HTB : supérieure à 50 000 V.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 42 — § 2.3.2 Les dangers aériens",
+      "type": "qcm-unique",
+      "choix": [
+        "1 000 à 20 000 volts",
+        "Plus de 50 000 volts",
+        "20 000 à 50 000 volts",
+        "240 à 400 volts"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c28",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel PTAC maximal fixe la norme actuelle pour les échelles de 24 m ?",
+      "explication": "PTAC limité à 13 t (18 m), 14 t (24 m) et 16 t (30 m).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 41 — § 2.3.1 La surface portante",
+      "type": "qcm-unique",
+      "choix": [
+        "16 tonnes",
+        "14 tonnes",
+        "18 tonnes",
+        "13 tonnes"
+      ],
+      "reponse": 1
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c29",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel poids moyen le GTO donne-t-il aux bras élévateurs aériens (BEA) ?",
+      "explication": "De nos jours, les échelles pèsent en moyenne 16 t et les BEA entre 18 et 26 t.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 41 — § 2.3.1 La surface portante",
+      "type": "qcm-unique",
+      "choix": [
+        "Environ 16 tonnes",
+        "Entre 30 et 40 tonnes",
+        "Entre 18 et 26 tonnes",
+        "Entre 10 et 14 tonnes"
+      ],
+      "reponse": 2
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c30",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel âge avait le pompier John W. Nance lors de l’accident à l’origine du « Nance drill » ?",
+      "explication": "John W. Nance, 51 ans, a perdu la vie le 25 juillet 1987 lors d’un feu de magasin de chaussures à Columbus (Ohio).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Pages PDF 121-122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "51",
+        "51 ans"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c31",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "De combien de mètres John W. Nance a-t-il chuté à travers le plancher ?",
+      "explication": "Il a chuté de 4 mètres au travers d’un trou dans le plancher et s’est retrouvé piégé, mais conscient, dans le sous-sol.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "4",
+        "4 m",
+        "4 mètres",
+        "quatre",
+        "quatre mètres"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c32",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "En quelle année a eu lieu l’accident de John W. Nance ?",
+      "explication": "L’accident date du 25 juillet 1987, à Columbus (Ohio).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 121 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1987"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c33",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "En quelle année est mort le pompier Mark Langvardt, à l’origine du « Denver drill » ?",
+      "explication": "Mark Langvardt, du service d’incendie de Denver, est mort le 28 septembre 1992.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 126 — § 5.6 La technique dite de « Denver Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "1992"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c34",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Après combien de minutes Mark Langvardt a-t-il pu être extrait ?",
+      "explication": "Retrouvé inconscient dans un couloir du premier étage, il n’a pu être extrait que 55 minutes plus tard.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 126 — § 5.6 La technique dite de « Denver Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "55",
+        "55 minutes",
+        "55 min"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c35",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle largeur (en cm) avait le couloir où se trouvait Mark Langvardt ?",
+      "explication": "Le couloir mesurait 70 cm de large et donnait sur une fenêtre de 40 cm : impossible de se placer de chaque côté du pompier pour le soulever.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 127 — § 5.6 La technique dite de « Denver Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "70",
+        "70 cm",
+        "70 centimètres"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c36",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quelle largeur (en cm) avait la fenêtre du couloir de l’accident de Denver ?",
+      "explication": "Un couloir de 70 cm de large donnait sur une fenêtre de 40 cm.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 127 — § 5.6 La technique dite de « Denver Drill »",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "40",
+        "40 cm",
+        "40 centimètres"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c37",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Dans quelle ville s’est produit l’accident à l’origine du « Nance drill » ?",
+      "explication": "Feu d’un magasin de chaussures à Columbus (Ohio), le 25 juillet 1987.",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 122 — § 4.3 L’évacuation par la technique de « Nance Drill »",
+      "type": "qcm-unique",
+      "choix": [
+        "Boston (Massachusetts)",
+        "Denver (Colorado)",
+        "Chicago (Illinois)",
+        "Columbus (Ohio)"
+      ],
+      "reponse": 3
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c38",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Combien de pages compte l’ouvrage « Sauvetage de sauveteur » de Benjamin Belleuvre cité en bibliographie ?",
+      "explication": "« Sauvetage de sauveteur », Benjamin Belleuvre, Éditions Carlo Zaglia (2018, 150 pages).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 139 — Annexe D – Références bibliographiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "150",
+        "150 pages"
+      ]
+    },
+    {
+      "id": "gto-sauvetage-mises-en-securite-c39",
+      "document": "gto-sauvetage-mises-en-securite",
+      "niveau": "cauchemar",
+      "enonce": "Quel auteur a écrit « Préparation mentale opérationnelle » (Éditions Carlo Zaglia, 2020) ?",
+      "explication": "« Préparation mentale opérationnelle », Thierry Guilbert, Éditions Carlo Zaglia (2020, 144 pages).",
+      "source": "GTO Sauvetages et Mises en Sécurité — Page PDF 139 — Annexe D – Références bibliographiques",
+      "type": "reponse-courte",
+      "reponsesAcceptees": [
+        "thierry guilbert",
+        "guilbert"
+      ]
     }
   ]
 }
